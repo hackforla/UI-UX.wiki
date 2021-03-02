@@ -4,24 +4,24 @@ Please feel free to suggest additions/edits, as this is a working document:
 
 <br>
 
-* Sell your ideas to the PMs like they are the client
+* **Sell your ideas to the PMs like they are the client**
 
    * We often need to “market” to PM’s to convince them 
 <br>
 
-* Provide **visuals** whenever possible to help with communication
+* **Provide visuals whenever possible to help with communication**
 
    * PM’s can be busy and distracted by many different aspects of a product - it helps having something in front of them to focus on and illustrate your point
    * Creating an interactive prototype / adding appealing visual design
 <br>
 
-* Provide **data** to back up ideas
+* **Provide data to back up ideas**
 
    * Show research results
    * PM’s are data-driven and strategic- this will help argue your case
 <br>
 
-* Educate PM’s about UX
+* **Educate PM’s about UX**
 
    * Many PMs (and many others in the tech industry and beyond) are still very skeptical about UX
    * We have to show them the importance and benefit of UX
@@ -31,16 +31,16 @@ Please feel free to suggest additions/edits, as this is a working document:
    * Show, don’t tell - over time you will convince them with your work and successful results
 <br>
 
-* UX Designers need to listen and understand where PM’s are coming from too
+* **UX Designers need to listen and understand where PM’s are coming from too**
 
    * UX is also about understanding business goals, branding, clients, etc
    * We should understand PM terminology/practices
 <br>
 
-* PM’s should also listen to designers and understand / have common language with our UX practices
+* **PM’s should also listen to designers and understand / have common language with our UX practices**
 <br>
 
-* Designers work **with** the PM’s
+* **Designers work with the PM’s**
 
    * Include all of the necessary details to help them understand designs, write the best issues, etc.
    * Annotate everything in designs
@@ -48,7 +48,7 @@ Please feel free to suggest additions/edits, as this is a working document:
    * Involve PMs in design early on 
 <br>
 
-* PM’s also work **with** designers
+* **PM’s also work with designers**
 
    * Involve designers early on- in their vision, business goals
    * We should be able to ask them **why**, and they should be ready and able to answer
@@ -56,12 +56,12 @@ Please feel free to suggest additions/edits, as this is a working document:
    * We need to understand the PMs’ POV and business goals when designing
 <br>
 
-* A/B testing is good for resolving disagreements / conflict resolution
+* **A/B testing is good for resolving disagreements / conflict resolution**
 
    * Test out different concepts on Usability Hub if you can’t come to an agreement. They will be convinced by target users’ input.
 <br>
 
-* Remind PM’s that we have the same goal - making the best product possible (for users, for the organization, etc)
+* **Remind PM’s that we have the same goal - making the best product possible **(for users, for the organization, etc)
 <br>
 <br>
 
