@@ -1,4 +1,6 @@
-The effective practices below have been compiled based on research and experience of UX Designers at Hack for LA. Please feel free to suggest additions/edits, as this is a working document:
+The effective practices below have been compiled based on research and experience of UX Designers at Hack for LA. 
+
+Please feel free to suggest additions/edits, as this is a working document:
 
 <br>
 
