@@ -23,9 +23,7 @@ PM’s generally determine what an organization needs in a product, and the desi
 
 PM’s tend to be very strategic, thinking in numbers and data. This often helps them better communicate with developers compared to designers. Designers often think in more abstract concepts - and this difference can sometimes cause a communication gap. 
 
-The effective practices below have been compiled based on research and experience of UX Designers at Hack for LA. 
-
-Please feel free to suggest additions/edits, as this is a working document:
+The effective practices below have been compiled based on research and experience of UX Designers at Hack for LA. Please feel free to suggest additions/edits, as this is a working wiki document:
 
 <br>
 
