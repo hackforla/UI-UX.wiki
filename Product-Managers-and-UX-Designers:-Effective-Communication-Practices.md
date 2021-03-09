@@ -31,7 +31,7 @@ Please feel free to suggest additions/edits, as this is a working document:
 
 * **Sell your ideas to the PMs like they are the client**
 
-   * We often need to “market” to PM’s to convince them 
+   * We often need to “market” to PM’s to convince them about our designs
 <br>
 
 * **Provide visuals whenever possible to help with communication**
