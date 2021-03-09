@@ -1,3 +1,32 @@
+**Product Manager Role**
+
+<br>
+
+
+Product Managers (PM’s) manage the entire product lifecycle: from concept through design, testing, development, launch, promotion, support, and results analysis (the product is what is being created and made available for users). They work with all of the different sectors involved with a product - including business, sales, marketing, design, and development.
+
+PM’s translate business goals to designers and developers, usually based on their data analysis, market research, A/B testing, C&C analyses, and more - and they continually measure success after a product launches.
+
+PM’s also take part in product roadmap planning and prioritization. They set the pace, the deadlines- and are held responsible by superiors to make sure everything is finished on time.
+
+They are the main communicators between superiors and stakeholders on one end, and designers and developers on the other. They regularly report back on product development progress to superiors.
+
+Good PM’s usually have some understanding of the work of UX designers and developers, to be able to communicate effectively with them and ‘speak their language.’
+
+One of the PM’s most important responsibilities is rallying a team to turn their vision into reality, making sure everyone- developers, designers, marketing, etc - stay on track and work in unison.
+
+<br>
+
+
+**Product Managers and Designers**
+
+<br>
+
+
+PM’s generally determine what an organization needs in a product, and the designers figure out how to implement that. There is some overlap between the two roles, and the PM role is a fluid one that handles all parts of a product, and varies between different companies and organizations.
+
+PM’s tend to be very strategic, thinking in numbers and data. This often helps them better communicate with developers compared to designers. Designers often think in more abstract concepts - and this difference can sometimes cause a communication gap. 
+
 The effective practices below have been compiled based on research and experience of UX Designers at Hack for LA. 
 
 Please feel free to suggest additions/edits, as this is a working document:
@@ -64,34 +93,4 @@ Please feel free to suggest additions/edits, as this is a working document:
 * **Remind PM’s that we have the same goal - making the best product possible **(for users, for the organization, etc)
 <br>
 <br>
-
-
-**Product Manager Role**
-
-<br>
-
-
-Product Managers (PM’s) manage the entire product lifecycle: from concept through design, testing, development, launch, promotion, support, and results analysis (the product is what is being created and made available for users). They work with all of the different sectors involved with a product - including business, sales, marketing, design, and development.
-
-PM’s translate business goals to designers and developers, usually based on their data analysis, market research, A/B testing, C&C analyses, and more - and they continually measure success after a product launches.
-
-PM’s also take part in product roadmap planning and prioritization. They set the pace, the deadlines- and are held responsible by superiors to make sure everything is finished on time.
-
-They are the main communicators between superiors and stakeholders on one end, and designers and developers on the other. They regularly report back on product development progress to superiors.
-
-Good PM’s usually have some understanding of the work of UX designers and developers, to be able to communicate effectively with them and ‘speak their language.’
-
-One of the PM’s most important responsibilities is rallying a team to turn their vision into reality, making sure everyone- developers, designers, marketing, etc - stay on track and work in unison.
-
-<br>
-
-
-**Product Managers and Designers**
-
-<br>
-
-
-PM’s generally determine what an organization needs in a product, and the designers figure out how to implement that. There is some overlap between the two roles, and the PM role is a fluid one that handles all parts of a product, and varies between different companies and organizations.
-
-PM’s tend to be very strategic, thinking in numbers and data. This often helps them better communicate with developers compared to designers. Designers often think in more abstract concepts - and this difference can sometimes cause a communication gap. 
 
