@@ -3,7 +3,7 @@
 <br>
 
 
-Product Managers (PM’s) manage the entire product lifecycle: from concept through design, testing, development, launch, promotion, support, and results analysis (the product is what is being created and made available for users). They work with all of the different sectors involved with a product - including business, sales, marketing, design, and development.
+Product Managers (PM’s) manage the entire product lifecycle: from concept through design, testing, development, launch, promotion, support, and results analysis. The product is what is being created and made available for users. PM's work with all of the different sectors involved with a product - including business, sales, marketing, design, and development.
 
 PM’s translate business goals to designers and developers, usually based on their data analysis, market research, A/B testing, C&C analyses, and more - and they continually measure success after a product launches. PM’s also take part in product roadmap planning and prioritization. They set the pace, the deadlines- and are held responsible by superiors to make sure everything is finished on time. They are the main communicators between superiors and stakeholders on one end, and designers and developers on the other. They regularly report back on product development progress to superiors.
 
