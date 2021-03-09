@@ -9,7 +9,7 @@ PM’s translate business goals to designers and developers, usually based on th
 
 Good PM’s usually have some understanding of the work of UX designers and developers, to be able to communicate effectively with them and ‘speak their language.’
 
-One of a PM’s most important responsibilities is rallying a team to turn their vision into reality, making sure everyone- developers, designers, marketing, etc - stay on track and work in unison.
+One of a PM’s most important responsibilities is rallying a team to turn their vision into reality, making sure everyone- developers, designers, marketing, and on - stay on track and work in unison.
 
 <br>
 
