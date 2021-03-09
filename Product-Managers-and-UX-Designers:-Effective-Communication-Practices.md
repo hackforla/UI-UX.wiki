@@ -88,7 +88,7 @@ The effective practices below have been compiled based on research and experienc
    * Test out different concepts on Usability Hub if you can’t come to an agreement. They will be convinced by target users’ input.
 <br>
 
-* **Remind PM’s that we have the same goal - making the best product possible **(for users, for the organization, etc)
+* **Remind PM’s that we have the same goal - making the best product possible** (for users, for the organization, etc)
 <br>
 <br>
 
