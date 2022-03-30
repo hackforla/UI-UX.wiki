@@ -27,8 +27,21 @@
 - Jennifer Spencer
 - Project: 
 - Employer post HfLA: 
-- Date: 2021-09-02
+- Date: 2021
 - Topic: Transitioning to UX
 - [Recording](https://drive.google.com/file/d/1uxP37rLfB5KlXKTdxkzVRSbhFj7XBQtu/view?usp=sharing)
 - [Transcript](https://drive.google.com/file/d/1g0DGcKpz2WGAbt8bHF110SYDBM34mnHk/view?usp=sharing)
 - [Resources]
+
+
+***
+
+- Kevin Perez
+- Project: 311-data
+- Employer post HfLA: General Motors
+- Date: 2021
+- Topic: Transitioning to UX
+- [Recording](https://drive.google.com/file/d/1SAo-s9fL7KZn5eS4i-2efblhNzMben3Y/view?usp=sharing)
+- [Transcript](https://drive.google.com/file/d/1SAo-s9fL7KZn5eS4i-2efblhNzMben3Y/view?usp=sharing)
+- [Resources]
+
