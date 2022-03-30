@@ -17,8 +17,6 @@
 - Employer post HfLA: Tik tok
 - Date: 2021-09-02
 - Topic: Transitioning to UX
-- [Recording]
-- [Transcript]
 - [Resources](https://docs.google.com/document/d/1w8MYQMbTQAC7TJVHeB1kdBqip-W-x1YgR8Rym_J6vYc/edit?usp=sharing)
 
 
@@ -31,7 +29,7 @@
 - Topic: Transitioning to UX
 - [Recording](https://drive.google.com/file/d/1uxP37rLfB5KlXKTdxkzVRSbhFj7XBQtu/view?usp=sharing)
 - [Transcript](https://drive.google.com/file/d/1g0DGcKpz2WGAbt8bHF110SYDBM34mnHk/view?usp=sharing)
-- [Resources]
+
 
 
 ***
@@ -43,5 +41,16 @@
 - Topic: Transitioning to UX
 - [Recording](https://drive.google.com/file/d/1SAo-s9fL7KZn5eS4i-2efblhNzMben3Y/view?usp=sharing)
 - [Transcript](https://drive.google.com/file/d/1SAo-s9fL7KZn5eS4i-2efblhNzMben3Y/view?usp=sharing)
-- [Resources]
+
+
+
+***
+
+- Nassa Jumpholwong
+- Project: 
+- Employer post HfLA: 
+- Date: 2021
+- Topic: UX Research
+- [Recording](https://drive.google.com/file/d/1ML-rq9kdV5QeMsfAMXfe03KnXhPHajTl/view?usp=sharing)
+- [Transcript](https://drive.google.com/file/d/1ML-rq9kdV5QeMsfAMXfe03KnXhPHajTl/view?usp=sharing)
 
