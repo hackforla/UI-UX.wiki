@@ -10,7 +10,9 @@
 - [Transcript](https://drive.google.com/file/d/1La8Q4giurA5s5zXL8ERIs7fqRy3bTQiW/view?usp=sharing)
 
 
-- 
+***
+
+- Helen Lin
 - Project: 
 - Employer post HfLA: Tik tok
 - Date: 2021-09-02
