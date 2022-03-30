@@ -5,6 +5,16 @@
 - Project: BOP
 - Employer post HfLA: Meta
 - Date: 2021-08-25
-- Topic: 
+- Topic: LinkedIn Talk
 - [Recording](https://drive.google.com/file/d/1AEp71JbjlI8521F0e0trqJP8kmfgaNvT/view?usp=sharing)
 - [Transcript](https://drive.google.com/file/d/1La8Q4giurA5s5zXL8ERIs7fqRy3bTQiW/view?usp=sharing)
+
+
+- 
+- Project: 
+- Employer post HfLA: Tik tok
+- Date: 2021-09-02
+- Topic: Transitioning to UX
+- [Recording]
+- [Transcript]
+- [Resources](https://docs.google.com/document/d/1w8MYQMbTQAC7TJVHeB1kdBqip-W-x1YgR8Rym_J6vYc/edit?usp=sharing)
