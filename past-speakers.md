@@ -8,7 +8,7 @@
 - Topic: LinkedIn Talk
 - [Recording](https://drive.google.com/file/d/1AEp71JbjlI8521F0e0trqJP8kmfgaNvT/view?usp=sharing)
 - [Transcript](https://drive.google.com/file/d/1La8Q4giurA5s5zXL8ERIs7fqRy3bTQiW/view?usp=sharing)
-
+- [Resources](https://docs.google.com/presentation/d/1mOzGsjl3E5q-u-1_vtf73LwC0vkIqZCL/edit?usp=sharing&ouid=117599534282018609918&rtpof=true&sd=true)
 
 ***
 
