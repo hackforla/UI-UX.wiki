@@ -5,5 +5,5 @@
 | Name          | Role         | Type|
 | ------------- | -------------| ------------- |
 | Bonnie Wolfe  | Agile Coach | Program Management |
-| Name | CoP co-lead | ------------- |
+| Maria Elizabeth Rodriguez Beltran | CoP co-lead | UX Research |
 | Name  | CoP co-lead | ------------- |
