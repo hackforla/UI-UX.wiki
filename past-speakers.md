@@ -1,23 +1,37 @@
 # Past Speakers
-
-## Hack for LA Alumni
-- Bret Davis
-- Project: BOP
-- Employer post HfLA: Meta
-- Date: 2021-08-25
-- Topic: LinkedIn Talk
-- [Recording](https://drive.google.com/file/d/1AEp71JbjlI8521F0e0trqJP8kmfgaNvT/view?usp=sharing)
-- [Transcript](https://drive.google.com/file/d/1La8Q4giurA5s5zXL8ERIs7fqRy3bTQiW/view?usp=sharing)
-- [Resources](https://docs.google.com/presentation/d/1mOzGsjl3E5q-u-1_vtf73LwC0vkIqZCL/edit?usp=sharing&ouid=117599534282018609918&rtpof=true&sd=true)
+## Invited Speakers
 
 ***
 
-- Helen Lin
+- Simon Wolfe Taylor
+- Employer: Web3/Crypto space (current), Facebook (former), Twitter (former)
+- Date: 2022-06-01
+- Topic: UX Research
+- [Recording](https://drive.google.com/file/d/1x4kZ6O_EMEDAbGX6lWKIHJC031X8382r/view?usp=sharing)
+- [Transcript](https://drive.google.com/file/d/16OBSSxe4k_-Pqp8B74aoBnLWrBI_5dI1/view?usp=sharing)
+- [Resources](https://docs.google.com/presentation/d/1uVnPf9eFXpZxoxslXxtn9TeJDQbGgIonjepfoj7FkOI/edit?usp=sharing)
+
+***
+
+## Hack for LA Alumni
+- Nassa Jumpholwong
 - Project: 
-- Employer post HfLA: Tik tok
-- Date: 2021-09-02
+- Employer post HfLA: 
+- Date: 2021
+- Topic: UX Research
+- [Recording](https://drive.google.com/file/d/1ML-rq9kdV5QeMsfAMXfe03KnXhPHajTl/view?usp=sharing)
+- [Transcript](https://drive.google.com/file/d/1ML-rq9kdV5QeMsfAMXfe03KnXhPHajTl/view?usp=sharing)
+
+***
+
+
+- Kevin Perez
+- Project: 311-data
+- Employer post HfLA: General Motors
+- Date: 2021
 - Topic: Transitioning to UX
-- [Resources](https://docs.google.com/document/d/1w8MYQMbTQAC7TJVHeB1kdBqip-W-x1YgR8Rym_J6vYc/edit?usp=sharing)
+- [Recording](https://drive.google.com/file/d/1SAo-s9fL7KZn5eS4i-2efblhNzMben3Y/view?usp=sharing)
+- [Transcript](https://drive.google.com/file/d/1SAo-s9fL7KZn5eS4i-2efblhNzMben3Y/view?usp=sharing)
 
 
 ***
@@ -34,23 +48,31 @@
 
 ***
 
-- Kevin Perez
-- Project: 311-data
-- Employer post HfLA: General Motors
-- Date: 2021
+- Helen Lin
+- Project: 
+- Employer post HfLA: Tik tok
+- Date: 2021-09-02
 - Topic: Transitioning to UX
-- [Recording](https://drive.google.com/file/d/1SAo-s9fL7KZn5eS4i-2efblhNzMben3Y/view?usp=sharing)
-- [Transcript](https://drive.google.com/file/d/1SAo-s9fL7KZn5eS4i-2efblhNzMben3Y/view?usp=sharing)
-
-
+- [Resources](https://docs.google.com/document/d/1w8MYQMbTQAC7TJVHeB1kdBqip-W-x1YgR8Rym_J6vYc/edit?usp=sharing)
 
 ***
 
-- Nassa Jumpholwong
-- Project: 
-- Employer post HfLA: 
-- Date: 2021
-- Topic: UX Research
-- [Recording](https://drive.google.com/file/d/1ML-rq9kdV5QeMsfAMXfe03KnXhPHajTl/view?usp=sharing)
-- [Transcript](https://drive.google.com/file/d/1ML-rq9kdV5QeMsfAMXfe03KnXhPHajTl/view?usp=sharing)
+
+- Bret Davis
+- Project: BOP
+- Employer post HfLA: Meta
+- Date: 2021-08-25
+- Topic: LinkedIn Talk
+- [Recording](https://drive.google.com/file/d/1AEp71JbjlI8521F0e0trqJP8kmfgaNvT/view?usp=sharing)
+- [Transcript](https://drive.google.com/file/d/1La8Q4giurA5s5zXL8ERIs7fqRy3bTQiW/view?usp=sharing)
+- [Resources](https://docs.google.com/presentation/d/1mOzGsjl3E5q-u-1_vtf73LwC0vkIqZCL/edit?usp=sharing&ouid=117599534282018609918&rtpof=true&sd=true)
+
+
+
+
+
+
+
+
+
 
