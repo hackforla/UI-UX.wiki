@@ -5,7 +5,7 @@
 | Name          | Role         | Type|
 | ------------- | -------------| ------------- |
 | Bonnie Wolfe  | Agile Coach | Program Management |
-| Paul Bahle  | CoP co-lead | UX Design |
+| Adrienne Domasin  | CoP co-lead | UX Research |
 | Sara Brady  | CoP co-lead | UX Research |
 | Julia Gab  | CoP co-lead | UX Design |
 | Aparna Gopal  | CoP co-lead | UX Research |
