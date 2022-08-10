@@ -19,4 +19,4 @@ We are in the process of moving the files from the old to new drive.  Please pul
 - [UI/UX Community of Practice Co-Leads Guidelines](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
 
 ## Resources
--[Research Frameworks](Research-Frameworks)
+- [Research Frameworks](Research-Frameworks)
