@@ -3,13 +3,15 @@
 
 ***
 
-- Simon Wolfe Taylor
-- Employer: Web3/Crypto space (current), Facebook (former), Twitter (former)
-- Date: 2022-06-01
-- Topic: UX Research
-- [Recording](https://drive.google.com/file/d/1x4kZ6O_EMEDAbGX6lWKIHJC031X8382r/view?usp=sharing)
-- [Transcript](https://drive.google.com/file/d/16OBSSxe4k_-Pqp8B74aoBnLWrBI_5dI1/view?usp=sharing)
-- [Resources](https://docs.google.com/presentation/d/1uVnPf9eFXpZxoxslXxtn9TeJDQbGgIonjepfoj7FkOI/edit?usp=sharing)
+- Danielle Nedivi
+- Employer: Holland Cruises Inc.
+- Date: 2022-07-17
+- Topic: UX Design Journey 
+- [Recording](https://drive.google.com/file/d/1I_gr_EE5jQVcNLQgL-P8x3X8hkrIG0jR/view?usp=sharing)
+- [Transcript](https://drive.google.com/file/d/1YF2JdpiGwyjXv1Ufpj6a3NOkVeBlnVW2/view?usp=sharing)
+- [Chat](https://drive.google.com/file/d/1xyzpbhe1D575f27wbwVcnI9duxw15TXQ/view?usp=sharing)
+- [Resources](https://docs.google.com/document/d/1DX41IOWuSZuzk4BfHu36-JwPirdcp_mpS763745kJrc/edit?usp=sharing)
+- [Resources](https://www.designbetter.co/design-systems-handbook/introducing-design-systems)
 
 ***
 
@@ -20,7 +22,7 @@
 - [Recording](https://drive.google.com/file/d/1C6mIn4Mq8hcsHEZ3JaThupEnNeOm0Q4c/view?usp=sharing)
 - [Transcript](https://drive.google.com/file/d/1Ypb9Kh3pFGfMApf6JTpDjOjH4ZJGeu5S/view?usp=sharing)
 - [Chat](https://drive.google.com/file/d/1RWtB8gt8_eF9Tdl8ivtXfc2naBmknWRs/view?usp=sharing)
-- [Resources]()
+- [Resources] N/A
 
 
 ***
