@@ -20,7 +20,7 @@
 - [Recording](https://drive.google.com/file/d/1C6mIn4Mq8hcsHEZ3JaThupEnNeOm0Q4c/view?usp=sharing)
 - [Transcript](https://drive.google.com/file/d/1Ypb9Kh3pFGfMApf6JTpDjOjH4ZJGeu5S/view?usp=sharing)
 - [Chat](https://drive.google.com/file/d/1RWtB8gt8_eF9Tdl8ivtXfc2naBmknWRs/view?usp=sharing)
-- [Resources](https://docs.google.com/presentation/d/1uVnPf9eFXpZxoxslXxtn9TeJDQbGgIonjepfoj7FkOI/edit?usp=sharing)
+- [Resources]()
 
 
 ***
