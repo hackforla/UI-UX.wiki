@@ -4,7 +4,7 @@
 ***
 
 - Danielle Nedivi
-- Employer: Holland Cruises Inc.
+- Employer: Holland America Line
 - Date: 2022-07-17
 - Topic: UX Design Journey 
 - [Recording](https://drive.google.com/file/d/1I_gr_EE5jQVcNLQgL-P8x3X8hkrIG0jR/view?usp=sharing)
