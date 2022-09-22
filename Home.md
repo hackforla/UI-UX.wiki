@@ -12,7 +12,6 @@ We are in the process of moving the files from the old to new drive.  Please pul
 
 ### Speakers
 - [Past Speakers](past-speakers)
-- [Scheduled Speakers](scheduled-speakers)
 - [Potential Speakers](potential-speakers)
 
 ## Leadership info
