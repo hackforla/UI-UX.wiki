@@ -7,10 +7,6 @@
 - Employer: Google
 - Date: 2022-06-02 (first contact made via email) 
 - Topic: Working and developing skills as a UX Writer 
-- [Recording]()
-- [Transcript]()
-- [Chat]()
-- [Resources]()
 
 ***
 
