@@ -15,9 +15,16 @@
 ***
 
 - Helen Lin
-- Employer: Meta
-- Date: 2022-08-12 (first contact made via Slack (cop leads channel) by speaker) 
-- Topic: A year into working as a UX Researcher at Tik Tok & Meta, all the learnings (Part 2 of speaker's first speaking session with the UI/UX CoP in 2021) 
+- Employer: Meta, ex Tik Tok
+- Date: 2022-08-12 (first contact made via Slack (cop leads channel) by Speaker) 
+- Topic: "It's been a year since the last Q&A and I've gained a LOT of experience since then! I would probably answer some of the questions differently now. I'd be open to either responding/reacting to my old video or doing a fresh Q&A" (Part 2 of speaker's first speaking session with the UI/UX CoP in 2021) 
+
+***
+
+- Misel Marusic
+- Employer: Caplena: Analyze free text comments through AI
+- Date: to make contact 
+- Topic: Demo, text analysis tool for customer experience feedback.
 
 ***
 
