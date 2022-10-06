@@ -10,7 +10,7 @@
 
 ***
 
-- Helen Lin
+- Helen Lin (Hack for LA Alumni)
 - Employer: Meta, ex Tik Tok
 - Date: 2022-08-12 (first contact made via Slack (cop leads channel) by Speaker) 
 - Date: 2022-09-29 (second contact made via LinkedIn by COP Co-lead) 
@@ -31,8 +31,26 @@
 
 ***
 
-- Ciara(Kiki) Salmon
+- Ciara(Kiki) Salmon (Hack for LA Alumni)
 - Employer: Google
 - Date: to make contact 
 - Topic: UX and Accessibility
+
+***
+
+- Ryan Curtis (Hack for LA Alumni)
+- Employer: Microsoft
+- Date: to make contact 
+- Topic: Transitioning to UX Design from a non-design background/different profession 
+
+***
+
+- MERL Center (Contact Bonnie W to initiate contact within MERL)
+- Employer: GitHub Social Impact 
+- Date: to make contact (review list in link & make contact)
+- Topic: Open Source Data Analysis tools that UX Researchers can use 
+- Notes: 
+A community of MERL professionals
+The monitoring, evaluation, research and learning (MERL) Center is a community creating resources about the intersection of MERL and open source, data science and human-centered design, for people of any technology capacity.
+https://merlcenter.org
 
