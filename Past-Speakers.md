@@ -2,6 +2,26 @@
 ## Invited Speakers
 
 ***
+- Jola and Blake
+- Employer: Maze
+- Date: 2022-09-28
+- Topic: UX Design
+- [Recording Folder](https://drive.google.com/drive/folders/1Kdbg9WD34qKrpQx9QICYvLEq5YbGygal?usp=sharing)
+
+***
+
+- Simon Wolfe Taylor
+- Employer: Web3/Crypto space (current), Facebook (former), Twitter (former)
+- Date: 2022-06-01
+- Topic: UX Research
+- [Recording](https://drive.google.com/file/d/1x4kZ6O_EMEDAbGX6lWKIHJC031X8382r/view?usp=sharing)
+- [Transcript](https://drive.google.com/file/d/16OBSSxe4k_-Pqp8B74aoBnLWrBI_5dI1/view?usp=sharing)
+- [Resources](https://docs.google.com/presentation/d/1uVnPf9eFXpZxoxslXxtn9TeJDQbGgIonjepfoj7FkOI/edit?usp=sharing)
+
+***
+
+## Hack for LA Alumni
+***
 
 - Danielle Nedivi
 - Employer: Holland America Line
@@ -24,20 +44,6 @@
 - [Chat](https://drive.google.com/file/d/1RWtB8gt8_eF9Tdl8ivtXfc2naBmknWRs/view?usp=sharing)
 - [Resources] N/A
 
-
-***
-
-- Simon Wolfe Taylor
-- Employer: Web3/Crypto space (current), Facebook (former), Twitter (former)
-- Date: 2022-06-01
-- Topic: UX Research
-- [Recording](https://drive.google.com/file/d/1x4kZ6O_EMEDAbGX6lWKIHJC031X8382r/view?usp=sharing)
-- [Transcript](https://drive.google.com/file/d/16OBSSxe4k_-Pqp8B74aoBnLWrBI_5dI1/view?usp=sharing)
-- [Resources](https://docs.google.com/presentation/d/1uVnPf9eFXpZxoxslXxtn9TeJDQbGgIonjepfoj7FkOI/edit?usp=sharing)
-
-***
-
-## Hack for LA Alumni
 - Nassa Jumpholwong
 - Project: 
 - Employer post HfLA: 
