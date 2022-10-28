@@ -23,6 +23,14 @@
 ## Hack for LA Alumni
 ***
 
+- Maria Elizabeth Rodriguez Beltran #356
+- Employer: The Philadelphia Inquirer 
+- Date: 2022-09-10
+- Topic: Story on transitioning from academia into UX research
+- No Recording, [Session Questions for Speaker](https://github.com/hackforla/UI-UX/issues/356)
+
+***
+
 - Danielle Nedivi
 - Employer: Holland America Line
 - Date: 2022-07-17
