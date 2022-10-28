@@ -27,7 +27,7 @@
 - Employer: The Philadelphia Inquirer 
 - Date: 2022-09-10
 - Topic: Story on transitioning from academia into UX research
-- No Recording, [Session Questions for Speaker](https://github.com/hackforla/UI-UX/issues/356)
+- No Recording permission, [Session Questions for Speaker can be accessed here](https://github.com/hackforla/UI-UX/issues/356)
 
 ***
 
