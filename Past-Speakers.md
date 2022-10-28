@@ -31,6 +31,7 @@
 - [Transcript](https://drive.google.com/file/d/1YF2JdpiGwyjXv1Ufpj6a3NOkVeBlnVW2/view?usp=sharing)
 - [Chat](https://drive.google.com/file/d/1xyzpbhe1D575f27wbwVcnI9duxw15TXQ/view?usp=sharing)
 - [Resources:Design Systems Guide (for Designers)](https://docs.google.com/document/d/1DX41IOWuSZuzk4BfHu36-JwPirdcp_mpS763745kJrc/edit?usp=sharing)
+- [Resources:breaking into UX Research "office hours", by Jennifer Spencer](https://docs.google.com/document/d/1eKARfPGoqEkoXplWZ1d2Q-lyHy-WrTueeYQIKD0DIdM/edit)
 - [Resources:Introducing design systems - THE POWER OF SCALE](https://www.designbetter.co/design-systems-handbook/introducing-design-systems)
 
 ***
