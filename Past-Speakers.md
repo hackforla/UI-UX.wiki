@@ -23,7 +23,7 @@
 ## Hack for LA Alumni
 ***
 
-- Maria Elizabeth Rodriguez Beltran #356
+- Maria Elizabeth Rodriguez Beltran
 - Employer: The Philadelphia Inquirer 
 - Date: 2022-09-10
 - Topic: Story on transitioning from academia into UX research
