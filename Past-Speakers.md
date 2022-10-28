@@ -30,8 +30,8 @@
 - [Recording](https://drive.google.com/file/d/1I_gr_EE5jQVcNLQgL-P8x3X8hkrIG0jR/view?usp=sharing)
 - [Transcript](https://drive.google.com/file/d/1YF2JdpiGwyjXv1Ufpj6a3NOkVeBlnVW2/view?usp=sharing)
 - [Chat](https://drive.google.com/file/d/1xyzpbhe1D575f27wbwVcnI9duxw15TXQ/view?usp=sharing)
-- [Resources](https://docs.google.com/document/d/1DX41IOWuSZuzk4BfHu36-JwPirdcp_mpS763745kJrc/edit?usp=sharing)
-- [Resources](https://www.designbetter.co/design-systems-handbook/introducing-design-systems)
+- [Resources:Design Systems Guide (for Designers)](https://docs.google.com/document/d/1DX41IOWuSZuzk4BfHu36-JwPirdcp_mpS763745kJrc/edit?usp=sharing)
+- [Resources:Introducing design systems - THE POWER OF SCALE](https://www.designbetter.co/design-systems-handbook/introducing-design-systems)
 
 ***
 
