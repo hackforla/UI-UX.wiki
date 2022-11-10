@@ -19,3 +19,5 @@ We are in the process of moving the files from the old to new drive.  Please pul
 
 ## Resources
 - [Research Frameworks](Research-Frameworks)
+- [How to Make a Guide](https://docs.google.com/presentation/d/1vv6XACviHeBM4MUHa1q5TGis8wbPVEL1JI6qNjFMoyo/edit#slide=id.g186bfa21de2_0_0)
+- []()
