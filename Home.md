@@ -13,7 +13,7 @@ We are in the process of moving the files from the old to new drive.  Please pul
 ### Speakers
 - [Past Guest Speakers](past-speakers)
 - [Potential Speakers](potential-speakers)
-- [In house Speakers (from HfLA's UI UX CoP](https://github.com/hackforla/UI-UX/wiki/In-house-Speakers-(from-HfLA's-UI-UX-CoP))
+- [In house Speakers (from HfLA's UI UX CoP)](https://github.com/hackforla/UI-UX/wiki/In-house-Speakers-(from-HfLA's-UI-UX-CoP))
 
 ## Leadership info
 - [UI/UX Community of Practice Co-Leads Guidelines](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
