@@ -12,6 +12,7 @@ We are in the process of moving the files from the old to new drive.  Please pul
 
 ### Speakers
 - [Past Guest Speakers](past-speakers)
+- [Past In-house Speakers from HfLA's UI/UX CoP](in house-speakers)
 - [Potential Speakers](potential-speakers)
 
 ## Leadership info
