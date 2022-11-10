@@ -11,7 +11,7 @@ We are in the process of moving the files from the old to new drive.  Please pul
 - Spreadsheet to Manage the migration: [UI/UX CoP: Drive migration audit](https://docs.google.com/spreadsheets/d/17yoY_IhneDYy3HgXfhCcwgFiJFJ5WDUQnhwCd9ywlp4/edit#gid=0)
 
 ### Speakers
-- [Past Speakers](past-speakers)
+- [Past Guest Speakers](past-speakers)
 - [Potential Speakers](potential-speakers)
 
 ## Leadership info
