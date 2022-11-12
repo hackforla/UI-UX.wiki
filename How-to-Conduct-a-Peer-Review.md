@@ -1,3 +1,4 @@
+```
 ### Setup for a Peer Review
 - [ ] Confirm with UX Lead that this document needs a peer review.
 - [ ] Check if the Issue Overview clearly defines why this document needs to be created or updated. If it is not clear, add that information to the overview in 1-2 sentences.
@@ -24,4 +25,5 @@
      - [ ] For each suggested improvement, provide a link or reference within your comment to justify your suggestion.
 - [ ] Specific to this issue: 
      - [] [REPLACE WITH STEPS THAT ARE SPECIFIC TO THIS ISSUE]
-- [x] Once all the steps have been completed, reach out to the original owner of this issue to determine if they can complete the next steps in the issue.
+- [ ] Once all the steps have been completed, reach out to the original owner of this issue to determine if they can complete the next steps in the issue.
+```
