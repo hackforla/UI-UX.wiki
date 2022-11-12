@@ -1,7 +1,9 @@
-* Add an action item for conducting a peer review.
-* Copy and paste the text below into a comment.
-* Modify steps as needed for the specific draft that needs reviewed.
-* Add issue label "ready for peer review" (if one is available).
+1. Add an action item for conducting a peer review.
+1. Copy and paste the text below into a comment of your issue.
+1. Modify steps as needed for the specific draft that needs reviewed.
+1. Add issue label "ready for peer review" (if one is available).
+1. If you know who the peer reviewer is, then assign them to the issue.
+1. Place issue in "In progress (actively working)" column.
 
 ```
 ### Setup for a Peer Review
