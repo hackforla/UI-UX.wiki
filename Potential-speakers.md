@@ -55,3 +55,8 @@ The monitoring, evaluation, research and learning (MERL) Center is a community c
 https://merlcenter.org
 
 ***
+
+- Hyun Joo Sandy Oh (current UX Researcher at YJN,HfLA)
+- Employer: Has worked as a researcher in the writer’s room for Godfather of Harlem starring Forrest Whitaker
+- Date: Initial contact made via Slack (on Nov 7,2022 - introductions on UI/UX Slack channel by Rabia S) 
+- Topic: Experiences on working on a TV show: Advising the showrunner, exec producers, writers and actors on needed research flow, script development, etc.
