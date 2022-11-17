@@ -24,7 +24,8 @@
 
 ***
 
-- Employer: Contract roles at well-known social media companies
+- Helen Lin
+- Employer: Well-known social media companies (contract roles)
 - Date: 2022-11-16
 - Topic:Reflections and experiences as a UX Researcher 
 - [Recording Folder](https://drive.google.com/drive/u/1/folders/1tt26Nvq8gSj3aQdMupyJqPWL47sK2Ni8)
