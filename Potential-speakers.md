@@ -9,7 +9,7 @@
 - Topic: Working and developing skills as a UX Writer 
 
 ***
-
+INVITED & COMPLETED TALK ON November 16,2022 (Details here: https://github.com/hackforla/UI-UX/wiki/past-speakers)
 - Helen Lin (Hack for LA Alumni)
 - Employer: Meta, ex Tik Tok
 - Date: 2022-08-12 (first contact made via Slack (cop leads channel) by Speaker) 
