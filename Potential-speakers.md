@@ -55,17 +55,5 @@ https://merlcenter.org
 
 ***
 
-## Completed Talks
 
-
-***
-
-INVITED & COMPLETED TALK ON November 16,2022 (Details here: https://github.com/hackforla/UI-UX/wiki/past-speakers)
-- Helen Lin (Hack for LA Alumni)
-- Employer: Meta, ex Tik Tok
-- Date: 2022-08-12 (first contact made via Slack (cop leads channel) by Speaker) 
-- Date: 2022-09-29 (second contact made via LinkedIn by COP Co-lead) 
-- Topic: "It's been a year since the last Q&A and I've gained a LOT of experience since then! I would probably answer some of the questions differently now. I'd be open to either responding/reacting to my old video or doing a fresh Q&A" (Part 2 of speaker's first speaking session with the UI/UX CoP in 2021) 
-
-***
 
