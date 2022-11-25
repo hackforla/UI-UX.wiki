@@ -10,3 +10,6 @@ A place to list tools that our members have used or might use, either on Hack fo
 
 ### Search Research
 - [Research Gate](https://www.researchgate.net/)
+  - Features:
+    - Access over 135 million publication pages and stay up to date with what's happening in your field.
+    - Search by Publications, Authors, Questions
