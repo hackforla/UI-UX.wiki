@@ -1,0 +1,12 @@
+## Tools
+A place to list tools that our members have used or might use, either on Hack for LA projects or out in the rest of the world
+
+### Publish your research
+- [Research Gate](https://www.researchgate.net/)
+  - [Example: Comparing Kanban, 5S and TPS from a software engineering perspective](https://www.researchgate.net/publication/282248142_Comparing_Kanban_5S_and_TPS_from_a_software_engineering_perspective)
+  - Features: 
+    - link to images directly
+    - Get in-depth stats on who's been reading your work and keep track of your citations.
+
+### Search Research
+- [Research Gate](https://www.researchgate.net/)
