@@ -13,3 +13,6 @@ A place to list tools that our members have used or might use, either on Hack fo
   - Features:
     - Access over 135 million publication pages and stay up to date with what's happening in your field.
     - Search by Publications, Authors, Questions
+
+### Research Methods
+- [My Compass Tools](https://taniakhan.ubcarts.ca/wp-content/uploads/sites/2274/2020/08/MyCompass-Tools-PDF-BACI.pdf) - Interview Template
