@@ -23,4 +23,4 @@ We are in the process of moving the files from the old to new drive.  Please pul
 - [Research Frameworks](Research-Frameworks)
 - [How to Make a Guide](https://docs.google.com/presentation/d/1vv6XACviHeBM4MUHa1q5TGis8wbPVEL1JI6qNjFMoyo/edit#slide=id.g186bfa21de2_0_0)
 - [Design Systems: HfLA Figma Kit v1.0](https://github.com/hackforla/design-systems/releases/tag/v1.0)
-- [External Tools](https://github.com/hackforla/UI-UX/wiki/External-Tools
+- [External Tools](https://github.com/hackforla/UI-UX/wiki/External-Tools)
