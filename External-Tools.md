@@ -1,4 +1,4 @@
-## Tools
+## ExternalTools
 A place to list tools that our members have used or might use, either on Hack for LA projects or out in the rest of the world
 
 ### Publish your research
