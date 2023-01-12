@@ -1,6 +1,6 @@
 ## Resource Repository 
-Documenting common & useful resources shared during UI/UX CoP Meetings
-To be shared with the wider UI/UX Community within HfLA
+- Documenting common & useful resources shared during UI/UX CoP Meetings
+- To be shared with the wider UI/UX Community within HfLA
 
 ### UI/UX Mentor Platforms 
 Accessing free mentorship resources
