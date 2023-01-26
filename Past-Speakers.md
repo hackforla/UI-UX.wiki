@@ -24,6 +24,17 @@
 
 ***
 
+- Dr.Sandy Oh
+- Employer: UC Irvine, Researcher for TV Show - Godfather of Harlem
+- Date: 2023-01-25
+- Topic:Knowing your audience: DEI research and empathy in the entertainment industry
+Other details (on the way) 
+- [Recording Folder]()
+- [Resources]()
+- [Generate Questions for 2023-01-18: Dr. Hyun Joo Sandy Oh/UC Irvine](https://github.com/hackforla/UI-UX/issues/400)
+
+***
+
 - Helen Lin
 - Employer: Well-known social media companies (contract roles)
 - Date: 2022-11-16
