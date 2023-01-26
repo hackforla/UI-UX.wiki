@@ -29,7 +29,7 @@
 - Date: 2023-01-25
 - Topic:Knowing your audience: DEI research and empathy in the entertainment industry 
 - [Recording Folder](https://drive.google.com/drive/folders/1cvF0WrWpfPE75BDCtQoduav-zmJvCatu?usp=share_link)
-- [Generate Questions for 2023-01-25: Dr. Hyun Joo Sandy Oh/UC Irvine](https://github.com/hackforla/UI-UX/issues/400)
+- [Questions for Dr. Hyun Joo Sandy Oh/UC Irvine](https://github.com/hackforla/UI-UX/issues/400)
 
 ***
 
