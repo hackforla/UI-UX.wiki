@@ -7,4 +7,5 @@ Accessing free mentorship resources
 - [Key Lime Interactive, LLC - free UX Mentor Day sessions](https://twitter.com/keylimeinteract)
 - [ADP List](https://adplist.org)
 - [UX Coffee Hours](https://storage.googleapis.com/uxcoffeehours.com/site/index.html)
+- [Design Buddies](https://www.designbuddies.community)
 
