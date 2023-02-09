@@ -8,6 +8,7 @@
 | Sara Brady  | CoP co-lead | UX Research |
 | Julia Gab  | CoP co-lead | UX Design |
 | Aparna Gopal  | CoP co-lead | UX Research |
+| Jennifer Nguyen  | CoP co-lead | UX Design |
 
 
 ***
