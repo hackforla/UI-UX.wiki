@@ -26,4 +26,4 @@ We are in the process of moving the files from the old to new drive.  Please pul
 - [External Tools](https://github.com/hackforla/UI-UX/wiki/External-Tools)
 - [Research Operations](research-ops)
 - [Resource Repository (of resources shared during weekly UI/UX CoP Meetings)](https://github.com/hackforla/UI-UX/wiki/Resource-Repository-(of-resources-shared-during-weekly-UI-UX-CoP-Meetings))
--[Workshop Series](https://github.com/hackforla/UI-UX/wiki/Workshop-Series)
+- [Workshop Series](https://github.com/hackforla/UI-UX/wiki/Workshop-Series)
