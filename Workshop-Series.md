@@ -8,6 +8,8 @@
 
 [Portfolio Workshop Resources](https://drive.google.com/drive/u/1/folders/1Bo5RcqKWO-zV8CaTp9a4NpX3sfXW4fqN)
 
+***
 
+[Weekly Meetings & Activities](https://drive.google.com/drive/u/1/folders/1L4AH9tezDkx0NXnZyAXexPcRPLxnBpx2)
 
 
