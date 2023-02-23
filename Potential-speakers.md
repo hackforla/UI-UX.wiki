@@ -4,6 +4,24 @@
 
 ## To be Invited Speakers
 
+***
+
+- Kara Pernice
+- Employer: Senior Vice President at Nielsen Norman Group
+- Date: to make contact 
+- Topic: Research Ops
+Author of NN/g Article:Research Repositories for Tracking UX Research and Growing Your ResearchOps
+NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
+
+***
+
+- Kate Kaplan
+- Employer: Insights Architect at Nielsen Norman Group
+- Date: to make contact 
+- Topic: Research Ops
+Author of NN/g Article: ResearchOps 101
+NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
+
 
 ***
 
@@ -36,13 +54,6 @@
 A community of MERL professionals
 The monitoring, evaluation, research and learning (MERL) Center is a community creating resources about the intersection of MERL and open source, data science and human-centered design, for people of any technology capacity.
 https://merlcenter.org
-
-***
-
-- Hyun Joo Sandy Oh (current UX Researcher at YJN,HfLA)
-- Employer: Has worked as a researcher in the writer’s room for Godfather of Harlem starring Forrest Whitaker
-- Date: Initial contact made via Slack (on Nov 7,2022 - introductions on UI/UX Slack channel by Rabia S) 
-- Topic: Experiences on working on a TV show: Advising the showrunner, exec producers, writers and actors on needed research flow, script development, etc.
 
 ***
 
