@@ -1,13 +1,4 @@
 # Potential Speakers
-## Invited Speakers
-
-***
-
-- Laura Costantino
-- Employer: Google
-- Date: 2022-06-02 (first contact made via email) 
-- Topic: Working and developing skills as a UX Writer 
-
 
 ***
 
@@ -54,6 +45,15 @@ https://merlcenter.org
 - Topic: Experiences on working on a TV show: Advising the showrunner, exec producers, writers and actors on needed research flow, script development, etc.
 
 ***
+
+## Invited Speakers
+
+***
+
+- Laura Costantino
+- Employer: Google
+- Date: 2022-06-02 (first contact made via email) 
+- Topic: Working and developing skills as a UX Writer 
 
 
 
