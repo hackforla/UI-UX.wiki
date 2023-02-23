@@ -10,7 +10,7 @@
 
 ***
 
-Weekly Meetings & Activities
+**Weekly Meetings & Activities**
 
 Feb 22, 2023
 [Types of Questions - Qualitative vs Quantitative, Closed vs Open, Leading vs Non-leading](https://drive.google.com/drive/u/1/folders/1L4AH9tezDkx0NXnZyAXexPcRPLxnBpx2)
