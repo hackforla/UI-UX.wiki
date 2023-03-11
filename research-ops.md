@@ -9,4 +9,4 @@ Also called Research Ops
 - Internship: https://github.com/hackforla/internship/wiki/Research
 
 ### The ultimate ResearchOps checklist
-- [by Optimal Workshop](https://www.optimalworkshop.com/learn/ebooks/the-ultimate-researchops-checklist/)
+- [By Optimal Workshop](https://www.optimalworkshop.com/learn/ebooks/the-ultimate-researchops-checklist/)
