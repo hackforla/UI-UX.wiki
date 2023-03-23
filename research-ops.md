@@ -11,7 +11,7 @@ Also called Research Ops
 ### Resources
 
 * **The ultimate ResearchOps checklist**
-- [By Optimal Workshop](https://www.optimalworkshop.com/learn/ebooks/the-ultimate-researchops-checklist/)
+[By Optimal Workshop](https://www.optimalworkshop.com/learn/ebooks/the-ultimate-researchops-checklist/)
 
 * [HOW TO KANBAN FOR SUCCESSFUL OPEN SOURCE PROJECTS](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit?pli=1#heading=h.k8rfljmgjkdp)
 
