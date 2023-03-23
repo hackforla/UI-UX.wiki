@@ -8,5 +8,14 @@ Also called Research Ops
 ### Teams at Hack for LA that are doing it
 - Internship: https://github.com/hackforla/internship/wiki/Research
 
-### The ultimate ResearchOps checklist
+### Resources
+
+* **The ultimate ResearchOps checklist**
 - [By Optimal Workshop](https://www.optimalworkshop.com/learn/ebooks/the-ultimate-researchops-checklist/)
+
+* [HOW TO KANBAN FOR SUCCESSFUL OPEN SOURCE PROJECTS](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit?pli=1#heading=h.k8rfljmgjkdp)
+
+### Training Modules to upskill in ReOps
+[Best practices from TWE Project](https://drive.google.com/drive/u/1/folders/1nXhFnKa5k7RB12KMYtWrhDJUTz2DpwXM)
+
+
