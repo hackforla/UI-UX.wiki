@@ -6,22 +6,10 @@
 
 ***
 
-- Kara Pernice
-- Employer: Senior Vice President at Nielsen Norman Group
-- Date: to make contact 
-- Topic: Research Ops
-Author of NN/g Article:Research Repositories for Tracking UX Research and Growing Your ResearchOps
-NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
-
-***
-
-- Kate Kaplan
-- Employer: Insights Architect at Nielsen Norman Group
-- Date: to make contact 
-- Topic: Research Ops
-Author of NN/g Article: ResearchOps 101
-NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
-
+- Ciara(Kiki) Salmon (Hack for LA Alumni)
+- Employer: Google
+- Date: March 2023, Invited, Talk in April 2023
+- Topic: UX and Accessibility
 
 ***
 
@@ -29,13 +17,6 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 - Employer: Caplena: Analyze free text comments through AI
 - Date: to make contact 
 - Topic: Demo, text analysis tool for customer experience feedback.
-
-***
-
-- Ciara(Kiki) Salmon (Hack for LA Alumni)
-- Employer: Google
-- Date: to make contact 
-- Topic: UX and Accessibility
 
 ***
 
@@ -63,8 +44,27 @@ https://merlcenter.org
 
 - Laura Costantino
 - Employer: Google
-- Date: 2022-06-02 (first contact made via email) 
+- Date: 2022-06-02 (first contact made via emails, speaker unable to make it ) 
 - Topic: Working and developing skills as a UX Writer 
+
+***
+
+- Kara Pernice
+- Employer: Senior Vice President at Nielsen Norman Group
+- Date: March 2023, Speaker responded, not available to give take unto Fall. UI/UX CoP will be revisiting speaker in Fall.
+- Topic: Research Ops
+Author of NN/g Article:Research Repositories for Tracking UX Research and Growing Your ResearchOps
+NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
+
+***
+
+- Kate Kaplan 
+- Employer: Insights Architect at Nielsen Norman Group
+- Date: March 2023, No response
+- Topic: Research Ops
+Author of NN/g Article: ResearchOps 101
+NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
+
 
 
 
