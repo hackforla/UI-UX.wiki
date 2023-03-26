@@ -5,11 +5,11 @@
 
 - Sara Brady & Yingjie Ou
 - Project at HfLA: [Tech Work Experience TWE/Internship](https://github.com/hackforla/internship/wiki/Research) 
-Date: 2023-03-22 [PART 1]
+- Date: 2023-03-22 [PART 1]
 - Topic: Training Modules Series: ReOps - Best Practices from the TWE Project 
 - [Recording](https://drive.google.com/file/d/12b6a0iT01uJiKVfDN_6wPmmZZP1EWJxU/view?usp=share_link)
 - [Resources](https://github.com/hackforla/UI-UX/issues/427)
-Date: 2023-04-12 [PART 2:[COMING SOON]]
+- Date: 2023-04-12 [PART 2:[COMING SOON]]
 - Topic: Training Modules Series: ReOps - Best Practices from the TWE Project 
 - [Recording]()
 - [Transcript]()
