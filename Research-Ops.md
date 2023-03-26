@@ -2,15 +2,15 @@
 Also called Research Ops
 
 ### Understanding why we do it
-- Neilson Norman Group Article about the importance of [Research Repositories for Tracking UX Research and Growing Your ResearchOps](https://www.nngroup.com/articles/research-repositories/)
-- ResearchOps 101 [ResearchOps refers to the orchestration and optimization of people, processes, and craft in order to amplify the value and impact of research at scale](https://www.nngroup.com/articles/research-ops-101/)
+- Neilson Norman Group Article about the importance of: [Research Repositories for Tracking UX Research and Growing Your ResearchOps](https://www.nngroup.com/articles/research-repositories/)
+- ResearchOps 101: [ResearchOps refers to the orchestration and optimization of people, processes, and craft in order to amplify the value and impact of research at scale](https://www.nngroup.com/articles/research-ops-101/)
 
 ### Teams at Hack for LA that are doing it
 - [TWE/Internship](https://github.com/hackforla/internship/wiki/Research)
 
 ### Resources
 
-* **The ultimate ResearchOps checklist**
+* **The ultimate ResearchOps checklist:**
 [By Optimal Workshop](https://www.optimalworkshop.com/learn/ebooks/the-ultimate-researchops-checklist/)
 
 * [HOW TO KANBAN FOR SUCCESSFUL OPEN SOURCE PROJECTS](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit?pli=1#heading=h.k8rfljmgjkdp)
