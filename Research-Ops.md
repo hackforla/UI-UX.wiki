@@ -16,6 +16,6 @@ Also called Research Ops
 * [HOW TO KANBAN FOR SUCCESSFUL OPEN SOURCE PROJECTS](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit?pli=1#heading=h.k8rfljmgjkdp)
 
 ### Training Modules to upskill in ReOps
-[Best practices from TWE Project](https://drive.google.com/drive/u/1/folders/1nXhFnKa5k7RB12KMYtWrhDJUTz2DpwXM)
+* [Best practices from TWE Project](https://drive.google.com/drive/u/1/folders/1nXhFnKa5k7RB12KMYtWrhDJUTz2DpwXM)
 
 
