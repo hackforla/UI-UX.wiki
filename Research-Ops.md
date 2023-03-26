@@ -6,7 +6,7 @@ Also called Research Ops
 - ResearchOps 101 [ResearchOps refers to the orchestration and optimization of people, processes, and craft in order to amplify the value and impact of research at scale](https://www.nngroup.com/articles/research-ops-101/)
 
 ### Teams at Hack for LA that are doing it
-- Internship: https://github.com/hackforla/internship/wiki/Research
+- [TWE/Internship](https://github.com/hackforla/internship/wiki/Research)
 
 ### Resources
 
