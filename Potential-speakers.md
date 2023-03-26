@@ -51,7 +51,7 @@ https://merlcenter.org
 
 - Kara Pernice
 - Employer: Senior Vice President at Nielsen Norman Group
-- Date: March 2023, Speaker responded, not available to give take unto Fall. UI/UX CoP will be revisiting speaker in Fall.
+- Date: March 2023, Speaker responded, not available to give talk until Fall. UI/UX CoP will be revisiting speaker in Fall.
 - Topic: Research Ops
 Author of NN/g Article:Research Repositories for Tracking UX Research and Growing Your ResearchOps
 NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
