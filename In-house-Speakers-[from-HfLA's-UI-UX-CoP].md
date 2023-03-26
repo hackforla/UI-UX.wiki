@@ -3,12 +3,20 @@
 
 ***
 
-- Briel Kobal
-- Project at HfLA: 
-- Date: 2022-11-09
-- Topic: Experiences and benefits of working on a Guide
-- [Recording](https://drive.google.com/drive/u/1/folders/1m5ln3Uyjeh5Ide6jZpuGgtM7UrGdS547)
-- [Transcript](https://drive.google.com/drive/u/1/folders/1m5ln3Uyjeh5Ide6jZpuGgtM7UrGdS547)
+- Sara Brady & Yingjie Ou
+- Project at HfLA: [Tech Work Experience TWE/Internship](https://github.com/hackforla/internship/wiki/Research)
+
+PART 1: 
+- Date: 2023-03-22
+- Topic: Training Modules Series: ReOps - Best Practices from the TWE Project 
+- [Recording](https://drive.google.com/file/d/12b6a0iT01uJiKVfDN_6wPmmZZP1EWJxU/view?usp=share_link)
+- [Resources](https://github.com/hackforla/UI-UX/issues/427)
+
+PART 2:[COMING SOON]
+- Date: 2023-04-12
+- Topic: Training Modules Series: ReOps - Best Practices from the TWE Project 
+- [Recording]()
+- [Transcript]()
 - [Resources]()
 
 ***
