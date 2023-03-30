@@ -9,3 +9,7 @@ Accessing free mentorship resources
 - [UX Coffee Hours](https://storage.googleapis.com/uxcoffeehours.com/site/index.html)
 - [Design Buddies](https://www.designbuddies.community)
 
+## UX Writing 
+- GUIDELINES > CHOOSE YOUR WORDS CAREFULLY 
+[Use simple words and phrases](https://www.plainlanguage.gov/guidelines/words/use-simple-words-phrases/)
+
