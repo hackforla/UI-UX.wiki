@@ -12,4 +12,5 @@ Accessing free mentorship resources
 ## UX Writing 
 - GUIDELINES > CHOOSE YOUR WORDS CAREFULLY:  
 [Use simple words and phrases](https://www.plainlanguage.gov/guidelines/words/use-simple-words-phrases/)
+When you’re making word choices, pick the familiar or commonly used word over the unusual or obscure. There are many lists of complex words and suggested substitutes, like the one [below](https://www.plainlanguage.gov/guidelines/words/use-simple-words-phrases/). See also the lists in Kimble (2006).
 
