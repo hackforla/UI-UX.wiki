@@ -10,6 +10,6 @@ Accessing free mentorship resources
 - [Design Buddies](https://www.designbuddies.community)
 
 ## UX Writing 
-- GUIDELINES > CHOOSE YOUR WORDS CAREFULLY 
+- GUIDELINES > CHOOSE YOUR WORDS CAREFULLY:  
 [Use simple words and phrases](https://www.plainlanguage.gov/guidelines/words/use-simple-words-phrases/)
 
