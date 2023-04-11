@@ -7,11 +7,11 @@
 
 
 ### UI/UX Mentor Platforms 
-Accessing _free mentorship resources_
-- [Key Lime Interactive, LLC - free UX Mentor Day sessions](https://twitter.com/keylimeinteract)
-- [ADP List](https://adplist.org)
-- [UX Coffee Hours](https://storage.googleapis.com/uxcoffeehours.com/site/index.html)
-- [Design Buddies](https://www.designbuddies.community)
+- Accessing _free mentorship resources_
+* [Key Lime Interactive, LLC - free UX Mentor Day sessions](https://twitter.com/keylimeinteract)
+* [ADP List](https://adplist.org)
+* [UX Coffee Hours](https://storage.googleapis.com/uxcoffeehours.com/site/index.html)
+* [Design Buddies](https://www.designbuddies.community)
 
 ## UX Writing 
 - GUIDELINES > CHOOSE YOUR WORDS CAREFULLY:  
