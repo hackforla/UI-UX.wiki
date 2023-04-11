@@ -1,4 +1,4 @@
-## Resource Repository 
+# Resource Repository 
 - Documenting common & useful resources shared during UI/UX CoP Meetings
 - To be shared with the wider UI/UX Community within HfLA
 
@@ -6,8 +6,8 @@
 ***
 
 
-### UI/UX Mentor Platforms 
-- Accessing _free mentorship resources_
+## UI/UX Mentor Platforms 
+Accessing _free mentorship resources_
 * [Key Lime Interactive, LLC - free UX Mentor Day sessions](https://twitter.com/keylimeinteract)
 * [ADP List](https://adplist.org)
 * [UX Coffee Hours](https://storage.googleapis.com/uxcoffeehours.com/site/index.html)
