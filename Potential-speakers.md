@@ -20,13 +20,6 @@
 
 ***
 
-- Ciara(Kiki) Salmon (Hack for LA Alumni)
-- Employer: Google
-- Date: March 2023, Invited, Talk in April 2023
-- Topic: UX and Accessibility
-
-***
-
 - Misel Marusic
 - Employer: Caplena: Analyze free text comments through AI
 - Date: to make contact 
@@ -79,6 +72,14 @@ NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
 Author of NN/g Article: ResearchOps 101
 NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 
+***
+
+- Ciara(Kiki) Salmon (Hack for LA Alumni)
+- Employer: Google
+- Date: March 2023, Invited, Talk in April 2023
+- Topic: UX and Accessibility
+
+***
 
 
 
