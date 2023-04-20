@@ -8,14 +8,14 @@
 
 - John Holleman
 - Employer: ServiceNow Senior Product Design Manager
-- Date: to make contact
+- Date: April 2023, Invited, pending response
 - Topic: Recruiting UX/UI
 
 ***
 
 - Jessica Scherer
 - Employer: ServiceNow Sr. Technical Recruiter
-- Date: to make contact
+- Date: April 2023, Invited, pending response
 - Topic: Recruiting UX/UI
 
 ***
