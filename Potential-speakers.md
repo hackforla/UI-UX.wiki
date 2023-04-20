@@ -6,6 +6,20 @@
 
 ***
 
+- John Holleman
+- Employer: ServiceNow Senior Product Design Manager
+- Date: to make contact
+- Topic: Recruiting UX/UI
+
+***
+
+- Jessica Scherer
+- Employer: ServiceNow Sr. Technical Recruiter
+- Date: to make contact
+- Topic: Recruiting UX/UI
+
+***
+
 - Ciara(Kiki) Salmon (Hack for LA Alumni)
 - Employer: Google
 - Date: March 2023, Invited, Talk in April 2023
