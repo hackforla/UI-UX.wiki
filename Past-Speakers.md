@@ -24,6 +24,15 @@
 
 ***
 
+- Ciara(Kiki) Salmon 
+- Employer: Ciara (Kiki) Salmon is a user experience researcher at a contract agency who conducts research for companies such as Google.
+- Date: 2023-04-26
+- Topic: Accessibility in UX
+- [Recording Folder]()
+- [Resources](https://github.com/hackforla/UI-UX/issues/428#issuecomment-1524406029)
+- [Audience Questions](https://github.com/hackforla/UI-UX/issues/428)
+***
+
 - Dr.Sandy Oh
 - Employer: UC Irvine, Researcher for TV Show - Godfather of Harlem
 - Date: 2023-01-25
