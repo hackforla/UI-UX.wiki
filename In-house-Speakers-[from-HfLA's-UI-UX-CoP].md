@@ -9,7 +9,7 @@
 - Topic: Training Modules Series: ReOps - Best Practices from the TWE Project [PART 1]
 - [Recording](https://drive.google.com/file/d/12b6a0iT01uJiKVfDN_6wPmmZZP1EWJxU/view?usp=share_link)
 - [Resources](https://github.com/hackforla/UI-UX/issues/427)
-- Date: 2023-04-12 **[PART 2 (COMING SOON)]**
+- Date: 2023-04-12 **[PART 2]**
 - Topic: Training Modules Series: ReOps - Best Practices from the TWE Project [PART 2]
 - [Recording]()
 - [Transcript]()
