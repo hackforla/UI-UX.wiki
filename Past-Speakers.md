@@ -28,7 +28,7 @@
 - Employer: Ciara (Kiki) Salmon is a user experience researcher at a contract agency who conducts research for companies such as Google.
 - Date: 2023-04-26
 - Topic: Accessibility in UX
-- [Recording Folder]()
+- [Recording Folder](https://drive.google.com/drive/u/1/folders/1bGkUUaataAUVO1-_DBhfux_Yf6STYXXC)
 - [Resources](https://github.com/hackforla/UI-UX/issues/428#issuecomment-1524406029)
 - [Audience Questions](https://github.com/hackforla/UI-UX/issues/428)
 ***
