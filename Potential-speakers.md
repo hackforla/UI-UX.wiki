@@ -6,6 +6,27 @@
 
 ***
 
+- Founders of Wonsulting  
+- Employer: Wonsulting
+- Date: To make contact 
+- Topic: Resume & Interview support, using AI
+
+***
+
+- Khaliya McCall
+- Employer: Creative People
+- Date: To make contact 
+- Topic: UX Recruiter
+
+***
+
+- Jared Tredly 
+- Employer: Bamboo Crowd
+- Date: To make contact 
+- Topic: Recruiter: UX Design/Product Design 
+
+***
+
 - John Holleman
 - Employer: ServiceNow Senior Product Design Manager
 - Date: April 2023, Invited, pending response
