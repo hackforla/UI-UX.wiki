@@ -95,12 +95,5 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 
 ***
 
-- Ciara(Kiki) Salmon (Hack for LA Alumni)
-- Employer: Google
-- Date: March 2023, Invited, Talk in April 2023
-- Topic: UX and Accessibility
-
-***
-
 
 
