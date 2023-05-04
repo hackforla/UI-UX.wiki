@@ -4,12 +4,6 @@
 
 ## To be Invited Speakers
 
-***
-
-- Founders of Wonsulting  
-- Employer: Wonsulting
-- Date: To make contact 
-- Topic: Resume & Interview support, using AI
 
 ***
 
@@ -38,13 +32,6 @@
 - Employer: ServiceNow Sr. Technical Recruiter
 - Date: April 2023, Invited, pending response
 - Topic: Recruiting UX/UI
-
-***
-
-- Misel Marusic
-- Employer: Caplena: Analyze free text comments through AI
-- Date: to make contact 
-- Topic: Demo, text analysis tool for customer experience feedback.
 
 ***
 
@@ -95,5 +82,14 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 
 ***
 
+- Misel Marusic
+- Employer: Caplena: Analyze free text comments through AI
+- Date: to make contact (does not align with HfLA non-profit goals)
+- Topic: Demo, text analysis tool for customer experience feedback.
 
+***
 
+- Founders of Wonsulting  
+- Employer: Wonsulting
+- Date: To make contact (does not align with HfLA non-profit goals)
+- Topic: Resume & Interview support, using AI
