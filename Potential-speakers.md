@@ -93,3 +93,5 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 - Employer: Wonsulting
 - Date: To make contact (does not align with HfLA non-profit goals)
 - Topic: Resume & Interview support, using AI
+
+***
