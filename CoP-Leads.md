@@ -5,10 +5,10 @@
 | Name          | Role         | Type|
 | ------------- | -------------| ------------- |
 | Bonnie Wolfe  | Agile Coach | Program Management |
-| Sara Brady  | CoP co-lead | UX Research |
-| Julia Gab  | CoP co-lead | UX Design |
-| Aparna Gopal  | CoP co-lead | UX Research |
-| Jennifer Nguyen  | CoP co-lead | UX Design |
+| Sara Brady  | CoP Co-lead | UX Research |
+| Julia Gab  | CoP Co-lead | UX Design |
+| Aparna Gopal  | CoP Co-lead | UX Research |
+| Jennifer Nguyen  | CoP Co-lead | UX Design |
 
 
 ***
