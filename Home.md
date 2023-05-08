@@ -1,8 +1,6 @@
 ## Welcome to the UI-UX wiki!
 
-## Member info
-
-### Speakers
+## Guest Speakers
 - [Past Guest Speakers](past-speakers)
 - [Potential Speakers](potential-speakers)
 - [In-house Speakers [from HfLA's UI/UX CoP]](https://github.com/hackforla/UI-UX/wiki/In-house-Speakers-%5Bfrom-HfLA's-UI-UX-CoP%5D)
@@ -19,6 +17,8 @@
 - [Research Operations](research-ops)
 - [Resource Repository (of resources shared during weekly UI/UX CoP Meetings)](https://github.com/hackforla/UI-UX/wiki/Resource-Repository-(of-resources-shared-during-weekly-UI-UX-CoP-Meetings))
 - [Workshop Series](https://github.com/hackforla/UI-UX/wiki/Workshop-Series)
+
+## Member info
 
 ### Google Drives
 We are in the process of moving the files from the old to new drive.  Please pull all new files into the new drive
