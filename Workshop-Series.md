@@ -10,10 +10,11 @@
 
 ***
 
-**Weekly Meetings & Activities**
+**Weekly Activities & Workshops**
+| Date          | Topic         | 
+| ------------- | ------------- | 
+| Feb 22, 2023  | [Types of Questions - Qualitative vs Quantitative, Closed vs Open, Leading vs Non-leading](https://drive.google.com/drive/u/1/folders/1L4AH9tezDkx0NXnZyAXexPcRPLxnBpx2) | 
+| April - May, 2023 | [Sustainable Development Goals (SDGs) for UI/UX CoP](https://github.com/hackforla/UI-UX/issues/457) | 
 
-* Feb 22, 2023: 
-[Types of Questions - Qualitative vs Quantitative, Closed vs Open, Leading vs Non-leading](https://drive.google.com/drive/u/1/folders/1L4AH9tezDkx0NXnZyAXexPcRPLxnBpx2)
-* April - May, 2023: [Sustainable Development Goals (SDGs) for UI/UX CoP](https://github.com/hackforla/UI-UX/issues/457)
 
 
