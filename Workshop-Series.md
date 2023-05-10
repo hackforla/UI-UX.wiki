@@ -1,20 +1,16 @@
 # Workshop Series UI/UX Community of Practice 
 
-***
-
-[Interview Workshop Resources](https://drive.google.com/drive/u/1/folders/1d6e8NN19VS3u3Z8KO_695D9BvpdWbbjs)
-
-***
-
-[Portfolio Workshop Resources](https://drive.google.com/drive/u/1/folders/1Bo5RcqKWO-zV8CaTp9a4NpX3sfXW4fqN)
-
-***
-
 **Weekly Activities & Workshops**
 | Date          | Topic         | 
 | ------------- | ------------- | 
 | Feb 22, 2023  | [Types of Questions - Qualitative vs Quantitative, Closed vs Open, Leading vs Non-leading](https://drive.google.com/drive/u/1/folders/1L4AH9tezDkx0NXnZyAXexPcRPLxnBpx2) | 
 | April - May, 2023 | [Sustainable Development Goals (SDGs) for UI/UX CoP](https://github.com/hackforla/UI-UX/issues/457) | 
+
+***
+
+## Resources
+* [Interview Workshop Resources](https://drive.google.com/drive/u/1/folders/1d6e8NN19VS3u3Z8KO_695D9BvpdWbbjs)
+* [Portfolio Workshop Resources](https://drive.google.com/drive/u/1/folders/1Bo5RcqKWO-zV8CaTp9a4NpX3sfXW4fqN)
 
 
 
