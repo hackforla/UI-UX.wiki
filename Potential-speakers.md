@@ -48,8 +48,8 @@
 
 ***
 
-- MERL Center (Contact Bonnie W to initiate contact within MERL)
-- Employer: GitHub Social Impact 
+- MERL Center,GitHub Social Impact (Contact Bonnie W to initiate contact within MERL)
+- Employer: [Civic Tech Structure](https://socialimpact.github.com/insights/merl-center-move/)
 - Date: to make contact (review list in link & make contact)
 - Topic: Open Source Data Analysis tools that UX Researchers can use 
 - Notes: 
