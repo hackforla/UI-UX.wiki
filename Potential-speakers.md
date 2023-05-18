@@ -4,6 +4,12 @@
 
 ## To be Invited Speakers
 
+***
+
+- Sarah Kessler
+- Employer: Gympass
+- Date: To make contact 
+- Topic: UX Writer - Journey, job search & day-to-day 
 
 ***
 
