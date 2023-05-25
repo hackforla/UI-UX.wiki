@@ -1,14 +1,14 @@
 ## Welcome to the UI-UX wiki!
 
+## Leadership info
+- [UI/UX Community of Practice Co-Leads Guidelines](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
+- [UI/UX Community of Practice Leads](https://github.com/hackforla/UI-UX/wiki/CoP-Leads)
+
 ## Guest Speakers
 - [Past Guest Speakers](past-speakers)
 - [Potential Speakers](potential-speakers)
 - [In-house Speakers [from HfLA's UI/UX CoP]](https://github.com/hackforla/UI-UX/wiki/In-house-Speakers-%5Bfrom-HfLA's-UI-UX-CoP%5D)
 - [Questions for Guest Speakers from UI/UX CoP Members](https://github.com/hackforla/UI-UX/issues/355#issue-1368671683)
-
-## Leadership info
-- [UI/UX Community of Practice Co-Leads Guidelines](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
-- [UI/UX Community of Practice Leads](https://github.com/hackforla/UI-UX/wiki/CoP-Leads)
 
 ## Resources
 - [Research Frameworks](Research-Frameworks)
