@@ -5,6 +5,7 @@
 - [UI/UX Community of Practice Leads](https://github.com/hackforla/UI-UX/wiki/CoP-Leads)
 
 ## Guest Speakers
+- [Speaker Instructions](Speaker-Instructions)
 - [Past Guest Speakers](past-speakers)
 - [Potential Speakers](potential-speakers)
 - [In-house Speakers [from HfLA's UI/UX CoP]](https://github.com/hackforla/UI-UX/wiki/In-house-Speakers-%5Bfrom-HfLA's-UI-UX-CoP%5D)
