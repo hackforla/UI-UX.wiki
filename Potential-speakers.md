@@ -6,6 +6,20 @@
 
 ***
 
+- Jessa (Engelberg) Anderson, PhD
+- Employer: ServiceNow
+- Date: To make contact 
+- Topic: Staff AI UX Researcher, exploring human centered AI products/solutions
+
+***
+
+- Susan Farrell
+- Employer: mmhmm.app, previously NN/g & All Turtles
+- Date: To make contact 
+- Topic: Exploring Artificial Intelligence in UX, maybe specifically UX research or AI products
+
+***
+
 - Sarah Kessler
 - Employer: Gympass
 - Date: To make contact 
