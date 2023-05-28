@@ -28,6 +28,13 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
 * [In-house Speakers [from HfLA's UI/UX CoP]](https://github.com/hackforla/UI-UX/wiki/In-house-Speakers-%5Bfrom-HfLA's-UI-UX-CoP%5D)
 
 ## Guidelines for Talks
+### Structure
+
+### Time
+*  The UI/UX CoP meets for one hour. 
+*  Because other meetings are scheduled for the same Zoom account, we cannot guarantee that the Zoom meeting will go beyond one hour. 
+*  We recommend planning to deliver a 30 minute talk, leaving about 20-25 minutes for Q&A. However, you may decide to adjust the talk-to-Q&A ratio.
+
 ### Formality
 *  Talks given to the UI/UX CoP have no defined structure. 
 *  Level of formality is entirely up to you. Past examples have included:
@@ -44,8 +51,3 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
 *  In most cases, we announce talks internally via our [ui-ux Slack Channel](https://hackforla.slack.com/archives/C017ESHSMNG). This means that only UI/UX CoP members would have access to the Zoom link. 
 *  Depending on your preference, we may decide to announce the talk via our Meetup account. This would allow individuals from the general public to attend the talk. 
 *  Work with the CoP Co-Leads to decide how open or closed you would like to make your talk available to others.
-
-### Time
-*  The UI/UX CoP meets for one hour. 
-*  Because other meetings are scheduled for the same Zoom account, we cannot guarantee that the Zoom meeting will go beyond one hour. 
-*  We recommend planning to deliver a 30 minute talk, leaving about 20-25 minutes for Q&A. However, you may decide to adjust the talk-to-Q&A ratio.
