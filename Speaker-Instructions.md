@@ -33,7 +33,7 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
 *  The CoP Co-Leads will collate the questions into common themes and send the list of questions back to the speaker who then develops a structure of their talk based upon the common questions.
 *  In order to give enough time for this format to work, we recommend the following timeline:
    *  **3-4 weeks before talk:** Speaker agrees and consents to delivering a talk based upon a particular topic.
-   *  **2-3 weeks before talk:** Co-Leads develop Q&A issue and send to UI/UX members via the ui-ux Slack Channel.
+   *  **2-3 weeks before talk:** Co-Leads develop Q&A issue and send to UI/UX members via the ui-ux Slack Channel (see [example Slack announcement](https://github.com/hackforla/UI-UX/issues/355#issuecomment-1311371880)).
    *  **1-2 weeks before talk:** Co-Leads organize the questions into themes and send back to the speaker.
    *  **Day of talk:** Speaker delivers talk based upon questions.
    *  **Day of talk:** Late arriving questions are added to the Q&A time at the end of the speaker's presentation.
