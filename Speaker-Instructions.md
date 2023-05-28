@@ -29,7 +29,7 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
 
 ## Guidelines for Talks
 ### Structure
-*  The structure is up to the speaker. However, a format that has worked in the past has been to send a GitHub issues to UI/UX CoP members a head of time that collects questions.
+*  The structure is up to the speaker. However, a format that has worked in the past has been to send [a GitHub issue](https://github.com/hackforla/UI-UX/issues/355#issue-1368671683) to UI/UX CoP members a head of time that collects questions.
 *  The CoP Co-Leads will collate the questions into common themes and send the list of questions back to the speaker who then develops a structure of their talk based upon the common questions.
 *  In order to give enough time for this format to work, we recommend the following timeline:
    *  **3-4 weeks before talk:** Speaker agrees and consents to delivering a talk based upon a particular topic.
