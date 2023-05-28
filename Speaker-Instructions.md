@@ -29,10 +29,19 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
 
 ## Guidelines for Talks
 ### Structure
+*  The structure is up to the speaker. However, a format that has worked in the past has been to send a GitHub issues to UI/UX CoP members a head of time that collects questions.
+*  The CoP Co-Leads will collate the questions into common themes and send the list of questions back to the speaker who then develops a structure of their talk based upon the common questions.
+*  In order to give enough time for this format to work, we recommend the following timeline:
+   *  **3-4 weeks before talk:** Speaker agrees and consents to delivering a talk based upon a particular topic.
+   *  **2-3 weeks before talk:** Co-Leads develop Q&A issue and send to UI/UX members via the ui-ux Slack Channel.
+   *  **1-2 weeks before talk:** Co-Leads organize the questions into themes and send back to the speaker.
+   *  **Day of talk:** Speaker delivers talk based upon questions.
+   *  **Day of talk:** Late arriving questions are added to the Q&A time at the end of the speaker's presentation.
+*  *If you require more or less time, please let the Co-Leads know.*
 
-### Time
+### Timing
 *  The UI/UX CoP meets for one hour. 
-*  Because other meetings are scheduled for the same Zoom account, we cannot guarantee that the Zoom meeting will go beyond one hour. 
+*  We cannot guarantee that the Zoom meeting will go beyond one hour due to other HfLA meetings being scheduled on the same Zoom account.
 *  We recommend planning to deliver a 30 minute talk, leaving about 20-25 minutes for Q&A. However, you may decide to adjust the talk-to-Q&A ratio.
 
 ### Formality
@@ -51,3 +60,10 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
 *  In most cases, we announce talks internally via our [ui-ux Slack Channel](https://hackforla.slack.com/archives/C017ESHSMNG). This means that only UI/UX CoP members would have access to the Zoom link. 
 *  Depending on your preference, we may decide to announce the talk via our Meetup account. This would allow individuals from the general public to attend the talk. 
 *  Work with the CoP Co-Leads to decide how open or closed you would like to make your talk available to others.
+
+## Consent
+*  The consent form for speakers includes the following:
+   *  Advertising your presentation
+   *  Recording audio and video files
+   *  Sharing and storing presentation materials
+*  Link: [Speaker Consent Form for Presentation](https://forms.gle/D1cEUCDUzW2ZvjU86)
