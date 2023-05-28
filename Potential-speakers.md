@@ -8,7 +8,7 @@
 
 - Jessa (Engelberg) Anderson, PhD
 - Employer: ServiceNow
-- Date: To make contact 
+- Date: May 2023, pending response
 - Topic: Staff AI UX Researcher, exploring human centered AI products/solutions
 
 ***
