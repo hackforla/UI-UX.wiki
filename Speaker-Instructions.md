@@ -62,8 +62,9 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
 *  Work with the CoP Co-Leads to decide how open or closed you would like to make your talk available to others.
 
 ## Consent
+*  Link: [Speaker Consent Form for Presentation](https://forms.gle/D1cEUCDUzW2ZvjU86)
 *  The consent form for speakers includes the following:
    *  Advertising your presentation
    *  Recording audio and video files
    *  Sharing and storing presentation materials
-*  Link: [Speaker Consent Form for Presentation](https://forms.gle/D1cEUCDUzW2ZvjU86)
+*  You will be given an opportunity on the form to provide specific instructions or accommodations.
