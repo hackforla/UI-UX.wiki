@@ -15,7 +15,7 @@
 
 - Susan Farrell
 - Employer: mmhmm.app, previously NN/g & All Turtles
-- Date: To make contact 
+- Date: May 2023, pending response 
 - Topic: Exploring Artificial Intelligence in UX, maybe specifically UX research or AI products
 
 ***
