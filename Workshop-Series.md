@@ -11,8 +11,8 @@
 | April - May, 2023 | [Sustainable Development Goals (SDGs) for UI/UX CoP](https://github.com/hackforla/UI-UX/issues/457) | 
 | May 10, 2023 | [Workshop: UX Mock Interview Prep](https://github.com/hackforla/UI-UX/issues/464) | 
 | May 17, 2023 | [Workshop: UX Mock Whiteboard Challenge Prep](https://github.com/hackforla/UI-UX/issues/465) | 
-| May 24, 2023 | [Workshop:UX Portfolio / Case Study Presentation Prep](https://github.com/hackforla/UI-UX/issues/467#issuecomment-1562164226) |
-| May 31, 2023 | [Workshop:UX Portfolio / Case Study Presentation Prep]() |
+| May 24, 2023 | [Workshop:UX Portfolio / Case Study Presentation Prep, PART 1](https://github.com/hackforla/UI-UX/issues/467#issuecomment-1562164226) |
+| May 31, 2023 | [Workshop:UX Portfolio / Case Study Presentation Prep, PART 2](https://github.com/hackforla/UI-UX/issues/467) |
 | March - June, 2023 | [ Training Modules Series: ReOps - Best Practices from the TWE Project [PART 1,2,3]](https://github.com/hackforla/UI-UX/wiki/In-house-Speakers-%5Bfrom-HfLA's-UI-UX-CoP%5D) |
 ***
 
