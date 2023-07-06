@@ -4,19 +4,6 @@
 
 ## To be Invited Speakers
 
-***
-
-- Jessa (Engelberg) Anderson, PhD
-- Employer: ServiceNow
-- Date: May 2023, pending response
-- Topic: Staff AI UX Researcher, exploring human centered AI products/solutions
-
-***
-
-- Susan Farrell
-- Employer: mmhmm.app, previously NN/g & All Turtles
-- Date: May 2023, pending response 
-- Topic: Exploring Artificial Intelligence in UX, maybe specifically UX research or AI products
 
 ***
 
@@ -24,6 +11,15 @@
 - Employer: Gympass
 - Date: To make contact 
 - Topic: UX Writer - Journey, job search & day-to-day 
+
+***
+
+- Kara Pernice
+- Employer: Senior Vice President at Nielsen Norman Group
+- Date: March 2023, Speaker responded, not available to give talk until Fall. UI/UX CoP will be revisiting speaker in Fall.
+- Topic: Research Ops
+Author of NN/g Article:Research Repositories for Tracking UX Research and Growing Your ResearchOps
+NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
 
 ***
 
@@ -38,20 +34,6 @@
 - Employer: Bamboo Crowd
 - Date: To make contact 
 - Topic: Recruiter: UX Design/Product Design 
-
-***
-
-- John Holleman
-- Employer: ServiceNow Senior Product Design Manager
-- Date: April 2023, Invited, pending response
-- Topic: Recruiting UX/UI
-
-***
-
-- Jessica Scherer
-- Employer: ServiceNow Sr. Technical Recruiter
-- Date: April 2023, Invited, pending response
-- Topic: Recruiting UX/UI
 
 ***
 
@@ -82,14 +64,7 @@ https://merlcenter.org
 - Date: 2022-06-02 (first contact made via emails, speaker unable to make it ) 
 - Topic: Working and developing skills as a UX Writer 
 
-***
 
-- Kara Pernice
-- Employer: Senior Vice President at Nielsen Norman Group
-- Date: March 2023, Speaker responded, not available to give talk until Fall. UI/UX CoP will be revisiting speaker in Fall.
-- Topic: Research Ops
-Author of NN/g Article:Research Repositories for Tracking UX Research and Growing Your ResearchOps
-NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
 
 ***
 
@@ -113,5 +88,33 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 - Employer: Wonsulting
 - Date: To make contact (does not align with HfLA non-profit goals)
 - Topic: Resume & Interview support, using AI
+
+***
+
+- Jessa (Engelberg) Anderson, PhD
+- Employer: ServiceNow
+- Date: May 2023, pending response
+- Topic: Staff AI UX Researcher, exploring human centered AI products/solutions
+
+***
+
+- Susan Farrell
+- Employer: mmhmm.app, previously NN/g & All Turtles
+- Date: May 2023, pending response 
+- Topic: Exploring Artificial Intelligence in UX, maybe specifically UX research or AI products
+
+***
+
+- John Holleman
+- Employer: ServiceNow Senior Product Design Manager
+- Date: April 2023, Invited, pending response
+- Topic: Recruiting UX/UI
+
+***
+
+- Jessica Scherer
+- Employer: ServiceNow Sr. Technical Recruiter
+- Date: April 2023, Invited, pending response
+- Topic: Recruiting UX/UI
 
 ***
