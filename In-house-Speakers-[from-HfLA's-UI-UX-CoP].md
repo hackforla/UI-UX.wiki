@@ -6,17 +6,17 @@
 - Sara Brady & Yingjie Ou
 - Project at HfLA: [Tech Work Experience TWE/Internship](https://github.com/hackforla/internship/wiki/Research) 
 - Date: 2023-03-22 **[PART 1]**
-- Topic: Training Modules Series: ReOps - Best Practices from the TWE Project [PART 1]
-- [Recording](https://drive.google.com/file/d/12b6a0iT01uJiKVfDN_6wPmmZZP1EWJxU/view?usp=share_link)
-- [Resources](https://github.com/hackforla/UI-UX/issues/427)
+  - Topic: Training Modules Series: ReOps - Best Practices from the TWE Project [PART 1]
+  - [Recording](https://drive.google.com/file/d/12b6a0iT01uJiKVfDN_6wPmmZZP1EWJxU/view?usp=share_link)
+  - [Resources](https://github.com/hackforla/UI-UX/issues/427)
 - Date: 2023-04-12 **[PART 2]**
-- Topic: Training Modules Series: ReOps - Best Practices from the TWE Project [PART 2]
-- [Recording](https://drive.google.com/file/d/1bRBPqsaOHLkAVStE-gdGbPgU80FdrguI/view?usp=share_link)
-- [Resources](https://github.com/hackforla/UI-UX/wiki/research-ops)
+  - Topic: Training Modules Series: ReOps - Best Practices from the TWE Project [PART 2]
+  - [Recording](https://drive.google.com/file/d/1bRBPqsaOHLkAVStE-gdGbPgU80FdrguI/view?usp=share_link)
+  - [Resources](https://github.com/hackforla/UI-UX/wiki/research-ops)
 - Date: 2023-06-14 **[PART 3]**
-- Topic: CONSENT FORM TEMPLATE - Training Modules Series: ReOps - Best Practices from the TWE Project [PART 3]
-- [Recording](https://drive.google.com/file/d/1VUT7ORB7u9gQpOqwcRcrVwCt9fykxZSz/view?usp=share_link)
-- [Resources](https://github.com/hackforla/UI-UX/issues/471)
+  - Topic: CONSENT FORM TEMPLATE - Training Modules Series: ReOps - Best Practices from the TWE Project [PART 3]
+  - [Recording](https://drive.google.com/file/d/1VUT7ORB7u9gQpOqwcRcrVwCt9fykxZSz/view?usp=share_link)
+  - [Resources](https://github.com/hackforla/UI-UX/issues/471)
 
 ***
 
