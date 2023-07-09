@@ -18,6 +18,8 @@ Accessing _free mentorship resources_
 [Use simple words and phrases](https://www.plainlanguage.gov/guidelines/words/use-simple-words-phrases/)
 When you’re making word choices, pick the familiar or commonly used word over the unusual or obscure. There are many lists of complex words and suggested substitutes, like the one [below](https://www.plainlanguage.gov/guidelines/words/use-simple-words-phrases/). See also the lists in Kimble (2006).
 
+- [UX Writing Guide by Access the Data](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#markdown-tips-for-this-wiki), a product of Hack for LA
+
 ## Accessibility 
 - [DIAGRAM Center - Making Images Accessible](http://diagramcenter.org/making-images-accessible.html)
 Image description is often the easiest and fastest way to provide information about an image to a reader who cannot access it visually. Below are resources developed by the DIAGRAM Center to help content creators provide image descriptions.
