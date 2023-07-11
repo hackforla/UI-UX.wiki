@@ -4,6 +4,12 @@
 
 ## To be Invited Speakers
 
+***
+
+- Emily Lok
+- Employer: N/A, Specializes in XR (extended reality) and AI (artificial intelligence), Udemy course maker
+- Date: Emailed 07/11/23, pending response
+- Topic: Product Design in AI
 
 ***
 
