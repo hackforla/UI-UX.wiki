@@ -6,6 +6,13 @@
 
 ***
 
+- Julio Castellano
+- Employer: Canva, Lead Product Designer (Focus: AI design experience)
+- Date: To make contact
+- Topic: UX in AI
+
+***
+
 - Maggie Ciarcia
 - Employer: Google, Senior Design Recruiter
 - Date: To make contact
