@@ -6,6 +6,20 @@
 
 ***
 
+- Jamie Borcheres
+- Employer: Amazon, Design & Tech Recruiter (all UX profiles)
+- Date: To make contact
+- Topic: Portfolio/Interview Advice
+
+***
+
+- Jyoti Pundir
+- Employer: Amazon, Design Recruiter (Sr. UX Designer, UX Designer, Design Technologist)
+- Date: To make contact
+- Topic: Portfolio/Interview Advice
+
+***
+
 - Jami Hoffman Barretieri
 - Employer: Apple, Senior Design Recruiter / Senior Creative Recruiter
 - Date: To make contact
