@@ -6,6 +6,27 @@
 
 ***
 
+- Emma B.
+- Employer: DoorDash, Product Design Recruiter
+- Date: To make contact
+- Topic: Portfolio/Interview Advice
+
+***
+
+- Michelle Carney
+- Employer: Google, Sr. UX Researcher, Machine Learning + AI
+- Date: To make contact
+- Topic: UX in Machine Learning + AI
+
+***
+
+- Kylie Hansen
+- Employer: Microsoft, Director of Design for AI Experience Strategy
+- Date: To make contact
+- Topic: UX of AI
+
+***
+
 - Emily Lok
 - Employer: N/A, Specializes in XR (extended reality) and AI (artificial intelligence), Udemy course maker
 - Date: Emailed 07/11/23, pending response
