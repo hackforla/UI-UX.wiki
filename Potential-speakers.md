@@ -6,6 +6,13 @@
 
 ***
 
+- Jami Hoffman Barretieri
+- Employer: Apple, Senior Design Recruiter / Senior Creative Recruiter
+- Date: To make contact
+- Topic: Portfolio/Interview Advice
+
+***
+
 - Emma B.
 - Employer: DoorDash, Product Design Recruiter
 - Date: To make contact
