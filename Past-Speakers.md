@@ -2,6 +2,17 @@
 ## Invited Speakers
 
 ***
+
+- Jessa Anderson, PhD
+- Employer: ServiceNow
+- Role: AI UX researcher and strategist
+- Date: 2023-07-19
+- Topic: Developing Human Centered AI products through UX Research
+- [Resources](https://github.com/hackforla/UI-UX/issues/470#issuecomment-1643032383)
+- [Audience Questions](https://github.com/hackforla/UI-UX/issues/470)
+
+***
+
 - Jola and Blake
 - Employer: Maze
 - Date: 2022-09-28
