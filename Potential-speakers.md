@@ -6,6 +6,10 @@
 
 ***
 
+Consider speakers from different industries: healthcare, gaming, e-commerce
+
+***
+
 - Julio Castellano
 - Employer: Canva, Lead Product Designer (Focus: AI design experience)
 - Date: To make contact
