@@ -10,6 +10,14 @@ Consider speakers from different industries: healthcare, gaming, e-commerce
 
 ***
 
+- Alina A.
+- Employer: Riot Games
+- Date: To make contact
+- Topic: UX in Gaming Industry
+
+
+***
+
 - Julio Castellano
 - Employer: Canva, Lead Product Designer (Focus: AI design experience)
 - Date: To make contact
