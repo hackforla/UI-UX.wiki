@@ -10,6 +10,14 @@ Consider speakers from different industries: healthcare, gaming, e-commerce
 
 ***
 
+- Sola Chang
+- Employer: Blizzard Entertainment
+- Date: 07/21, pending response
+- Topic: UX in Gaming Industry
+
+
+***
+
 - Morgan (Velarde) Romero 
 - Employer: Riot Games
 - Date: To make contact
