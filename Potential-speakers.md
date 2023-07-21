@@ -10,6 +10,14 @@ Consider speakers from different industries: healthcare, gaming, e-commerce
 
 ***
 
+- Morgan (Velarde) Romero 
+- Employer: Riot Games
+- Date: To make contact
+- Topic: UX in Gaming Industry
+
+
+***
+
 - Alina A.
 - Employer: Riot Games
 - Date: To make contact
