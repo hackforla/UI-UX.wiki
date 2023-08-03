@@ -12,10 +12,11 @@
 - [Questions for Guest Speakers from UI/UX CoP Members](https://github.com/hackforla/UI-UX/issues/355#issue-1368671683)
 
 ## Upcoming Meetings
-### July
-- WED, 12 - Office Hours/Game Night
-- WED, 19 - Guest Speaker: Jessa Anderson
-- WED, 26 - Office Hours/Game Night
+### AUGUST
+- WED, 9 - Workshop: Interview Questions
+- WED, 16 - Office Hours/Game Night
+- WED, 23 - Portfolio Review/Design Crit/Case Study Review/ Any kind of WIP for review & feedback
+- WED, 30 - Office Hours/Game Night (OR) Guest Speaker
 
 ## Resources
 - [Research Frameworks](Research-Frameworks)
