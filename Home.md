@@ -13,10 +13,10 @@
 
 ## Upcoming Meetings
 ### AUGUST
-- WED, 9 - Workshop: Interview Questions
+- WED, 9 - Workshop: Crazy 8s
 - WED, 16 - Office Hours/Game Night
 - WED, 23 - Portfolio Review/Design Crit/Case Study Review/ Any kind of WIP for review & feedback
-- WED, 30 - Office Hours/Game Night (OR) Guest Speaker
+- WED, 30 - Office Hours/Game Night
 
 ## Resources
 - [Research Frameworks](Research-Frameworks)
