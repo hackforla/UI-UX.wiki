@@ -13,7 +13,7 @@
 
 ## Upcoming Meetings
 ### SEPTEMBER
-- WED, 6 - Planning meeting (no CoP)
+- WED, 6 - Planning week (no CoP)
 - WED, 13 - Workshop: Whiteboard Challenges
 - TUE, 19 - Guest Speaker (no CoP meeting on Wed)
 - WED, 27 - Office Hours/Game Night
