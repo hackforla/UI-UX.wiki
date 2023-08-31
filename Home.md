@@ -12,11 +12,11 @@
 - [Questions for Guest Speakers from UI/UX CoP Members](https://github.com/hackforla/UI-UX/issues/355#issue-1368671683)
 
 ## Upcoming Meetings
-### AUGUST
-- WED, 9 - Workshop: Crazy 8s
-- WED, 16 - Office Hours/Game Night
-- WED, 23 - Portfolio Review/Design Crit/Case Study Review/ Any kind of WIP for review & feedback
-- WED, 30 - Portfolio Review/Design Crit/Case Study Review/ Any kind of WIP for review & feedback
+### SEPTEMBER
+- WED, 6 - Planning meeting (no CoP)
+- WED, 13 - Workshop: Whiteboard Challenges
+- TUE, 19 - Guest Speaker (no CoP meeting on Wed)
+- WED, 27 - Office Hours/Game Night
 
 ## Resources
 - [Research Frameworks](Research-Frameworks)
