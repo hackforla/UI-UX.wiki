@@ -9,6 +9,7 @@
 | Julia Gab  | CoP Co-lead | UX Design |
 | Aparna Gopal  | CoP Co-lead | UX Research |
 | Jennifer Nguyen  | CoP Co-lead | UX Design |
+| Peter Gwon  | CoP Co-lead | UX Design |
 
 
 ***
