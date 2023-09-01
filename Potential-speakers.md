@@ -8,13 +8,6 @@
 
 Consider speakers from different industries: healthcare, gaming, e-commerce
 
-***
-
-- Sola Chang
-- Employer: Blizzard Entertainment
-- Date: 07/21, pending response
-- Topic: UX in Gaming Industry
-
 
 ***
 
@@ -88,12 +81,6 @@ Consider speakers from different industries: healthcare, gaming, e-commerce
 - Date: To make contact
 - Topic: UX of AI
 
-***
-
-- Emily Lok
-- Employer: N/A, Specializes in XR (extended reality) and AI (artificial intelligence), Udemy course maker
-- Date: Emailed 07/11/23, pending response
-- Topic: Product Design in AI
 
 ***
 
@@ -181,16 +168,9 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 
 ***
 
-- Jessa (Engelberg) Anderson, PhD
-- Employer: ServiceNow
-- Date: May 2023, pending response
-- Topic: Staff AI UX Researcher, exploring human centered AI products/solutions
-
-***
-
 - Susan Farrell
 - Employer: mmhmm.app, previously NN/g & All Turtles
-- Date: May 2023, pending response 
+- Date: May 2023, declined 
 - Topic: Exploring Artificial Intelligence in UX, maybe specifically UX research or AI products
 
 ***
@@ -208,3 +188,8 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 - Topic: Recruiting UX/UI
 
 ***
+
+- Emily Lok
+- Employer: N/A, Specializes in XR (extended reality) and AI (artificial intelligence), Udemy course maker
+- Date: Emailed 07/11/23, pending response
+- Topic: Product Design in AI
