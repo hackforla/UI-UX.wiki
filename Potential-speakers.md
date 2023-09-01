@@ -21,8 +21,8 @@ NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
 
 - Stephen Hassard PhD
 - Employer: Google
-- Date: To make contact
-- Topic: UX Research Manager, how to lead a team of UXRs
+- Date: To make contact, UX Research Manager
+- Topic: How to lead a team of UXRs
 
 ***
 
