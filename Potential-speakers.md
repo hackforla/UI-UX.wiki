@@ -8,6 +8,14 @@
 
 Consider speakers from different industries: healthcare, gaming, e-commerce
 
+***
+
+- Kara Pernice
+- Employer: Senior Vice President at Nielsen Norman Group
+- Date: Sent follow up invite 9/1/23. In March 2023, Speaker responded, but not available to give talk until Fall.
+- Topic: Research Ops
+Author of NN/g Article:Research Repositories for Tracking UX Research and Growing Your ResearchOps
+NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
 
 ***
 
@@ -89,14 +97,6 @@ Consider speakers from different industries: healthcare, gaming, e-commerce
 - Date: To make contact 
 - Topic: UX Writer - Journey, job search & day-to-day 
 
-***
-
-- Kara Pernice
-- Employer: Senior Vice President at Nielsen Norman Group
-- Date: March 2023, Speaker responded, not available to give talk until Fall. UI/UX CoP will be revisiting speaker in Fall.
-- Topic: Research Ops
-Author of NN/g Article:Research Repositories for Tracking UX Research and Growing Your ResearchOps
-NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
 
 ***
 
@@ -177,19 +177,19 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 
 - John Holleman
 - Employer: ServiceNow Senior Product Design Manager
-- Date: April 2023, Invited, pending response
+- Date: April 2023, Invited, No response
 - Topic: Recruiting UX/UI
 
 ***
 
 - Jessica Scherer
 - Employer: ServiceNow Sr. Technical Recruiter
-- Date: April 2023, Invited, pending response
+- Date: April 2023, Invited, No response
 - Topic: Recruiting UX/UI
 
 ***
 
 - Emily Lok
 - Employer: N/A, Specializes in XR (extended reality) and AI (artificial intelligence), Udemy course maker
-- Date: Emailed 07/11/23, pending response
+- Date: Emailed 07/11/23, No response
 - Topic: Product Design in AI
