@@ -19,9 +19,45 @@ NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
 
 ***
 
+- Kezie Todd
+- Employer: IDEO Play Lab, Senior Interaction Designer
+- Date: To make contact
+- Topic: Working at IDEO (consulting)
+
+***
+
+- Amanda (Mandi) H.
+- Employer: Microsoft Research, Senior UX/CX Health Research Lead
+- Date: To make contact
+- Topic: UX health research
+
+***
+
+- Eunjoo Kim
+- Employer: Google, Sr. Staff UX Design Lead
+- Date: To make contact
+- Topic: Leading a team at Google
+
+***
+
+- Rachel Simon
+- Employer: IBM, Lead UX Designer
+- Date: To make contact
+- Topic: Working at IBM
+
+***
+
+- Torin Edwards
+- Employer: Adobe, Sr. UX Lead
+- Date: To make contact
+- Topic: Working at Adobe
+
+
+***
+
 - Stephen Hassard PhD
-- Employer: Google
-- Date: To make contact, UX Research Manager
+- Employer: Google, UX Research Manager
+- Date: To make contact
 - Topic: How to lead a team of UXRs
 
 ***
