@@ -8,6 +8,15 @@
 
 Consider speakers from different industries: healthcare, gaming, e-commerce
 
+
+***
+
+- Shipra Kayan
+- Employer: Principal Evangelist, MIRO
+- Date: To make contact
+- Topic: AI for finding patterns in open text responses
+Miro AI for UXR synthesis walkthrough: https://miro.com/app/board/uXjVMsYbywU=/?moveToWidget=3458764563796234152&cot=10
+
 ***
 
 - Kara Pernice
