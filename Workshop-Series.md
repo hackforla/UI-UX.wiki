@@ -15,6 +15,7 @@
 | May 31, 2023 | [Workshop:UX Portfolio / Case Study Presentation Prep, PART 2](https://github.com/hackforla/UI-UX/issues/467) |
 | March - June, 2023 | [ Training Modules Series: ReOps - Best Practices from the TWE Project [PART 1,2,3]](https://github.com/hackforla/UI-UX/wiki/In-house-Speakers-%5Bfrom-HfLA's-UI-UX-CoP%5D) |
 | August 30, 2023 | [Workshop: UX Mock Interview Prep (August 2023)](https://github.com/hackforla/UI-UX/issues/514) |
+| September 13, 2023 | [Workshop: UX Mock Whiteboard Challenge Prep](https://github.com/hackforla/UI-UX/issues/517) | 
 ***
 
 ## Resources
