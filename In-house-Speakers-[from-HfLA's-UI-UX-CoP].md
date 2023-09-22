@@ -3,7 +3,7 @@
 
 ***
 
-- Sara Brady & Yingjie Ou
+**Sara Brady & Yingjie Ou**
 - Project at HfLA: [Tech Work Experience TWE/Internship](https://github.com/hackforla/internship/wiki/Research) 
 - Date: 2023-03-22 **[PART 1]**
   - Topic: Training Modules Series: ReOps - Best Practices from the TWE Project [PART 1]
@@ -20,7 +20,7 @@
 
 ***
 
-- Briel Kobal
+**Briel Kobal**
 - Project at HfLA: Survey Guide, Food Oasis (long-term), TDM Calculator (short-term usability testing) 
 - Date: 2022-11-09
 - Topic: Experiences and benefits of working on a Guide
