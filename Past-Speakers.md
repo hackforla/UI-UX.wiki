@@ -5,8 +5,8 @@
 - Sola Chang 
 - Employer: Blizzard Entertainment
 - Date: 2023-09-19
-- [LinkedIn](https://www.linkedin.com/in/sola8/)
 - Topic: UI/UX Designer in Gaming
+- [LinkedIn](https://www.linkedin.com/in/sola8/)
 - [MeetUp Invite & Announcement](https://www.meetup.com/hackforla/events/295723027)
 - [Recording Folder](https://drive.google.com/drive/u/1/folders/1ElLJ2rWR_G1IWcOiLXzAW0Q4Kc8iZB6V)
 - [Resources](https://github.com/hackforla/UI-UX/issues/512#issuecomment-1726770696)
