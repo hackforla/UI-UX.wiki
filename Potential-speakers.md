@@ -246,6 +246,8 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 - Date: Emailed 07/11/23, No response
 - Topic: Product Design in AI
 
+***
+
 - Alyssa Perel
 - Employer: Product Designer at Ticketmaster. Hack for LA Alumnus
 - Date: Messaged on LinkedIn September 27, 2023
