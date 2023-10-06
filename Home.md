@@ -12,11 +12,11 @@
 - [Questions for Guest Speakers from UI/UX CoP Members](https://github.com/hackforla/UI-UX/issues/355#issue-1368671683)
 
 ## Upcoming Meetings
-### SEPTEMBER
-- WED, 6 - Planning week (no CoP)
-- WED, 13 - Workshop: Whiteboard Challenges
-- TUE, 19 - Guest Speaker (no CoP meeting on Wed)
-- WED, 27 - Office Hours/Game Night
+### October 
+- WED, 4 - Planning week (no CoP)
+- WED, 11 - Workshop: Figma: The basics
+- WED, 18 - Workshop: Figma: Intermediate
+- WED, 25 - Workshop: Figma: Logos and icons
 
 ## Resources
 - [Research Frameworks](Research-Frameworks)
