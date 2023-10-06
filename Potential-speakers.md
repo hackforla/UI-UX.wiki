@@ -250,7 +250,7 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 
 - Alyssa Perel
 - Employer: Product Designer at Ticketmaster. Hack for LA Alum
-- Date: Messaged on LinkedIn September 27, 2023
+- Date: Messaged on LinkedIn September 27, 2023, Emailed October 5, 2023
 - Topic: Product Design in Entertainment/Live Events Industry
 
 ***
