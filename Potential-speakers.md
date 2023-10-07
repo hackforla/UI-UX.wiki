@@ -259,3 +259,10 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 - Employer: Product Designer at Disney
 - Date: Messaged on LinkedIn October 4, 2023
 - Topic: Product Design in Media & Entertainment
+
+***
+
+- Brent Nuñez
+- Employer: Product Designer at Instagram
+- Date: Emailed on October 6, 2023
+- Topic: Product Design in Social Media
