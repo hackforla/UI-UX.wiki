@@ -266,3 +266,10 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 - Employer: Product Designer at Instagram
 - Date: Emailed on October 6, 2023
 - Topic: Product Design in Social Media
+
+***
+
+- James Appleby
+- Employer: Senior Product Designer at Instagram
+- Date: Emailed on October 9, 2023
+- Topic: Product Design in Social Media
