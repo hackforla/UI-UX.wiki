@@ -16,7 +16,7 @@
 - WED, 4 - Planning week (no CoP)
 - WED, 11 - Workshop: Figma: The basics
 - WED, 18 - Workshop: Figma: Intermediate
-- WED, 25 - Workshop: Figma: Logos and icons
+- WED, 25 - Workshop: Figma: TBD
 
 ## Resources
 - [Research Frameworks](Research-Frameworks)
