@@ -1,10 +1,16 @@
 # Workshop Series UI/UX Community of Practice
 
+*** 
+
+## Resources
+* [Interview Workshop Resources](https://drive.google.com/drive/u/1/folders/1d6e8NN19VS3u3Z8KO_695D9BvpdWbbjs)
+* [Portfolio Workshop Resources](https://drive.google.com/drive/u/1/folders/1Bo5RcqKWO-zV8CaTp9a4NpX3sfXW4fqN)
+* [Figma Workshop Resources](https://drive.google.com/drive/folders/1j-Kgouo09Ugi347FH4pBJ-ml7RuEWZc0?usp=share_link)
+
 
 ***
 
-
-## Weekly Activities & Workshops
+## 2023 Weekly Activities & Workshops 
 | Date          | Topic         | 
 | ------------- | ------------- | 
 | Feb 22, 2023  | [Types of Questions - Qualitative vs Quantitative, Closed vs Open, Leading vs Non-leading](https://drive.google.com/drive/u/1/folders/1L4AH9tezDkx0NXnZyAXexPcRPLxnBpx2) | 
@@ -18,11 +24,6 @@
 | September 13, 2023 | [Workshop: UX Mock Whiteboard Challenge Prep](https://github.com/hackforla/UI-UX/issues/517) |
 | October 11, 2023 | [Workshop: Figma (the basics)](https://github.com/hackforla/UI-UX/issues/525) | 
 ***
-
-## Resources
-* [Interview Workshop Resources](https://drive.google.com/drive/u/1/folders/1d6e8NN19VS3u3Z8KO_695D9BvpdWbbjs)
-* [Portfolio Workshop Resources](https://drive.google.com/drive/u/1/folders/1Bo5RcqKWO-zV8CaTp9a4NpX3sfXW4fqN)
-* [Figma Workshop Resources](https://drive.google.com/drive/folders/1j-Kgouo09Ugi347FH4pBJ-ml7RuEWZc0?usp=share_link)
 
 
 
