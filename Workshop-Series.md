@@ -21,6 +21,7 @@
 | August 30, 2023 | [Workshop: UX Mock Interview Prep (August 2023)](https://github.com/hackforla/UI-UX/issues/514) |
 | September 13, 2023 | [Workshop: UX Mock Whiteboard Challenge Prep](https://github.com/hackforla/UI-UX/issues/517) |
 | October 11, 2023 | [Workshop: Figma (the basics)](https://github.com/hackforla/UI-UX/issues/525) | 
+| October 18, 2023 | [Workshop: Figma (Intermediate)](https://github.com/hackforla/UI-UX/issues/530) | 
 ***
 
 
