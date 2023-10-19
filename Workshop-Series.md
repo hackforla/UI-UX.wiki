@@ -1,7 +1,5 @@
 # Workshop Series UI/UX Community of Practice
 
-*** 
-
 ## Resources
 * [Interview Workshop Resources](https://drive.google.com/drive/u/1/folders/1d6e8NN19VS3u3Z8KO_695D9BvpdWbbjs)
 * [Portfolio Workshop Resources](https://drive.google.com/drive/u/1/folders/1Bo5RcqKWO-zV8CaTp9a4NpX3sfXW4fqN)
