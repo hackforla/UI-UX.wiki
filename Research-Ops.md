@@ -15,6 +15,8 @@ Also called Research Ops
 
 * [HOW TO KANBAN FOR SUCCESSFUL OPEN SOURCE PROJECTS](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit?pli=1#heading=h.k8rfljmgjkdp)
 
+* [Hack for LA **Research Ethics Handbook** DRAFT](https://docs.google.com/document/d/1XWOOEu9f1xiaaEkWd0_LXZIHP7Fhma0wtzVcKC-CYjw/edit?usp=sharing)
+
 ### Training Modules to upskill in ReOps
 * [Best practices from TWE Project](https://drive.google.com/drive/u/1/folders/1nXhFnKa5k7RB12KMYtWrhDJUTz2DpwXM)
 
