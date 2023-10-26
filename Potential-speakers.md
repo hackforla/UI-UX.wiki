@@ -7,7 +7,12 @@
 ***
 
 Consider speakers from different industries: healthcare, gaming, e-commerce, finance, AI, Automotive (EV), Aircraft (example: Boeing)
+***
 
+- Alyssa Randall
+- Employer: Director of Product, ALTIS LABS
+- Date: To make contact
+- Topic: Health tech - Harnessing AI applied to medical imaging (how do health tech products work & what can UX'ers learn from it/contribute to it)
 
 ***
 
