@@ -285,3 +285,10 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 - Employer: Senior Product Designer at Duolingo
 - Date: Messaged on LinkedIn on October 30, 2023
 - Topic: Product Design in Education Tech
+
+***
+
+- Sara Gabriele
+- Employer: UX Research Manager at Coursera
+- Date: Messaged on LinkedIn on October 30, 2023
+- Topic: UX Research in Education Tech
