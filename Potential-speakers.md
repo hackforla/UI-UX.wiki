@@ -278,3 +278,10 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 - Employer: Senior Product Designer at Instagram
 - Date: Emailed on October 9, 2023
 - Topic: Product Design in Social Media
+
+***
+
+- Taylor Baer
+- Employer: Senior Product Designer at Duolingo
+- Date: Messaged on LinkedIn on October 30, 2023
+- Topic: Product Design in Education Tech
