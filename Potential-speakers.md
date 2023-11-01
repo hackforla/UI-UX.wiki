@@ -14,22 +14,6 @@ Consider speakers from different industries: healthcare, gaming, e-commerce, fin
 - Date: To make contact
 - Topic: Health tech - Harnessing AI applied to medical imaging (how do health tech products work & what can UX'ers learn from it/contribute to it)
 
-***
-
-- Shipra Kayan
-- Employer: Principal Evangelist, MIRO
-- Date: To make contact
-- Topic: AI for finding patterns in open text responses
-Miro AI for UXR synthesis walkthrough: https://miro.com/app/board/uXjVMsYbywU=/?moveToWidget=3458764563796234152&cot=10
-
-***
-
-- Kara Pernice
-- Employer: Senior Vice President at Nielsen Norman Group
-- Date: Sent follow up invite 9/1/23. In March 2023, Speaker responded, but not available to give talk until Fall.
-- Topic: Research Ops
-Author of NN/g Article:Research Repositories for Tracking UX Research and Growing Your ResearchOps
-NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
 
 ***
 
@@ -292,3 +276,26 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 - Employer: UX Research Manager at Coursera
 - Date: Messaged on LinkedIn on October 30, 2023
 - Topic: UX Research in Education Tech
+
+
+***
+
+- Shipra Kayan
+- Employer: Principal Evangelist, MIRO
+- Date: Contacted via LinkedIn October 2023, waiting for response
+- Topic: Product Evangelist in the digital space
+Miro AI for UXR synthesis walkthrough: https://miro.com/app/board/uXjVMsYbywU=/?moveToWidget=3458764563796234152&cot=10
+
+***
+
+- Kara Pernice
+- Employer: Senior Vice President at Nielsen Norman Group
+- Date: In March 2023, Speaker responded, but not available to give talk until Fall. Sent follow up invite 9/1/23.
+- Topic: Research Ops
+Author of NN/g Article:Research Repositories for Tracking UX Research and Growing Your ResearchOps
+NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
+
+
+***
+
+
