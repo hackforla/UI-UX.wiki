@@ -285,7 +285,7 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 - Date: Contacted via LinkedIn October 2023, waiting for response
 - Topic: 
   - Product Evangelist in the digital space
-  - Miro AI for UXR synthesis walkthrough, by speaker: https://miro.com/app/board/uXjVMsYbywU=/?moveToWidget=3458764563796234152&cot=10
+- Resources, by Speaker: Miro AI for UXR synthesis walkthrough: https://miro.com/app/board/uXjVMsYbywU=/?moveToWidget=3458764563796234152&cot=10
 
 ***
 
