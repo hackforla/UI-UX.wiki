@@ -13,10 +13,11 @@
 
 ## Upcoming Meetings
 ### October 
-- WED, 4 - Planning week (no CoP)
-- WED, 11 - Workshop: Figma: The basics
-- WED, 18 - Workshop: Figma: Intermediate
-- WED, 25 - Workshop: Figma: Intermediate pt. 2
+- WED, 1 - Planning week (no CoP)
+- WED, 8 - Workshop: Figma: The basics
+- WED, 15 - Workshop: Portfolio review
+- WED, 22 - Thanksgiving game activity
+- WED, 22 - Holiday Party
 
 ## Resources
 - [Research Frameworks](Research-Frameworks)
