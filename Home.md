@@ -12,7 +12,7 @@
 - [Questions for Guest Speakers from UI/UX CoP Members](https://github.com/hackforla/UI-UX/issues/355#issue-1368671683)
 
 ## Upcoming Meetings
-### October 
+### November 
 - WED, 1 - Planning week (no CoP)
 - WED, 8 - Fireside Chat - ask questions and get feedback
 - WED, 15 - Workshop: Portfolio review
