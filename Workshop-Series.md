@@ -5,9 +5,9 @@
 * [Portfolio Workshop Resources](https://drive.google.com/drive/u/1/folders/1Bo5RcqKWO-zV8CaTp9a4NpX3sfXW4fqN)
 * [Figma Workshop Resources](https://drive.google.com/drive/folders/1j-Kgouo09Ugi347FH4pBJ-ml7RuEWZc0?usp=share_link)
 * LinkedIn Workshop, conducted by Bonnie Wolfe in December 2023
-  * MeetUp Details - Workshop PART 1
-  * MeetUp Details - Workshop PART 2
-  * Presentation Slides
+  * [MeetUp Details - Workshop PART 1](https://www.meetup.com/hackforla/events/296936950/)
+  * [MeetUp Details - Workshop PART 2](https://www.meetup.com/hackforla/events/296937907/)
+  * [Presentation Slides](https://drive.google.com/file/d/1oAocALymYJTLZSiYNFSbui7MhTJteZHJ/view?usp=share_link)
 
 
 ***
