@@ -4,6 +4,10 @@
 * [Interview Workshop Resources](https://drive.google.com/drive/u/1/folders/1d6e8NN19VS3u3Z8KO_695D9BvpdWbbjs)
 * [Portfolio Workshop Resources](https://drive.google.com/drive/u/1/folders/1Bo5RcqKWO-zV8CaTp9a4NpX3sfXW4fqN)
 * [Figma Workshop Resources](https://drive.google.com/drive/folders/1j-Kgouo09Ugi347FH4pBJ-ml7RuEWZc0?usp=share_link)
+* LinkedIn Workshop, conducted by Bonnie Wolfe in December 2023
+  * MeetUp Details - Workshop PART 1
+  * MeetUp Details - Workshop PART 2
+  * Presentation Slides
 
 
 ***
