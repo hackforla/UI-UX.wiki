@@ -16,8 +16,8 @@
 - WED, 3 - Planning week (no CoP)
 - WED, 10 - Guest Speaker Event: Sara Gabriele
 - WED, 17 - Office Hours
-- WED, 24 - TBD
-- WED, 31 - TBD
+- WED, 24 - Linkedin Review
+- WED, 31 - Design Critique
 
 ## Resources
 - [Research Frameworks](Research-Frameworks)
