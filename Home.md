@@ -1,4 +1,6 @@
 ## Welcome to the UI-UX wiki!
+![Header for Forms](https://github.com/hackforla/UI-UX/assets/86335455/15dff2c0-e9b1-4883-bd37-66fd9694ac7a)
+
 
 ## Leadership info
 - [UI/UX Community of Practice Co-Leads Guidelines](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
@@ -37,3 +39,6 @@ We are in the process of moving the files from the old to new drive.  Please pul
 - [Old Google Drive](https://drive.google.com/drive/folders/1os-4KyGnL0SXIeyfoDICOEpG5CO_1MaV?usp=sharing)
   - This drive still contains files that are useful to the CoP, and we are moving them to the new drive as fast as we are able.
 - Spreadsheet to Manage the migration: [UI/UX CoP: Drive migration audit](https://docs.google.com/spreadsheets/d/17yoY_IhneDYy3HgXfhCcwgFiJFJ5WDUQnhwCd9ywlp4/edit#gid=0)
+
+![hfla logo](https://github.com/hackforla/UI-UX/assets/86335455/e85a96dd-5ea6-4a40-9a36-06efc40a9337)
+
