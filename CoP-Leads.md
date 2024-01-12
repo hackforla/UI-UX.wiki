@@ -10,6 +10,7 @@
 | Aparna Gopal  | CoP Co-lead | UX Research |
 | Jennifer Nguyen  | CoP Co-lead | UX Design |
 | Peter Gwon  | CoP Co-lead | UX Design |
+| Leo Peng  | CoP Co-lead | UX Design |
 
 
 ***
