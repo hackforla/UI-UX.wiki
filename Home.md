@@ -22,8 +22,7 @@
 - WED, 31 - Design Critique
 
 ## Resources
-- [UI/UX CoP Branding Kit & Templates](https://drive.google.com/drive/folders/1Ma75shSstozh009UGKJznK_RW4fgMLjQ?usp=share_link)
-- [Research Frameworks](Research-Frameworks)
+- [UI/UX CoP Branding Kit & Templates](https://drive.google.com/drive/folders/1jmfp64zA4Dk1cx-uyopYEPiOM_CrTCeW)
 - [How to Make a Guide, by In-house Speaker from HfLA's UI/UX CoP](https://drive.google.com/drive/u/1/folders/1m5ln3Uyjeh5Ide6jZpuGgtM7UrGdS547)
 - [Design Systems: HfLA Figma Kit v1.0](https://github.com/hackforla/design-systems/releases/tag/v1.0)
 - [External Tools](https://github.com/hackforla/UI-UX/wiki/External-Tools)
