@@ -22,7 +22,10 @@
 - WED, 31 - Design Critique
 
 ## UI/UX CoP Branding Kit & Templates
-- [Templates](https://drive.google.com/drive/folders/1jmfp64zA4Dk1cx-uyopYEPiOM_CrTCeW)
+**Instructions for use**
+- Please donot make changes to the original copy. 
+- Download a copy of these templates and then start using them. 
+  - [Templates](https://drive.google.com/drive/folders/1jmfp64zA4Dk1cx-uyopYEPiOM_CrTCeW)
 
 ## Resources
 - [How to Make a Guide, by In-house Speaker from HfLA's UI/UX CoP](https://drive.google.com/drive/u/1/folders/1m5ln3Uyjeh5Ide6jZpuGgtM7UrGdS547)
