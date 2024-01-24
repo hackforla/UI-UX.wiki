@@ -1,0 +1,9 @@
+## Member info
+
+### Google Drives
+We are in the process of moving the files from the old to new drive.  Please pull all new files into the new drive
+- [New Google Drive](https://drive.google.com/drive/folders/1Bw4qy9rQtJ16ccYsRUIg5BlxBxlqnEIQ?usp=sharing)
+  - This drive has many empty folders.  Do not delete them, because they are the future home for the files that are currently stuck on the old drive.
+- [Old Google Drive](https://drive.google.com/drive/folders/1os-4KyGnL0SXIeyfoDICOEpG5CO_1MaV?usp=sharing)
+  - This drive still contains files that are useful to the CoP, and we are moving them to the new drive as fast as we are able.
+- Spreadsheet to Manage the migration: [UI/UX CoP: Drive migration audit](https://docs.google.com/spreadsheets/d/17yoY_IhneDYy3HgXfhCcwgFiJFJ5WDUQnhwCd9ywlp4/edit#gid=0)
