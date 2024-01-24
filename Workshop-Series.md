@@ -9,6 +9,12 @@
   * [MeetUp Details - Workshop PART 2](https://www.meetup.com/hackforla/events/296937907/)
   * [Presentation Slides](https://drive.google.com/file/d/1oAocALymYJTLZSiYNFSbui7MhTJteZHJ/view?usp=share_link)
 
+***
+
+## 2024 Weekly Activities & Workshops 
+| Date          | Topic         | 
+| ------------- | ------------- | 
+| Jan 17, 2024  | [Participatory Design: Feedback from UI/UX CoP members on goals for the community - JANUARY 2024](https://github.com/hackforla/UI-UX/issues/544) | 
 
 ***
 
