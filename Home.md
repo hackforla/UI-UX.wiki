@@ -14,11 +14,8 @@ Here, you can find information about our UI/UX Community of Practice!
 - WED, 24 - Linkedin Review
 - WED, 31 - Design Critique
 
-## UI/UX CoP Branding Kit & Templates
-**Instructions for use**
-- Please donot make changes to the original copy. 
-- Download a copy of these templates first and then start using them. 
-  - [Templates](https://drive.google.com/drive/folders/1jmfp64zA4Dk1cx-uyopYEPiOM_CrTCeW)
+## UI/UX CoP Branding Kit & Templates 
+- [UI/UX CoP Templates](https://github.com/hackforla/UI-UX/wiki/UI-UX-CoP-Branding-Kit-&-Templates)
 
 ## Guest Speakers
 A repository of all our [GUEST SPEAKERS](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Guest-Speakers)
