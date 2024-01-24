@@ -32,15 +32,9 @@ Here, you can find information about our UI/UX Community of Practice!
 A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Resources) shared during the weekly UI/UX CoP meetings
 
 
-## Member info
+## Member Info
+[Member info](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Member-info)
 
-### Google Drives
-We are in the process of moving the files from the old to new drive.  Please pull all new files into the new drive
-- [New Google Drive](https://drive.google.com/drive/folders/1Bw4qy9rQtJ16ccYsRUIg5BlxBxlqnEIQ?usp=sharing)
-  - This drive has many empty folders.  Do not delete them, because they are the future home for the files that are currently stuck on the old drive.
-- [Old Google Drive](https://drive.google.com/drive/folders/1os-4KyGnL0SXIeyfoDICOEpG5CO_1MaV?usp=sharing)
-  - This drive still contains files that are useful to the CoP, and we are moving them to the new drive as fast as we are able.
-- Spreadsheet to Manage the migration: [UI/UX CoP: Drive migration audit](https://docs.google.com/spreadsheets/d/17yoY_IhneDYy3HgXfhCcwgFiJFJ5WDUQnhwCd9ywlp4/edit#gid=0)
 
 ![hfla logo](https://github.com/hackforla/UI-UX/assets/86335455/e85a96dd-5ea6-4a40-9a36-06efc40a9337)
 
