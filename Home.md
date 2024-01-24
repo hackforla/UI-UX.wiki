@@ -1,6 +1,6 @@
-## Welcome to the UI-UX wiki!
 ![Header for Forms](https://github.com/hackforla/UI-UX/assets/86335455/15dff2c0-e9b1-4883-bd37-66fd9694ac7a)
 
+## Welcome to the UI-UX wiki!
 
 ## Leadership info
 - [UI/UX Community of Practice Co-Leads Guidelines](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
