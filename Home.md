@@ -3,7 +3,7 @@
 ## Welcome to the UI/UX wiki!
 Here, you can find information about our UI/UX Community of Practice! 
 
-## Leadership info
+## Leadership Info
 - [UI/UX Community of Practice Co-Leads Guidelines](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
 - [UI/UX Community of Practice Leads](https://github.com/hackforla/UI-UX/wiki/CoP-Leads)
 
