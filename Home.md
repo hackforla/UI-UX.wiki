@@ -32,7 +32,6 @@ A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%
 [Member info - Google Drives](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Member-info)
 
 
-***
 
 
 ![Header for Forms](https://github.com/hackforla/UI-UX/assets/86335455/15dff2c0-e9b1-4883-bd37-66fd9694ac7a)
