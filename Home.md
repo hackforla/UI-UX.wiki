@@ -1,6 +1,6 @@
 ![Header for Forms](https://github.com/hackforla/UI-UX/assets/86335455/15dff2c0-e9b1-4883-bd37-66fd9694ac7a)
 
-## Welcome to the UI-UX wiki!
+## Welcome to the UI/UX wiki!
 Here, you can find information about our UI/UX Community of Practice! 
 
 ## Leadership info
