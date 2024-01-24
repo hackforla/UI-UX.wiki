@@ -27,6 +27,10 @@
 - Download a copy of these templates first and then start using them. 
   - [Templates](https://drive.google.com/drive/folders/1jmfp64zA4Dk1cx-uyopYEPiOM_CrTCeW)
 
+## Resources
+A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Resources) shared during the weekly UI/UX CoP meetings
+
+
 ## Member info
 
 ### Google Drives
