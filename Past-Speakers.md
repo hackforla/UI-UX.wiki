@@ -95,16 +95,6 @@
 
 ***
 
-- Jane He
-- Employer: TDM Calculator at Hack for LA
-- Date: 2022-06-22
-- Topic: Experiences as a UX Research Lead for TDM Calculator and best practices 
-- [Recording](https://drive.google.com/file/d/1C6mIn4Mq8hcsHEZ3JaThupEnNeOm0Q4c/view?usp=sharing)
-- [Transcript](https://drive.google.com/file/d/1Ypb9Kh3pFGfMApf6JTpDjOjH4ZJGeu5S/view?usp=sharing)
-- [Chat](https://drive.google.com/file/d/1RWtB8gt8_eF9Tdl8ivtXfc2naBmknWRs/view?usp=sharing)
-
-***
-
 - Nassa Jumpholwong
 - Project: 
 - Employer post HfLA: 
