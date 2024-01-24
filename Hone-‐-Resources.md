@@ -1,0 +1,7 @@
+## Resources
+- [How to Make a Guide, by In-house Speaker from HfLA's UI/UX CoP](https://drive.google.com/drive/u/1/folders/1m5ln3Uyjeh5Ide6jZpuGgtM7UrGdS547)
+- [Design Systems: HfLA Figma Kit v1.0](https://github.com/hackforla/design-systems/releases/tag/v1.0)
+- [External Tools](https://github.com/hackforla/UI-UX/wiki/External-Tools)
+- [Research Operations](research-ops)
+- [Resource Repository (of resources shared during weekly UI/UX CoP Meetings)](https://github.com/hackforla/UI-UX/wiki/Resource-Repository-(of-resources-shared-during-weekly-UI-UX-CoP-Meetings))
+- [Workshop Series](https://github.com/hackforla/UI-UX/wiki/Workshop-Series)
