@@ -14,6 +14,10 @@
 
 
 ***
+## UI/UX Community of Practice Co-Leads Guidelines
+- [UI/UX Community of Practice Co-Leads Guidelines](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
+
+***
 ## Resources
 * [Link to Request HfLA Website Updates](https://github.com/hackforla/website/issues/new?assignees=&labels=role%3A+product%2CP-Feature%3A+Communities+of+Practice&template=communities-of-practice-information-updates.yml&title=Communities+of+Practice+information+updates%3A+%5BINSERT+NAME+OF+Community+of+Practice%5D)
 * [How to Create Custom GitHub Link to Prioritized Backlog](https://drive.google.com/file/d/1oLJw1Ltzfr7WKw5KtVH2-G4qWfjnsGRt/view?usp=share_link)
