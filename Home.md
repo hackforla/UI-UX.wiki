@@ -33,7 +33,7 @@ A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%
 
 
 ## Member Info
-[Member info](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Member-info)
+[Member info - Google Drives](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Member-info)
 
 
 ![hfla logo](https://github.com/hackforla/UI-UX/assets/86335455/e85a96dd-5ea6-4a40-9a36-06efc40a9337)
