@@ -19,7 +19,8 @@ A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%
 [Member info - Google Drives](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Member-info)
 
 ## Upcoming Meetings
-Weekly Meetings on **Wednesdays** from **6-7PM PST**
+### When we meet
+Wednesday nights 6:00pm Pacific Time
 
 ### January 
 - WED, 3 - Planning week (no CoP)
