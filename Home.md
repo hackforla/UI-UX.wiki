@@ -6,21 +6,20 @@ Here, you can find information about our UI/UX Community of Practice!
 ## Leadership Info
 [UI/UX Community of Practice Leads](https://github.com/hackforla/UI-UX/wiki/CoP-Leads)
 
-## UI/UX CoP Branding Kit & Templates 
-[UI/UX CoP TEMPLATES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-UI-UX-CoP-Branding-Kit-&-Templates)
-
 ## Guest Speakers
 A repository of all our [GUEST SPEAKERS](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Guest-Speakers)
 
+## UI/UX CoP Branding Kit & Templates 
+[UI/UX CoP TEMPLATES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-UI-UX-CoP-Branding-Kit-&-Templates)
+
 ## Resources
 A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Resources) shared during the weekly UI/UX CoP meetings
-
 
 ## Member Info
 [Member info - Google Drives](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Member-info)
 
 ## Upcoming Meetings
-Weekly Meetings on Wednesdays from 6-7PM PST
+Weekly Meetings on **Wednesdays** from **6-7PM PST**
 
 ### January 
 - WED, 3 - Planning week (no CoP)
