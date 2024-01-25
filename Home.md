@@ -7,8 +7,7 @@ Here, you can find information about our UI/UX Community of Practice!
 [UI/UX Community of Practice Leads](https://github.com/hackforla/UI-UX/wiki/CoP-Leads)
 
 ## Upcoming Meetings
-* Weekly Meetings on Wednesdays from 6-7PM PST
-* [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
+Weekly Meetings on Wednesdays from 6-7PM PST
 
 ### January 
 - WED, 3 - Planning week (no CoP)
@@ -16,6 +15,7 @@ Here, you can find information about our UI/UX Community of Practice!
 - WED, 17 - FigJam Intro Activity
 - WED, 24 - Linkedin Review
 - WED, 31 - Design Critique
+- [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
 
 ## UI/UX CoP Branding Kit & Templates 
 [UI/UX CoP TEMPLATES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-UI-UX-CoP-Branding-Kit-&-Templates)
