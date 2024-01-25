@@ -6,17 +6,6 @@ Here, you can find information about our UI/UX Community of Practice!
 ## Leadership Info
 [UI/UX Community of Practice Leads](https://github.com/hackforla/UI-UX/wiki/CoP-Leads)
 
-## Upcoming Meetings
-Weekly Meetings on Wednesdays from 6-7PM PST
-
-### January 
-- WED, 3 - Planning week (no CoP)
-- WED, 10 - Office Hours/Welcome Meeting
-- WED, 17 - FigJam Intro Activity
-- WED, 24 - Linkedin Review
-- WED, 31 - Design Critique
-- [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
-
 ## UI/UX CoP Branding Kit & Templates 
 [UI/UX CoP TEMPLATES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-UI-UX-CoP-Branding-Kit-&-Templates)
 
@@ -30,7 +19,16 @@ A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%
 ## Member Info
 [Member info - Google Drives](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Member-info)
 
+## Upcoming Meetings
+Weekly Meetings on Wednesdays from 6-7PM PST
 
+### January 
+- WED, 3 - Planning week (no CoP)
+- WED, 10 - Office Hours/Welcome Meeting
+- WED, 17 - FigJam Intro Activity
+- WED, 24 - Linkedin Review
+- WED, 31 - Design Critique
+- [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
 
 
 ![Header for Forms](https://github.com/hackforla/UI-UX/assets/86335455/15dff2c0-e9b1-4883-bd37-66fd9694ac7a)
