@@ -4,25 +4,25 @@
 Here, you can find information about our UI/UX Community of Practice! 
 
 ## Leadership Info
-[UI/UX Community of Practice Leads](https://github.com/hackforla/UI-UX/wiki/CoP-Leads)
+- [UI/UX Community of Practice Leads](https://github.com/hackforla/UI-UX/wiki/CoP-Leads)
 
 ## Guest Speakers
-A repository of all our [GUEST SPEAKERS](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Guest-Speakers)
+- A repository of all our [GUEST SPEAKERS](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Guest-Speakers)
 
 ## Branding Kit & Templates 
-UI/UX CoP [BRANDING KIT & TEMPLATES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-UI-UX-CoP-Branding-Kit-&-Templates)
+- UI/UX CoP [BRANDING KIT & TEMPLATES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-UI-UX-CoP-Branding-Kit-&-Templates)
 
 ## Resources
-A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Resources) shared during the weekly UI/UX CoP meetings
+- A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Resources) shared during the weekly UI/UX CoP meetings
 
 ## Member Info
-[Member info - Google Drives](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Member-info)
+- [Member info - Google Drives](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Member-info)
 
 ## Upcoming Meetings
-### When we meet
+- ### When we meet
 Wednesday nights 6:00pm Pacific Time
 
-### January 
+- ### January 
 - WED, 3 - Planning week (no CoP)
 - WED, 10 - Office Hours/Welcome Meeting
 - WED, 17 - FigJam Intro Activity
