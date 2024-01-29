@@ -9,8 +9,8 @@ Here, you can find information about our UI/UX Community of Practice!
 ## Guest Speakers
 A repository of all our [GUEST SPEAKERS](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Guest-Speakers)
 
-## UI/UX CoP Branding Kit & Templates 
-[UI/UX CoP TEMPLATES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-UI-UX-CoP-Branding-Kit-&-Templates)
+## Branding Kit & Templates 
+UI/UX CoP [BRANDING KIT & TEMPLATES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-UI-UX-CoP-Branding-Kit-&-Templates)
 
 ## Resources
 A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Resources) shared during the weekly UI/UX CoP meetings
