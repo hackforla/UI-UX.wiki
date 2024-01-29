@@ -22,7 +22,7 @@ Here, you can find information about our UI/UX Community of Practice!
 - ### When we meet
 Wednesday nights 6:00pm Pacific Time
 
-- ### January 
+### January 
 - WED, 3 - Planning week (no CoP)
 - WED, 10 - Office Hours/Welcome Meeting
 - WED, 17 - FigJam Intro Activity
