@@ -20,7 +20,7 @@ Here, you can find information about our UI/UX Community of Practice!
 
 ## Upcoming Meetings
 - ### When we meet
-Wednesday nights 6:00pm Pacific Time
+  - Wednesday nights 6:00pm Pacific Time
 
 - ### January 
   - WED, 3 - Planning week (no CoP)
