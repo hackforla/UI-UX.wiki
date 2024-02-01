@@ -4,7 +4,7 @@
 Here, you can find information about our UI/UX Community of Practice! 
 
 ## Leadership Info
-Find our Leadership info here
+Find info on the UI/UX Co-leads 
 - [UI/UX Community of Practice Leads](https://github.com/hackforla/UI-UX/wiki/CoP-Leads)
 
 ## Guest Speakers
