@@ -11,8 +11,9 @@ Find info on the UI/UX Co-leads
 - A repository of all our [GUEST SPEAKERS](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Guest-Speakers)
 
 ## Branding Kit & Templates 
+Definition: A design system is a complete set of standards intended to manage design at scale using reusable components and patterns. Resource: [Design Systems 101 - Therese Fessenden, Nielsen Norman Group](https://www.nngroup.com/articles/design-systems-101/)
+
 - UI/UX Community of Practice [BRANDING KIT & TEMPLATES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-UI-UX-CoP-Branding-Kit-&-Templates)
-- Definition: A design system is a complete set of standards intended to manage design at scale using reusable components and patterns. Resource: [Design Systems 101 - Therese Fessenden, Nielsen Norman Group](https://www.nngroup.com/articles/design-systems-101/)
 
 ## Resources
 - A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Resources) shared during the weekly UI/UX CoP meetings
