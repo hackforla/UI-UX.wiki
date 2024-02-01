@@ -11,7 +11,8 @@ Find info on the UI/UX Co-leads
 - A repository of all our [GUEST SPEAKERS](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Guest-Speakers)
 
 ## Branding Kit & Templates 
-Definition: A design system is a complete set of standards intended to manage design at scale using reusable components and patterns. Resource: [Design Systems 101 - Therese Fessenden, Nielsen Norman Group](https://www.nngroup.com/articles/design-systems-101/)
+Definition: A brand kit is the be-all and end-all documentation for what your brand is and what it isn’t.It’s the source of truth for your creative team to refer to when they create any visual content. Source: [Adobe](https://www.adobe.com/creativecloud/business/teams/resources/how-to/brand-kit.html)
+
 
 - UI/UX Community of Practice [BRANDING KIT & TEMPLATES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-UI-UX-CoP-Branding-Kit-&-Templates)
 
