@@ -22,12 +22,12 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - [Member info - Google Drives](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Member-info)
 
 ## Upcoming Meetings
-- ### When we meet
-  - Wednesday nights 6:00pm Pacific Time
-  - [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
+### When we meet
+- Wednesday nights 6:00pm Pacific Time
+- [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
 
 
-- ### February 
+### February 
 - WED, 7 - Planning week (no CoP)
 - WED, 14 - Fireside chat: Let's talk about AI!
 - WED, 21 - Coffee Chat with (HfLA) Project Leads
