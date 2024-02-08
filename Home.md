@@ -25,12 +25,11 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - ### When we meet
   - Wednesday nights 6:00pm Pacific Time
 
-- ### January 
-  - WED, 3 - Planning week (no CoP)
-  - WED, 10 - Office Hours/Welcome Meeting
-  - WED, 17 - FigJam Intro Activity
-  - WED, 24 - Linkedin Review
-  - WED, 31 - Design Critique
+### February 
+- WED, 7 - Planning week (no CoP)
+- WED, 14 - Fireside chat: Let's talk about AI!
+- WED, 21 - Coffee Chat with (HfLA) Project Leads
+- WED, 28 - Guest Speaker: Shipra Kayan, Principal Evangelist at MIRO
   - [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
 
 
