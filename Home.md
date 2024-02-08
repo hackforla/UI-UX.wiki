@@ -31,7 +31,7 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - WED, 7 - Planning week (no CoP)
 - WED, 14 - Fireside chat: Let's talk about AI!
 - WED, 21 - Coffee Chat with (HfLA) Project Leads
-- WED, 28 - Guest Speaker: Shipra Kayan, Principal Evangelist at MIRO
+- WED, 28 - Guest Speaker: Shipra Kayan, Principal Evangelist at MIRO, [Meetup Invite](https://www.meetup.com/hackforla/events/298615501/)
 
 
 ![Header for Forms](https://github.com/hackforla/UI-UX/assets/86335455/15dff2c0-e9b1-4883-bd37-66fd9694ac7a)
