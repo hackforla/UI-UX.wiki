@@ -1,4 +1,5 @@
-![Header for Forms](https://github.com/hackforla/UI-UX/assets/86335455/15dff2c0-e9b1-4883-bd37-66fd9694ac7a)
+![Header for Forms-2](https://github.com/hackforla/UI-UX/assets/86335455/e2cdde9f-1ca6-432f-baa2-ae6788adee86)
+
 
 # Welcome to the UI/UX wiki!
 Here, you can find information about our UI/UX Community of Practice! 
@@ -33,6 +34,6 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - WED, 21 - Coffee Chat with (HfLA) Project Leads
 - WED, 28 - Guest Speaker: Shipra Kayan, Principal Evangelist at MIRO, [Meetup Invite](https://www.meetup.com/hackforla/events/298615501/)
 
+![Header for Forms-2](https://github.com/hackforla/UI-UX/assets/86335455/008e4012-eab5-4ca8-b7c5-e05065c34849)
 
-![Header for Forms](https://github.com/hackforla/UI-UX/assets/86335455/15dff2c0-e9b1-4883-bd37-66fd9694ac7a)
 
