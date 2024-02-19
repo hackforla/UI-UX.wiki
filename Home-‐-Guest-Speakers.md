@@ -12,5 +12,3 @@
 
 ***
 
-![Header for Forms-2](https://github.com/hackforla/UI-UX/assets/86335455/b69a4055-2668-468c-af4c-38c91424c3b1)
-
