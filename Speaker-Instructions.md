@@ -1,3 +1,8 @@
+
+![Header for Forms-2](https://github.com/hackforla/UI-UX/assets/86335455/e1d8a962-f6f9-40fb-999d-22f9beff8cfa)
+
+
+
 # Speaker Instructions
 
 ## Purpose of UI/UX Community of Practice Talks
@@ -68,3 +73,8 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
    *  Recording audio and video files
    *  Sharing and storing presentation materials
 *  You will be given an opportunity on the form to provide specific instructions or accommodations.
+
+
+***
+
+![hfla logo](https://github.com/hackforla/UI-UX/assets/86335455/8ed8e346-58dc-4315-a70f-6ffdabbed313)
