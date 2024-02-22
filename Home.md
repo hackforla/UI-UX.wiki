@@ -32,7 +32,7 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - WED, 7 - Planning week (no CoP)
 - WED, 14 - Fireside chat: Let's talk about AI!
 - WED, 21 - Coffee Chat with (HfLA) Project Leads
-- WED, 28 - TBD
+- WED, 28 - Skillshare Activity
 
 
 ***
