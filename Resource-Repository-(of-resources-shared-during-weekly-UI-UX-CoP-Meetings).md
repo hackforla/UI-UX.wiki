@@ -44,7 +44,7 @@ When you’re making word choices, pick the familiar or commonly used word over 
 
 ## Project Management
 - Any Spreadsheet Program [Example: Google Spreadsheet to track individual project progress - update daily/weekly/monthly]
-<img width="942" alt="Screenshot 2024-02-29 at 8 22 27 am" src="https://github.com/hackforla/UI-UX/assets/86335455/0edafc0b-9625-4645-bc3c-62ad0325635e">
+<img width="1420" alt="Screenshot 2024-02-29 at 9 22 56 am" src="https://github.com/hackforla/UI-UX/assets/86335455/8b1c6aed-ee51-4b59-943a-b70192370db0">
 
 - [Notion](https://www.notion.so)
 - Update notes - physical note-taking everyday
