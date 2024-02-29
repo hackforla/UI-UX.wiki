@@ -13,42 +13,42 @@ Accessing _free mentorship resources_
 * [UX Coffee Hours](https://storage.googleapis.com/uxcoffeehours.com/site/index.html)
 * [Design Buddies](https://www.designbuddies.community)
 
-## UX Writing 
-- GUIDELINES > CHOOSE YOUR WORDS CAREFULLY:  
-[Use simple words and phrases](https://www.plainlanguage.gov/guidelines/words/use-simple-words-phrases/)
-When you’re making word choices, pick the familiar or commonly used word over the unusual or obscure. There are many lists of complex words and suggested substitutes, like the one [below](https://www.plainlanguage.gov/guidelines/words/use-simple-words-phrases/). See also the lists in Kimble (2006).
-
-- [UX Writing Guide by Access the Data](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#markdown-tips-for-this-wiki), a product of Hack for LA
 
 ## Accessibility 
 - [DIAGRAM Center - Making Images Accessible](http://diagramcenter.org/making-images-accessible.html)
 Image description is often the easiest and fastest way to provide information about an image to a reader who cannot access it visually. Below are resources developed by the DIAGRAM Center to help content creators provide image descriptions.
+- [Figma Plugins for Accessibility](https://www.figma.com/community/collections/plugins-accessibility)
+- [WebAIM: Contrast Checker](https://webaim.org/resources/contrastchecker/)
+- [Colorblindly](https://chromewebstore.google.com/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg)
+- [Typescale](https://typescale.com/)
+- Ngram Viewer - [Google Books Ngram Viewer](https://books.google.com/ngrams/info)
 
-## [Skill share Activity](https://github.com/hackforla/UI-UX/issues/540#issuecomment-1970249538) 
-What is the one skill/tool you have learnt during your time as a UX Practitioner, that you would like to share with the community? One skill/tool that has been super helpful as you navigate your UX career?
+## Soft Skills
+- Carl Rogers - humanistic psychology - developed methodologies - can be applied while conducting user interviews
+- [Rogers Three Characteristics/Attributes Needed for Client-TherapistRelationship](https://web.cortland.edu/andersmd/rogers/char-a.html) - can be used while conducting UX interviews & other UX work 
 
-Accessibility:
+## UX Design
+- [Pexels](https://www.pexels.com/) (free stock photos) 
+- [Pexels](https://www.pexels.com/) and [Unsplash](https://unsplash.com) both have a plugin for Figma
+- [Fonts Ninja](https://www.fonts.ninja)
 
-[Figma Plugins for Accessibility](https://www.figma.com/community/collections/plugins-accessibility)
-[WebAIM: Contrast Checker](https://webaim.org/resources/contrastchecker/)
-Colorblindly - https://chromewebstore.google.com/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg
-Typescale https://typescale.com/
-Ngram Viewer - [Google Books Ngram Viewer](https://books.google.com/ngrams/info)
-Soft Skills (User Interviews):
+## UX Research
+- [Qualtrics](https://www.qualtrics.com/au/lp/qualtrics/?utm_source=google&utm_medium=ppc&utm_campaign=APJ-EN%7CSRC%7CBRD%7CQualtrics&utm_content=Qualtrics_Exact&utm_term=qualtrics&utm_keyword=e&matchtype=e&device=c&creative=618194412399&gad_source=1&gclid=CjwKCAiA0PuuBhBsEiwAS7fsNTf33Yqf5lWdh0_5fp8VLYxyuWrlsfXODq-YiqLEv-CeoC2nx-y9vBoCUagQAvD_BwE) - free Survey Tool
+- [sci-hub](https://www.sci-hub.se) - for free research papers & publications 
 
-Carl Rogers - humanistic psychology - developed methodologies
-[Rogers Three Characteristics/Attributes Needed for Client-TherapistRelationship](https://web.cortland.edu/andersmd/rogers/char-a.html) - can be used while conducting UX interviews & other UX work
-Design & Research:
+## UX Writing 
+- GUIDELINES > CHOOSE YOUR WORDS CAREFULLY:  
+[Use simple words and phrases](https://www.plainlanguage.gov/guidelines/words/use-simple-words-phrases/)
+When you’re making word choices, pick the familiar or commonly used word over the unusual or obscure. There are many lists of complex words and suggested substitutes, like the one [below](https://www.plainlanguage.gov/guidelines/words/use-simple-words-phrases/). See also the lists in Kimble (2006).
+- [UX Writing Guide by Access the Data](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#markdown-tips-for-this-wiki), a product of Hack for LA
 
-https://www.pexels.com/ (free stock photos)
-Pexels and Unsplash both have a plugin for Figma
-Qualtrics - free Survey Tool
-[Fonts Ninja](https://www.fonts.ninja/)
-[sci-hub](https://www.sci-hub.se/) - for free research papers & publications
-Weekly Project Management Tracker:
+## Project Management
+- Any Spreadsheet Program [Example: Google Spreadsheet to track individual project progress - update daily/weekly/monthly]
+<img width="942" alt="Screenshot 2024-02-29 at 8 22 27 am" src="https://github.com/hackforla/UI-UX/assets/86335455/0edafc0b-9625-4645-bc3c-62ad0325635e">
 
-Any Spreadsheet
-Notion
-Update notes - physical note-taking everyday
+- [Notion](https://www.notion.so)
+- Update notes - physical note-taking everyday
+
+
 
 
