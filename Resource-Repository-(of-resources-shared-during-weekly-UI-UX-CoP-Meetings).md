@@ -43,11 +43,10 @@ When you’re making word choices, pick the familiar or commonly used word over 
 - [UX Writing Guide by Access the Data](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#markdown-tips-for-this-wiki), a product of Hack for LA
 
 ## Project Management
-- Any Spreadsheet Program [Example: Google Spreadsheet to track individual project progress - update daily/weekly/monthly]
-<img width="1420" alt="Screenshot 2024-02-29 at 9 22 56 am" src="https://github.com/hackforla/UI-UX/assets/86335455/8b1c6aed-ee51-4b59-943a-b70192370db0">
-
 - [Notion](https://www.notion.so)
 - Update notes - physical note-taking everyday
+- Any Spreadsheet Program [Example: Google Spreadsheet to track individual project progress - update daily/weekly/monthly]
+<img width="1420" alt="Screenshot 2024-02-29 at 9 22 56 am" src="https://github.com/hackforla/UI-UX/assets/86335455/8b1c6aed-ee51-4b59-943a-b70192370db0">
 
 
 
