@@ -28,12 +28,17 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
 
 
-### February 
-- WED, 7 - Planning week (no CoP)
-- WED, 14 - Fireside chat: Let's talk about AI!
-- WED, 21 - Coffee Chat with (HfLA) Project Leads
-- WED, 28 - Skillshare Activity
+### March 
+- WED, 6  - Planning week (no CoP)
+- WED, 13 - Design Challege w/ Designercize
+- WED, 20 - Guest Speaker, Shipra Kayan 
+- WED, 27 - Guest Speaker, Brian Daniels (or) Office Hours
 
+### April
+- WED, 3 - Planning week (no CoP)
+- WED, 10 - Fireside Chat: "Things I wish I knew!...Share your background education and work experience"
+- WED, 17 - Design Challege w/ Designercize
+- WED, 24 - Participatory Design: Feedback from UI/UX CoP members on goals for the community (FigJam Activity) 
 
 ***
 
