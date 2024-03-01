@@ -1,5 +1,16 @@
 ## Repository of all 2024 UI/UX CoP Meetings
 
+### April
+- WED, 3 - Planning week (no CoP)
+- WED, 10 - Fireside Chat: "Things I wish I knew!...Share your background education and work experience"
+- WED, 17 - Design Challege w/ Designercize
+- WED, 24 - Participatory Design Workshop: Feedback from UI/UX CoP members on goals for the community 
+
+### March 
+- WED, 6  - Planning week (no CoP)
+- WED, 13 - Design Challege w/ Designercize
+- WED, 20 - Guest Speaker, Shipra Kayan 
+- WED, 27 - Guest Speaker, Brian Daniels (or) Office Hours
 
 ### February 
 * WED, 7 - Planning week (no CoP)
