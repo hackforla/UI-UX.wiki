@@ -4,7 +4,7 @@
 - WED, 3 - Planning week (no CoP)
 - WED, 10 - Fireside Chat: "Things I wish I knew!...Share your background education and work experience"
 - WED, 17 - Design Challege w/ Designercize
-- WED, 24 - Participatory Design Workshop: Feedback from UI/UX CoP members on goals for the community 
+- WED, 24 - Workshop: Participatory Design - Feedback from UI/UX CoP members on goals for the community 
 
 ### March 
 - WED, 6  - Planning week (no CoP)
