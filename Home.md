@@ -31,7 +31,7 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 ### March 
 - WED, 6  - Planning week (no CoP)
 - WED, 13 - Design Challenge
-- WED, 20 - Guest Speaker, Shipra Kayan 
+- WED, 20 - Guest Speaker, Shipra Kayan [Meetup Invite](https://www.meetup.com/hackforla/events/299702225/)
 - WED, 27 - Guest Speaker, Brian Daniels (or) Office Hours
 
 ### April
