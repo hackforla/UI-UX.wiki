@@ -7,6 +7,17 @@
 ## Invited Speakers
 
 ***
+- Shipra Kayan 
+- Employer: MIRO
+- Date: 2024-03-20
+- Topic: Emerging principles for using AI in User Research
+- [LinkedIn](https://www.linkedin.com/in/shiprakayan/)
+- [MeetUp Invite & Announcement](https://www.meetup.com/hackforla/events/299702225/)
+- [Recording Folder](https://drive.google.com/drive/folders/1ImZqfW9BDtmACIAk3Clo-0oAevOj77bM?usp=share_link)
+- [Resources](https://github.com/hackforla/UI-UX/issues/541#issuecomment-2011064861)
+- [Audience Questions](https://github.com/hackforla/UI-UX/issues/541#issuecomment-2004309362)
+
+***
 - Sola Chang 
 - Employer: Blizzard Entertainment
 - Date: 2023-09-19
