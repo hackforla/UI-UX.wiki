@@ -7,6 +7,17 @@
 ## Invited Speakers
 
 ***
+- Brian Daniels
+- Employer: Pontoro
+- Date: 2024-03-27
+- Topic: Product Design and Product Management in Fintech
+- [LinkedIn](https://www.linkedin.com/in/brianadamdaniels/)
+- [MeetUp Invite & Announcement](https://www.meetup.com/hackforla/events/299981981)
+- [Recording Folder](https://drive.google.com/drive/folders/1ImZqfW9BDtmACIAk3Clo-0oAevOj77bM?usp=share_link)
+- [Resources](https://github.com/hackforla/UI-UX/issues/552#issuecomment-2024239565)
+- [Audience Questions](https://github.com/hackforla/UI-UX/issues/552#issuecomment-2024268206)
+
+***
 - Shipra Kayan 
 - Employer: MIRO
 - Date: 2024-03-20
