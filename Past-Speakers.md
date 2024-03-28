@@ -13,7 +13,7 @@
 - Topic: Product Design and Product Management in Fintech
 - [LinkedIn](https://www.linkedin.com/in/brianadamdaniels/)
 - [MeetUp Invite & Announcement](https://www.meetup.com/hackforla/events/299981981)
-- [Recording Folder](https://drive.google.com/drive/folders/1ImZqfW9BDtmACIAk3Clo-0oAevOj77bM?usp=share_link)
+- [Recording Folder](https://drive.google.com/drive/folders/1S1j3bofYPnWiDQHFM7HhnOKLqZKtQZfg)
 - [Resources](https://github.com/hackforla/UI-UX/issues/552#issuecomment-2024239565)
 - [Audience Questions](https://github.com/hackforla/UI-UX/issues/552#issuecomment-2024268206)
 
