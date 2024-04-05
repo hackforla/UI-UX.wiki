@@ -46,6 +46,9 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - WED, 19 - Office Hours
 - WED, 26 - Workshop: Participatory Design - Feedback from UI/UX CoP members on goals for the community 
 
+### July 
+Hack for LA taking a break in July! See you in August! 🙌🙌 
+
 ***
 
 
