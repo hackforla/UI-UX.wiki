@@ -40,6 +40,12 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - WED, 22 - 
 - WED, 29 - 
 
+### June
+- WED, 05 - Planning week (no CoP)
+- WED, 12 - 
+- WED, 19 - Office Hours
+- WED, 26 - 
+
 ***
 
 
