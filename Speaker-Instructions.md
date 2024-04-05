@@ -74,6 +74,9 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
    *  Sharing and storing presentation materials
 *  You will be given an opportunity on the form to provide specific instructions or accommodations.
 
+## Repository 
+The recorded talks are shared in our [Wiki](https://github.com/hackforla/UI-UX/wiki) and YouTube channel (coming soon!)
+
 
 ***
 
