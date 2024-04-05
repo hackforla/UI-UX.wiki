@@ -36,13 +36,13 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 ### May 
 - WED, 1 - Planning week (no CoP)
 - WED, 08 - Potential Guest Speaker or Workshop TBD
-- WED, 15 - 
+- WED, 15 - GitHub Training 
 - WED, 22 - Workshop: Participatory Design - Feedback from UI/UX CoP members on goals for the community 
 - WED, 29 - Office Hours
 
 ### June
 - WED, 05 - Planning week (no CoP)
-- WED, 12 - 
+- WED, 12 - TBD
 - WED, 19 - Office Hours
 - WED, 26 - Workshop: Participatory Design - Feedback from UI/UX CoP members on goals for the community 
 
