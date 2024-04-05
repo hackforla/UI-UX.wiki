@@ -30,8 +30,8 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 ### April
 - WED, 3 - Planning week (no CoP)
 - WED, 10 - Fireside Chat: "Things I wish I knew!...Share your background education and work experience"
-- WED, 17 - Design Challenge
-- WED, 24 - Workshop: UI & Typography
+- WED, 17 - Workshop: UI & Typography
+- WED, 24 - Design Challenge 
 
 ### May 
 - WED, 1 - Planning week (no CoP)
