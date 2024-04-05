@@ -35,7 +35,7 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 
 ### May 
 - WED, 1 - Planning week (no CoP)
-- WED, 08 - 
+- WED, 08 - Potential Guest Speaker or Workshop TBD
 - WED, 15 - 
 - WED, 22 - Workshop: Participatory Design - Feedback from UI/UX CoP members on goals for the community 
 - WED, 29 - 
@@ -47,7 +47,7 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - WED, 26 - Workshop: Participatory Design - Feedback from UI/UX CoP members on goals for the community 
 
 ### July 
-Hack for LA taking a break in July! See you in August! 🙌🙌 
+Hack for LA taking a break in July! See you in August!🙌🙌 
 
 ***
 
