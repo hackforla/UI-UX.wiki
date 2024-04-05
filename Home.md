@@ -32,7 +32,16 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - WED, 10 - Fireside Chat: "Things I wish I knew!...Share your background education and work experience"
 - WED, 17 - Design Challenge
 - WED, 24 - Workshop: UI & Typography
+
+### May 
+- WED, 1 - Planning week (no CoP)
+- WED, 08 - 
+- WED, 15 - 
+- WED, 22 - 
+- WED, 29 - 
+
 ***
+
 
 ![hfla logo](https://github.com/hackforla/UI-UX/assets/86335455/d51bd0b4-d399-48bb-a574-f01adc218e50)
 
