@@ -38,7 +38,7 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - WED, 08 - Potential Guest Speaker or Workshop TBD
 - WED, 15 - 
 - WED, 22 - Workshop: Participatory Design - Feedback from UI/UX CoP members on goals for the community 
-- WED, 29 - 
+- WED, 29 - Office Hours
 
 ### June
 - WED, 05 - Planning week (no CoP)
