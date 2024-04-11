@@ -1,4 +1,7 @@
 ## Repository of all 2024 UI/UX CoP Meetings
+
+[UI/UX CoP Meeting Agendas 2024 (Wednesday 6PM PST)](https://github.com/hackforla/UI-UX/issues/540)
+
 ### January 
 - WED, 3 - Planning week (no CoP)
 - WED, 10 - Office Hours/Welcome Meeting
