@@ -27,6 +27,13 @@ Image description is often the easiest and fastest way to provide information ab
 - Carl Rogers - humanistic psychology - developed methodologies - can be applied while conducting user interviews
 - [Rogers Three Characteristics/Attributes Needed for Client-TherapistRelationship](https://web.cortland.edu/andersmd/rogers/char-a.html) - can be used while conducting UX interviews & other UX work 
 
+## Technical Skills
+[Work with Indies: Indie Game Developers](https://www.workwithindies.com/)
+[Figma to Shopify code Plugin](https://www.figma.com/community/plugin/1325097335621267194/figma-to-shopify-with-instant)
+[User Flows of Various Apps & Websites](https://mobbin.com/browse/ios/apps)
+[Dovetail Online Conference](https://dovetail.com/insightout/)
+[Daily UI Challenge](https://www.dailyui.co/)
+
 ## UX Design
 - [Pexels](https://www.pexels.com/) (free stock photos) 
 - [Pexels](https://www.pexels.com/) and [Unsplash](https://unsplash.com) both have a plugin for Figma
