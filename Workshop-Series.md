@@ -17,6 +17,7 @@
 | January 17, 2024  | [Participatory Design: Feedback from UI/UX CoP members on goals for the community - JANUARY 2024](https://github.com/hackforla/UI-UX/issues/544) | 
 | January 24, 2024  | [Workshop: LinkedIn for the UX Industry](https://github.com/hackforla/UI-UX/issues/548) | 
 | January 31, 2024  | [Workshop: Facilitating Design Critiques](https://github.com/hackforla/UI-UX/issues/539) | 
+| March 13, 2024  | [Design Challenge](https://github.com/hackforla/UI-UX/issues/557) | 
 
 
 ***
