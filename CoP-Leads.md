@@ -22,7 +22,7 @@ Welcome to the UI/UX CoP's Leadership team. This guide will help you get up to s
     - [Guest Speaker Instructions](https://github.com/hackforla/UI-UX/wiki/Speaker-Instructions)
 
   - ### Role and Responsibilities 
-    - Host weekly meetings, onboard new joiners, arrange talks, organize workshops, and guide new volunteers in their journey at Hack for LA and through their career development in UI/UX Design, Research, Writing and/or ResearchOps. More info available on the UI/UX CoP's [Wiki](https://github.com/hackforla/UI-UX/wiki)
+    - Host weekly meetings, onboard new joiners, arrange talks, organize workshops, and guide new volunteers in their journey at Hack for LA and through their career development in UI/UX Design, Research, Writing and/or ResearchOps. More information available on the UI/UX CoP's [Wiki](https://github.com/hackforla/UI-UX/wiki) & [README](https://github.com/hackforla/UI-UX/commit/2ad4f8c44de41272b0dec9c96c673dab36077c99)
 
   - ### Meeting Times 
     - Wednesday, 6-7 PM PST | UI/UX CoP Meeting (except first Wednesday of the month) 
