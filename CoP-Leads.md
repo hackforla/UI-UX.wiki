@@ -1,7 +1,7 @@
 # UI/UX Community of Practice Leads
 
 ## Joining the Team
-Welcome to the UI/UX CoP's Leadership team. This guide will help you get up to speed on what you need to know to get started as a Co-Lead of the UI/UX Community of Practice. 
+Welcome to the UI/UX CoP's Leadership team! This guide will help you get up to speed on what you need to know to get started as a Co-Lead of the UI/UX Community of Practice. 
 
   - ###  UI/UX Community of Practice Guidelines for Co-Leads
     - [UI/UX Community of Practice Checklist](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
