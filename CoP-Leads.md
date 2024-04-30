@@ -1,7 +1,7 @@
 # UI/UX Community of Practice Leads
 
 ## Current Team 
-(needs people added)
+
 | Name          | Role         | Type|
 | ------------- | -------------| ------------- |
 | Bonnie Wolfe  | Agile Coach | Program Management |
@@ -23,7 +23,7 @@
 | Tan Zhou | CoP Co-lead  | UX Research |
 
 ***
-### Joining the Team
+## Joining the Team
 Welcome to the UI/UX CoP's Leadership team. This guide will help you get up to speed on what you need to know to get started as a Co-Lead of the UI/UX Community of Practice. 
 
   - ###  UI/UX Community of Practice Guidelines for Co-Leads
