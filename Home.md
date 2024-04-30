@@ -5,7 +5,7 @@
 Here, you can find information about our UI/UX Community of Practice! 
 
 ## Leadership Info
-Find info on the UI/UX CoP's leadership team & project [here](https://github.com/hackforla/UI-UX/wiki/CoP-Leads) 
+- Find info on the UI/UX CoP's leadership team & project [here](https://github.com/hackforla/UI-UX/wiki/CoP-Leads) 
 
 ## Guest Speakers
 - A repository of all our [GUEST SPEAKERS](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Guest-Speakers)
