@@ -14,11 +14,21 @@
 
 
 ***
-## UI/UX Community of Practice Co-Leads Guidelines
-- [UI/UX Community of Practice Checklist](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
-- [Guest Speaker Instructions](https://github.com/hackforla/UI-UX/wiki/Speaker-Instructions)
-- ### Role and Responsibilities 
-- ### Meeting Times 
+### Joining the Team
+Welcome to the UI/UX CoP's Leadership team. This guide will help you get up to speed on what you need to know to get started as a Co-Lead of the UI/UX Community of Practice. 
+
+  - ###  UI/UX Community of Practice Guidelines for Co-Leads
+    - [UI/UX Community of Practice Checklist](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
+    - [Guest Speaker Instructions](https://github.com/hackforla/UI-UX/wiki/Speaker-Instructions)
+
+  - ### Role and Responsibilities 
+    - Host weekly meetings, onboard new joiners, arrange talks, organize workshops, and guide new volunteers in their journey at Hack for LA and through their career development in UI/UX Design, Research, Writing and/or ResearchOps. More info available on the UI/UX CoP's [Wiki](https://github.com/hackforla/UI-UX/wiki)
+
+  - ### Meeting Times 
+    - Wednesday, 6-7 PM PST | UI/UX CoP Meeting (except first Wednesday of the month) 
+    - Wednesday, 6-7 PM PST | All-leads Meeting (on the first Wednesday of the month) 
+    - Thursday, 6:30-8:00 PM PST | UI/UX CoP Planning Meeting (first Thursday of the month) 
+    - Bi-monthly HfLA Onboarding, 7-8:30 PM PST | [Onboarding schedule here](https://www.meetup.com/hackforla/)
 
 ***
 ## Resources
