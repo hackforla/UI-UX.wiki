@@ -5,13 +5,20 @@
 | Name          | Role         | Type|
 | ------------- | -------------| ------------- |
 | Bonnie Wolfe  | Agile Coach | Program Management |
-| Sara Brady  | CoP Co-lead | UX Research |
 | Julia Gab  | CoP Co-lead | UX Design |
 | Aparna Gopal  | CoP Co-lead | UX Research |
-| Jennifer Nguyen  | CoP Co-lead | UX Design |
 | Peter Gwon  | CoP Co-lead | UX Design |
 | Leo Peng  | CoP Co-lead | UX Design |
+| Jennifer Nguyen  | CoP Co-lead | UX Design | (On Sabbatical)
 
+## Former Team members who have contributed to making the UI/UX CoP happen
+| Sara Brady  | CoP Co-lead | UX Research |
+| Maria Elizabeth Rodriguez Beltran  | CoP Co-lead | UX Research |
+| Kevin Wang | CoP Co-lead  | UX Design |
+| Felicia Delgado-Swafford | CoP Co-lead  | UX Research |
+| Shaeeka Salauddin | CoP Co-lead  | UX Design |
+| Danielle Nedivi  | CoP Co-lead  | UX Design |
+| Tan Zhou | CoP Co-lead  | UX Research |
 
 ***
 ### Joining the Team
