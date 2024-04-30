@@ -16,6 +16,9 @@
 ***
 ## UI/UX Community of Practice Co-Leads Guidelines
 - [UI/UX Community of Practice Checklist](https://docs.google.com/document/d/1aFnPCY9PS8dXpOikM4yNSvCXyZF5XUQWTNPGldJ5dio/edit)
+- [Guest Speaker Instructions](https://github.com/hackforla/UI-UX/wiki/Speaker-Instructions)
+- ### Role and Responsibilities 
+- ### Meeting Times 
 
 ***
 ## Resources
