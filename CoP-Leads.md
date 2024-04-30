@@ -27,7 +27,7 @@ Welcome to the UI/UX CoP's Leadership team! This guide will help you get up to s
 | Aparna Gopal  | CoP Co-lead | UX Research |
 | Peter Gwon  | CoP Co-lead | UX Design |
 | Leo Peng  | CoP Co-lead | UX Design |
-| Jennifer Nguyen  | CoP Co-lead | UX Design | (On Sabbatical)
+| Jennifer Nguyen (On Sabbatical) | CoP Co-lead | UX Design | 
 
 ## Former Team members who have contributed to making the UI/UX CoP happen
 | Name          | Role         | Type|
