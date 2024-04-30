@@ -12,6 +12,8 @@
 | Jennifer Nguyen  | CoP Co-lead | UX Design | (On Sabbatical)
 
 ## Former Team members who have contributed to making the UI/UX CoP happen
+| Name          | Role         | Type|
+| ------------- | -------------| ------------- |
 | Sara Brady  | CoP Co-lead | UX Research |
 | Maria Elizabeth Rodriguez Beltran  | CoP Co-lead | UX Research |
 | Kevin Wang | CoP Co-lead  | UX Design |
