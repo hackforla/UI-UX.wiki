@@ -16,6 +16,9 @@ Welcome to the UI/UX CoP's Leadership team! This guide will help you get up to s
     - Thursday, 6:30-8:00 PM PST | UI/UX CoP Planning Meeting (first Thursday of the month) 
     - Bi-monthly HfLA Onboarding, 7-8:30 PM PST | [Onboarding schedule here](https://www.meetup.com/hackforla/)
 
+  - ### Who to communicate your interest to
+    - Slack channel link: [#UI/UX](https://hackforla.slack.com/archives/C017ESHSMNG)
+    - Slack name of person to contact in the channel: [UI/UX CoP Co-leads]() 
 ***
 
 ## Current Team 
