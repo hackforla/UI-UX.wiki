@@ -18,7 +18,7 @@ Welcome to the UI/UX CoP's Leadership team! This guide will help you get up to s
 
   - ### Who to communicate your interest to
     - Slack channel link: [#UI/UX](https://hackforla.slack.com/archives/C017ESHSMNG)
-    - Slack name of person to contact in the channel: [UI/UX CoP Co-leads](https://github.com/hackforla/UI-UX/wiki/CoP-Leads#current-team) 
+    - Slack name of person to contact in the channel: [UI/UX CoP Co-leads on the Current Team](https://github.com/hackforla/UI-UX/wiki/CoP-Leads#current-team) 
 ***
 
 ## Current Team 
