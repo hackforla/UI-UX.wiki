@@ -26,12 +26,6 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 - Wednesday nights 6:00pm Pacific Time
 - [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
 
-### April
-- WED, 03 - Planning week (no CoP)
-- WED, 10 - Fireside Chat: "Things I wish I knew!...Share your background education and work experience"
-- WED, 17 - Workshop: UI & Typography
-- WED, 24 - Training Workshop: Github
-
 ### May 
 - WED, 01 - Planning week (no CoP)
 - WED, 08 - Peer Review Night! (Portfolios, Resumes, Case Studies or any UX work)
