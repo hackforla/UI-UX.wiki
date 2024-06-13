@@ -29,8 +29,8 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 ### June
 - WED, 05 - Planning week (no CoP)
 - WED, 12 - Office Hours
-- WED, 19 - UI Design Workshop 
-- WED, 26 - Brainstorm as a community! For our Youtube channel
+- WED, 19 - Workshop: Digital illustration using Figma 
+- WED, 26 - Brainstorm as a community! Content creation for your Portfolios & our YouTube channel
 
 ### July 
 - UI/UX CoP taking a break in July! See you in August!🙌🙌 
