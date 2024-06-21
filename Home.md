@@ -40,6 +40,9 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 ## UX/Product Designer
 Do you believe the user should always be at the center of product design? Do you have a knack for interviewing and talking to users to identify their needs? If you answered yes then HfLA wants to talk to you! As a UX designer, you will have the opportunity to collaborate on identifying and ideating on the user journey, identifying pain-points and potential gain points, in order to build a world-class experience for a Hack for LA product. [Read more](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/ux-designer.md)
 
+## UI/Visual Designer
+The UI designer collaborates on defining the look and feel of the product, visualizing, and creating graphics including illustrations and layouts. You’ll be the one to shape the visual aspects of the website, product materials, exhibitions, and more. Your graphics should capture the attention of those who see them and communicate the right message. [Read more](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/ui-designer.md)
+
 ## Design Lead
 Design Leads work on strategy and are people leaders as well and producing great looking imagery
 
