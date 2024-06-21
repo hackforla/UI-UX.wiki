@@ -35,6 +35,10 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 ### July 
 - UI/UX CoP taking a break in July! See you in August!🙌🙌 
 
+## Volunteer Roles
+### Content Design/UX Writing
+Are you a creative thinker? Do you have an interest in storytelling? If you answered yes, then HfLA is looking for you! As a Copywriter, you will have the opportunity to craft the content for the website. Collaborate with a multidisciplinary team within HfLA on creating the overall voice of the project, marketing materials, product descriptions, and direct email communications. As a Content Writer, we would rely on you to be creative, innovative, and able to easily adapt to rapid changes in stakeholder preferences. [Read more](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/content-strategist-ux-writer.md)
+
 ***
 
 
