@@ -35,7 +35,8 @@ A brand kit is the be-all and end-all documentation for what your brand is and w
 ### July 
 - UI/UX CoP taking a break in July! See you in August!🙌🙌 
 
-[Volunteer with us](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us)
+##Volunteer with Us
+For a list of the types of roles available for UI/UX, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
 
 ***
 
