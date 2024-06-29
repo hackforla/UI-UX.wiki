@@ -69,7 +69,7 @@
 
 ***
 
-#### Hack for LA Alumni
+**Hack for LA Alumni**
 
 ***
 
@@ -227,7 +227,7 @@
 - Consider speakers from different industries: healthcare, gaming, e-commerce, finance, AI, Automotive (EV), Aircraft (example: Boeing)
 ***
 
-### To be Invited Speakers
+**To be Invited Speakers**
 ***
 
 - Alyssa Randall
@@ -394,7 +394,7 @@ https://merlcenter.org
 
 ***
 
-### Invited Speakers
+**Invited Speakers**
 
 ***
 
