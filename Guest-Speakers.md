@@ -7,7 +7,7 @@
 <p>
 
 ***
-- Brian Daniels
+## Brian Daniels
 - Employer: Pontoro
 - Date: 2024-03-27
 - Topic: Product Design and Product Management in Fintech
