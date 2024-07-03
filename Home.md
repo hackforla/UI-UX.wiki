@@ -24,7 +24,7 @@ Here, you can find information about our UI/UX Community of Practice!
 ### August
 - 7: All lead meeting
 - 14 : Office Hours
-- 21 : Content creation discussion
+- 21 : Content Creation discussion
 - 28 : Portfolio & Resume Review
 
 ### September
