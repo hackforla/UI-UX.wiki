@@ -22,6 +22,18 @@ Here, you can find information about our UI/UX Community of Practice!
 ### July 
 - UI/UX CoP taking a break in July! See you in August! 👋
 
+### August
+- 7: All lead meeting
+- 14 : Office Hours
+- 21 : Content creation discussion
+- 28 : Portfolio & Resume Review
+
+### September
+- 4 : All lead meeting
+- 11 : Office Hours
+- 18 : TBA
+- 25 : Design Thinking Workshop 
+
 ## Volunteer with Us 🤝
 For a list of the types of roles available for UI/UX, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
 
