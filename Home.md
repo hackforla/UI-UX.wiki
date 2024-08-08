@@ -22,13 +22,13 @@ Here, you can find information about our UI/UX Community of Practice!
 - UI/UX CoP taking a break in July! See you in August! 👋
 
 ### August
-- 7: All lead meeting
+- 7: All lead meeting (No UI/UX CoP Meeting)
 - 14 : Office Hours
 - 21 : Content Creation discussion
 - 28 : Portfolio & Resume Review
 
 ### September
-- 4 : All lead meeting
+- 4 : All lead meeting (No UI/UX CoP Meeting)
 - 11 : Office Hours
 - 18 : TBA
 - 25 : Design Thinking Workshop 
