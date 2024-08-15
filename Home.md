@@ -18,9 +18,6 @@ Here, you can find information about our UI/UX Community of Practice!
 - Wednesday nights 6:00pm Pacific Time
 - [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
 
-### July 
-- UI/UX CoP taking a break in July! See you in August! 👋
-
 ### August
 - 07 : All lead meeting (No UI/UX CoP Meeting)
 - 14 : Office Hours
