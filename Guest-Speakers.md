@@ -18,7 +18,7 @@
 - [Audience Questions](https://github.com/hackforla/UI-UX/issues/552#issuecomment-2024268206)
 
 ***
-**Shipra Kayan 
+**Shipra Kayan**
 - Employer: MIRO
 - Date: 2024-03-20
 - Topic: Emerging principles for using AI in User Research
@@ -29,7 +29,7 @@
 - [Audience Questions](https://github.com/hackforla/UI-UX/issues/541#issuecomment-2004309362)
 
 ***
-**Sola Chang 
+**Sola Chang**
 - Employer: Blizzard Entertainment
 - Date: 2023-09-19
 - Topic: UI/UX Designer in Gaming
@@ -41,7 +41,7 @@
 
 ***
 
-**Jessa Anderson, PhD
+**Jessa Anderson, PhD**
 - Employer: ServiceNow
 - Role: AI UX researcher and strategist
 - Date: 2023-07-19
@@ -51,7 +51,7 @@
 
 ***
 
-**Jola and Blake
+**Jola and Blake**
 - Employer: Maze
 - Date: 2022-09-28
 - Topic: UX Design
@@ -59,7 +59,7 @@
 
 ***
 
-**Simon Wolfe Taylor
+**Simon Wolfe Taylor**
 - Employer: Web3/Crypto space (current), Facebook (former), Twitter (former)
 - Date: 2022-06-01
 - Topic: UX Research
@@ -73,7 +73,7 @@
 
 ***
 
-**Ciara(Kiki) Salmon 
+**Ciara(Kiki) Salmon**
 - Employer: Ciara (Kiki) Salmon is a user experience researcher at a contract agency who conducts research for companies such as Google.
 - Date: 2023-04-26
 - Topic: Accessibility in UX
@@ -82,7 +82,7 @@
 - [Audience Questions](https://github.com/hackforla/UI-UX/issues/428)
 ***
 
-**Dr.Sandy Oh
+**Dr.Sandy Oh**
 - Employer: UC Irvine, Researcher for TV Show - Godfather of Harlem
 - Date: 2023-01-25
 - Topic: Knowing your audience: DEI research and empathy in the entertainment industry 
@@ -92,7 +92,7 @@
 
 ***
 
-**Helen Lin
+**Helen Lin**
 - Employer: Well-known social media companies (contract roles)
 - Date: 2022-11-16
 - Topic:Reflections and experiences as a UX Researcher 
@@ -101,7 +101,7 @@
 
 ***
 
-**Maria Elizabeth Rodriguez Beltran
+**Maria Elizabeth Rodriguez Beltran**
 - Employer: The Philadelphia Inquirer 
 - Date: 2022-09-10
 - Topic: Story on transitioning from academia into UX research
@@ -109,7 +109,7 @@
 
 ***
 
-**Danielle Nedivi
+**Danielle Nedivi**
 - Employer: Holland America Line
 - Date: 2022-07-17
 - Topic: UX Design Journey 
@@ -122,7 +122,7 @@
 
 ***
 
-**Nassa Jumpholwong
+**Nassa Jumpholwong**
 - Project: 
 - Employer post HfLA: 
 - Date: 2021
@@ -133,7 +133,7 @@
 ***
 
 
-**Kevin Perez
+**Kevin Perez**
 - Project: 311-data
 - Employer post HfLA: General Motors
 - Date: 2021
@@ -144,7 +144,7 @@
 
 ***
 
-**Jennifer Spencer
+**Jennifer Spencer**
 - Project: 
 - Employer post HfLA: 
 - Date: 2021
@@ -156,7 +156,7 @@
 
 ***
 
-**Helen Lin
+**Helen Lin**
 - Project: 
 - Employer post HfLA: Tik tok
 - Date: 2021-09-02
@@ -166,7 +166,7 @@
 ***
 
 
-**Bret Davis
+**Bret Davis**
 - Project: BOP
 - Employer post HfLA: Meta
 - Date: 2021-08-25
