@@ -230,7 +230,7 @@
 **To be Invited Speakers**
 ***
 
-- Alyssa Randall
+**Alyssa Randall**
 - Employer: Director of Product, ALTIS LABS
 - Date: To make contact
 - Topic: Health tech - Harnessing AI applied to medical imaging (how do health tech products work & what can UX'ers learn from it/contribute to it)
@@ -238,35 +238,35 @@
 
 ***
 
-- Kezie Todd
+**Kezie Todd**
 - Employer: IDEO Play Lab, Senior Interaction Designer
 - Date: To make contact
 - Topic: Working at IDEO (consulting)
 
 ***
 
-- Amanda (Mandi) H.
+**Amanda (Mandi) H.**
 - Employer: Microsoft Research, Senior UX/CX Health Research Lead
 - Date: To make contact
 - Topic: UX health research
 
 ***
 
-- Eunjoo Kim
+**Eunjoo Kim**
 - Employer: Google, Sr. Staff UX Design Lead
 - Date: To make contact
 - Topic: Leading a team at Google
 
 ***
 
-- Rachel Simon
+**Rachel Simon**
 - Employer: IBM, Lead UX Designer
 - Date: To make contact
 - Topic: Working at IBM
 
 ***
 
-- Torin Edwards
+**Torin Edwards**
 - Employer: Adobe, Sr. UX Lead
 - Date: To make contact
 - Topic: Working at Adobe
@@ -274,14 +274,14 @@
 
 ***
 
-- Stephen Hassard PhD
+**Stephen Hassard PhD**
 - Employer: Google, UX Research Manager
 - Date: To make contact
 - Topic: How to lead a team of UXRs
 
 ***
 
-- Morgan (Velarde) Romero 
+**Morgan (Velarde) Romero**
 - Employer: Riot Games
 - Date: To make contact
 - Topic: UX in Gaming Industry
@@ -289,7 +289,7 @@
 
 ***
 
-- Alina A.
+**Alina A.**
 - Employer: Riot Games
 - Date: To make contact
 - Topic: UX in Gaming Industry
@@ -297,56 +297,56 @@
 
 ***
 
-- Julio Castellano
+**Julio Castellano**
 - Employer: Canva, Lead Product Designer (Focus: AI design experience)
 - Date: To make contact
 - Topic: UX in AI
 
 ***
 
-- Maggie Ciarcia
+**Maggie Ciarcia**
 - Employer: Google, Senior Design Recruiter
 - Date: To make contact
 - Topic: Portfolio/Interview Advice
 
 ***
 
-- Jamie Borcheres
+**Jamie Borcheres**
 - Employer: Amazon, Design & Tech Recruiter (all UX profiles)
 - Date: To make contact
 - Topic: Portfolio/Interview Advice
 
 ***
 
-- Jyoti Pundir
+**Jyoti Pundir**
 - Employer: Amazon, Design Recruiter (Sr. UX Designer, UX Designer, Design Technologist)
 - Date: To make contact
 - Topic: Portfolio/Interview Advice
 
 ***
 
-- Jami Hoffman Barretieri
+**Jami Hoffman Barretieri**
 - Employer: Apple, Senior Design Recruiter / Senior Creative Recruiter
 - Date: To make contact
 - Topic: Portfolio/Interview Advice
 
 ***
 
-- Emma B.
+**Emma B.**
 - Employer: DoorDash, Product Design Recruiter
 - Date: To make contact
 - Topic: Portfolio/Interview Advice
 
 ***
 
-- Michelle Carney
+**Michelle Carney**
 - Employer: Google, Sr. UX Researcher, Machine Learning + AI
 - Date: To make contact
 - Topic: UX in Machine Learning + AI
 
 ***
 
-- Kylie Hansen
+**Kylie Hansen**
 - Employer: Microsoft, Director of Design for AI Experience Strategy
 - Date: To make contact
 - Topic: UX of AI
@@ -354,7 +354,7 @@
 
 ***
 
-- Sarah Kessler
+**Sarah Kessler**
 - Employer: Gympass
 - Date: To make contact 
 - Topic: UX Writer - Journey, job search & day-to-day 
@@ -362,28 +362,28 @@
 
 ***
 
-- Khaliya McCall
+**Khaliya McCall**
 - Employer: Creative People
 - Date: To make contact 
 - Topic: UX Recruiter
 
 ***
 
-- Jared Tredly 
+**Jared Tredly**
 - Employer: Bamboo Crowd
 - Date: To make contact 
 - Topic: Recruiter: UX Design/Product Design 
 
 ***
 
-- Ryan Curtis (Hack for LA Alumni)
+**Ryan Curtis (Hack for LA Alumni)**
 - Employer: Microsoft
 - Date: to make contact 
 - Topic: Transitioning to UX Design from a non-design background/different profession 
 
 ***
 
-- MERL Center,GitHub Social Impact (Contact Bonnie W to initiate contact within MERL)
+**MERL Center,GitHub Social Impact (Contact Bonnie W to initiate contact within MERL)**
 - Employer: [Civic Tech Structure](https://socialimpact.github.com/insights/merl-center-move/)
 - Date: to make contact (review list in link & make contact)
 - Topic: Open Source Data Analysis tools that UX Researchers can use 
@@ -398,7 +398,7 @@ https://merlcenter.org
 
 ***
 
-- Laura Costantino
+**Laura Costantino**
 - Employer: Google
 - Date: 2022-06-02 (first contact made via emails, speaker unable to make it ) 
 - Topic: Working and developing skills as a UX Writer 
@@ -407,7 +407,7 @@ https://merlcenter.org
 
 ***
 
-- Kate Kaplan 
+**Kate Kaplan**
 - Employer: Insights Architect at Nielsen Norman Group
 - Date: March 2023, No response
 - Topic: Research Ops
@@ -416,84 +416,84 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 
 ***
 
-- Misel Marusic
+**Misel Marusic**
 - Employer: Caplena: Analyze free text comments through AI
 - Date: to make contact (does not align with HfLA non-profit goals)
 - Topic: Demo, text analysis tool for customer experience feedback.
 
 ***
 
-- Founders of Wonsulting  
+**Founders of Wonsulting**
 - Employer: Wonsulting
 - Date: To make contact (does not align with HfLA non-profit goals)
 - Topic: Resume & Interview support, using AI
 
 ***
 
-- Susan Farrell
+**Susan Farrell**
 - Employer: mmhmm.app, previously NN/g & All Turtles
 - Date: May 2023, declined 
 - Topic: Exploring Artificial Intelligence in UX, maybe specifically UX research or AI products
 
 ***
 
-- John Holleman
+**John Holleman**
 - Employer: ServiceNow Senior Product Design Manager
 - Date: April 2023, Invited, No response
 - Topic: Recruiting UX/UI
 
 ***
 
-- Jessica Scherer
+**Jessica Scherer**
 - Employer: ServiceNow Sr. Technical Recruiter
 - Date: April 2023, Invited, No response
 - Topic: Recruiting UX/UI
 
 ***
 
-- Emily Lok
+**Emily Lok**
 - Employer: N/A, Specializes in XR (extended reality) and AI (artificial intelligence), Udemy course maker
 - Date: Emailed 07/11/23, No response
 - Topic: Product Design in AI
 
 ***
 
-- Alyssa Perel
+**Alyssa Perel**
 - Employer: Product Designer at Ticketmaster. Hack for LA Alum
 - Date: Messaged on LinkedIn September 27, 2023, Emailed October 5, 2023
 - Topic: Product Design in Entertainment/Live Events Industry
 
 ***
 
-- Alvin L.
+**Alvin L.**
 - Employer: Product Designer at Disney
 - Date: Messaged on LinkedIn October 4, 2023
 - Topic: Product Design in Media & Entertainment
 
 ***
 
-- Brent Nuñez
+**Brent Nuñez**
 - Employer: Product Designer at Instagram
 - Date: Emailed on October 6, 2023
 - Topic: Product Design in Social Media
 
 ***
 
-- James Appleby
+**James Appleby**
 - Employer: Senior Product Designer at Instagram
 - Date: Emailed on October 9, 2023
 - Topic: Product Design in Social Media
 
 ***
 
-- Taylor Baer
+**Taylor Baer**
 - Employer: Senior Product Designer at Duolingo
 - Date: Messaged on LinkedIn on October 30, 2023
 - Topic: Product Design in Education Tech
 
 ***
 
-- Sara Gabriele
+**Sara Gabriele**
 - Employer: UX Research Manager at Coursera
 - Date: Messaged on LinkedIn on October 30, 2023
 - Topic: UX Research in Education Tech
@@ -501,7 +501,7 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 
 ***
 
-- Shipra Kayan
+**Shipra Kayan**
 - Employer: Principal Evangelist, MIRO
 - Date: Contacted via LinkedIn October 2023, waiting for response
 - Topic: 
@@ -510,7 +510,7 @@ NN/g Page: https://www.nngroup.com/articles/author/kate-kaplan/
 
 ***
 
-- Kara Pernice
+**Kara Pernice**
 - Employer: Senior Vice President at Nielsen Norman Group
 - Date: In March 2023, Speaker responded, but not available to give talk until Fall. Sent follow up invite 9/1/23.
 - Topic: Research Ops
