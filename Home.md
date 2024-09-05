@@ -21,7 +21,7 @@ Here, you can find information about our UI/UX Community of Practice!
 ### September
 - 04 : All lead meeting (No UI/UX CoP Meeting)
 - 11 : Office Hours
-- 18 : TBA
+- 18 : Portfolio/Resume/CV Review & Best Practices
 - 25 : Design Thinking Workshop 
 
 ## Volunteer with Us 🤝
