@@ -1,5 +1,11 @@
 # Roles
 
+### UI/UX Open Roles at HfLA 
+[Design](https://github.com/orgs/hackforla/projects/67/views/4)
+[Research](https://github.com/orgs/hackforla/projects/67/views/8)
+[Content](https://github.com/orgs/hackforla/projects/67/views/9)
+
+
 ### UX/Product Designer
 
 Do you believe the user should always be at the center of product design? Do you have a knack for interviewing and talking to users to identify their needs? If you answered yes then HfLA wants to talk to you! As a UX designer, you will have the opportunity to collaborate on identifying and ideating on the user journey, identifying pain-points and potential gain points, in order to build a world-class experience for a Hack for LA product. [Read more](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/ux-designer.md)
