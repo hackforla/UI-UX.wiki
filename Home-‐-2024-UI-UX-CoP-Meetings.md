@@ -52,5 +52,5 @@
 #### September
 - 4th : All lead meeting (No UI/UX CoP Meeting)
 - 11th : Office Hours
-- 18th : Portfolio & Resume Review
+- 18th : Portfolio/ Resume/ CV Review & Best Practices
 - 25th : Design Thinking Workshop 
