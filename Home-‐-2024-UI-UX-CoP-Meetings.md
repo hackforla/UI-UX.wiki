@@ -42,3 +42,15 @@
 
 ### July 
 - UI/UX CoP taking a break in July! See you in August!🙌🙌 
+
+#### August
+- 7th: All lead meeting (No UI/UX CoP Meeting)
+- 14th : Office Hours
+- 21st : Content Creation discussion
+- 28th : Portfolio & Resume Review
+
+#### September
+- 4th : All lead meeting (No UI/UX CoP Meeting)
+- 11th : Office Hours
+- 18th : Portfolio & Resume Review
+- 25th : Design Thinking Workshop 
