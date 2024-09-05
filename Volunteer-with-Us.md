@@ -1,9 +1,9 @@
 # Roles
 
 ### UI/UX Open Roles at HfLA 
-[Design](https://github.com/orgs/hackforla/projects/67/views/4)
-[Research](https://github.com/orgs/hackforla/projects/67/views/8)
-[Content](https://github.com/orgs/hackforla/projects/67/views/9)
+* [Design](https://github.com/orgs/hackforla/projects/67/views/4)
+* [Research](https://github.com/orgs/hackforla/projects/67/views/8)
+* [Content](https://github.com/orgs/hackforla/projects/67/views/9)
 
 
 ### UX/Product Designer
