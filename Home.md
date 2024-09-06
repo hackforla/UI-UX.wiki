@@ -19,10 +19,10 @@ Here, you can find information about our UI/UX Community of Practice!
 - [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
 
 ### September
-- 04 : All-Leads Meeting (No UI/UX CoP Meeting) 
-- 11 : Office Hours
-- 18 : Portfolio/Resume/CV Review & Best Practices
-- 25 : Design Thinking Workshop 
+- Sept 04 : All-Leads Meeting (No UI/UX CoP Meeting) 
+- Sept 11 : Office Hours
+- Sept 18 : Portfolio/Resume/CV Review & Best Practices
+- Sept 25 : Design Thinking Workshop 
 
 ### October 
 - Oct 2 :  All-Leads Meeting (No UI/UX CoP Meeting) 
