@@ -25,8 +25,8 @@ Here, you can find information about our UI/UX Community of Practice!
 - Sept 25 : Design Thinking Workshop 
 
 ### October 
-- Oct 2 :  All-Leads Meeting (No UI/UX CoP Meeting) 
-- Oct 9 :  Office hours 
+- Oct 02 :  All-Leads Meeting (No UI/UX CoP Meeting) 
+- Oct 09 :  Office hours 
 - Oct 16 : Career Development: TBD 
 - Oct 23 : Technical Skills: Getting started with GitHub! 
 - Oct 30 : Technical Skills: Figma Vectors - Spooky edition 👻🎃 
