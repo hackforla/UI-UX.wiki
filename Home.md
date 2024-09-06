@@ -32,7 +32,13 @@ Here, you can find information about our UI/UX Community of Practice!
 - Oct 30 : Technical Skills: Figma Vectors - Spooky edition 👻🎃 
 
 ## Volunteer with Us 🤝
-For a list of the types of roles available for UI/UX, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
+For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
+
+For open roles check:
+
+- [UI/UX Design](https://github.com/orgs/hackforla/projects/67/views/4)
+- [UX Research](https://github.com/orgs/hackforla/projects/67/views/8)
+- [Content Design](https://github.com/orgs/hackforla/projects/67/views/9])
 
 ***
 
