@@ -27,7 +27,7 @@ Here, you can find information about our UI/UX Community of Practice!
 ### October 
 - Oct 2 :  All-Leads Meeting (No UI/UX CoP Meeting) 
 - Oct 9 :  Office hours 
-- Oct 16 : Career Development: TBD (Portfolio review/Interview practice/based on the community feedback on Sept 11)
+- Oct 16 : Career Development: TBD 
 - Oct 23 : Technical Skills: Getting started with GitHub! 
 - Oct 30 : Technical Skills: Figma Vectors - Spooky edition 👻🎃 
 
