@@ -54,3 +54,10 @@
 - 11th : Office Hours
 - 18th : Portfolio/ Resume/ CV Review & Best Practices
 - 25th : Design Thinking Workshop 
+
+### October 
+- Oct 2 :  All-Leads Meeting (No UI/UX CoP Meeting) 
+- Oct 9 :  Office hours 
+- Oct 16 : Career Development: TBD (Portfolio review/Interview practice/based on the community feedback on Sept 11)
+- Oct 23 : Technical Skills: Getting started with GitHub! 
+- Oct 30 : Technical Skills: Figma Vectors - Spooky edition 👻🎃 
