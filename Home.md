@@ -22,7 +22,7 @@ Here, you can find information about our UI/UX Community of Practice!
 - Sept 04 : All-Leads Meeting (No UI/UX CoP Meeting) 
 - Sept 11 : Office Hours
 - Sept 18 : Portfolio/Resume/CV Review & Best Practices
-- Sept 25 : Design Thinking Workshop 
+- Sept 25 : Office Hours + Design Thinking discussion 
 
 ### October 
 - Oct 02 :  All-Leads Meeting (No UI/UX CoP Meeting) 
