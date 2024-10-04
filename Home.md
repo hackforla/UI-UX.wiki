@@ -18,18 +18,19 @@ Here, you can find information about our UI/UX Community of Practice!
 - Wednesday nights 6:00pm Pacific Time
 - [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
 
-### September
-- Sept 04 : All-Leads Meeting (No UI/UX CoP Meeting) 
-- Sept 11 : Office Hours
-- Sept 18 : Portfolio/Resume/CV Review & Best Practices
-- Sept 25 : Office Hours + Design Thinking discussion 
-
-### October 
+### October Schedule 
 - Oct 02 :  All-Leads Meeting (No UI/UX CoP Meeting) 
 - Oct 09 :  Office hours 
-- Oct 16 :  Career Development: Interview Prep: Elevator Pitch (Soft skills based) - best practices  
+- Oct 16 :  Career Development: Interview Prep: Elevator Pitch (Soft skills based & best practices)  
 - Oct 23 :  Technical Skills: Getting started with GitHub! 
 - Oct 30 :  Technical Skills: Figma Vectors - Spooky edition 👻🎃 
+
+### November Schedule 
+- Nov 06: All-Leads Meeting (no UI/UX CoP meeting)
+- Nov 13: Career Development: Interview Prep (Technical skills based) 
+- Nov 20: End of the year Town Hall 
+- Nov 27: Office Hours Thanksgiving edition 🍂🍗🦃
+
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
