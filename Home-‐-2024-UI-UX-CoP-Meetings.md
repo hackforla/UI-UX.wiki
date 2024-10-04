@@ -49,15 +49,21 @@
 - 21st : Content Creation discussion
 - 28th : Portfolio & Resume Review
 
-#### September
-- 4th : All lead meeting (No UI/UX CoP Meeting)
-- 11th : Office Hours
-- 18th : Portfolio/ Resume/ CV Review & Best Practices
-- 25th : Office Hours + Design Thinking discussion 
+### September
+- Sept 04 : All-Leads Meeting (No UI/UX CoP Meeting) 
+- Sept 11 : Office Hours
+- Sept 18 : Portfolio/Resume/CV Review & Best Practices
+- Sept 25 : Office Hours + Design Thinking discussion 
 
-### October 
-- Oct 2 :  All-Leads Meeting (No UI/UX CoP Meeting) 
-- Oct 9 :  Office hours 
-- Oct 16 : Career Development: TBD (Portfolio review/Interview practice/based on the community feedback on Sept 11)
-- Oct 23 : Technical Skills: Getting started with GitHub! 
-- Oct 30 : Technical Skills: Figma Vectors - Spooky edition 👻🎃 
+### October Schedule 
+Oct 02 :  All-Leads Meeting (No UI/UX CoP Meeting) 
+Oct 09 :  Office hours 
+Oct 16 :  Career Development: Interview Prep: Elevator Pitch (Soft skills based & best practices)  
+Oct 23 :  Technical Skills: Getting started with GitHub! 
+Oct 30 :  Technical Skills: Figma Vectors - Spooky edition 👻🎃 
+
+### November Schedule 
+Nov 06: All-Leads Meeting (no UI/UX CoP meeting)
+Nov 13: Career Development: Interview Prep (Technical skills based) 
+Nov 20: End of the year Town Hall 
+Nov 27: Office Hours Thanksgiving edition 🍂🍗🦃
