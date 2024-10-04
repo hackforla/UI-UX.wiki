@@ -27,9 +27,9 @@ Here, you can find information about our UI/UX Community of Practice!
 ### October 
 - Oct 02 :  All-Leads Meeting (No UI/UX CoP Meeting) 
 - Oct 09 :  Office hours 
-- Oct 16 : Career Development: TBD 
-- Oct 23 : Technical Skills: Getting started with GitHub! 
-- Oct 30 : Technical Skills: Figma Vectors - Spooky edition 👻🎃 
+- Oct 16 :  Career Development: Interview Prep: Elevator Pitch (Soft skills based) - best practices  
+- Oct 23 :  Technical Skills: Getting started with GitHub! 
+- Oct 30 :  Technical Skills: Figma Vectors - Spooky edition 👻🎃 
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
