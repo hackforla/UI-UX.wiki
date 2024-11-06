@@ -18,13 +18,6 @@ Here, you can find information about our UI/UX Community of Practice!
 - Wednesday nights 6:00pm Pacific Time
 - [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
 
-### October Schedule 
-- Oct 02 :  All-Leads Meeting (No UI/UX CoP Meeting) 
-- Oct 09 :  Office hours 
-- Oct 16 :  Career Development: Interview Prep: Elevator Pitch (Soft skills based & best practices)  
-- Oct 23 :  Technical Skills: Getting started with GitHub! 
-- Oct 30 :  No UI/UX CoP Meeting. Happy Halloween!🪄🎃👻 
-
 ### November Schedule 
 - Nov 06: All-Leads Meeting (no UI/UX CoP Meeting)
 - Nov 13: Career Development: Interview Prep (Technical skills based) 
