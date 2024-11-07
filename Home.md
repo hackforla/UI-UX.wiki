@@ -24,6 +24,9 @@ Here, you can find information about our UI/UX Community of Practice!
 - Nov 20: End of the year Town Hall 
 - Nov 27: Office Hours: Thanksgiving edition 🍂🍗🦃
 
+### December Schedule
+Hack for LA will be taking a break for the month of December and will meet back in January! ❄️⛄
+
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
