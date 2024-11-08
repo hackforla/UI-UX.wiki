@@ -11,6 +11,13 @@
 
 ***
 
+- Elizabeth Pierotti
+- Employer: California Cradle-to-Career Data System
+- Date: To make contact
+- Topic: [Pivoting from psych (academia) to Product Manager (PhD to not UXR)](https://github.com/hackforla/UI-UX/issues/187#issuecomment-1284699560)
+
+***
+
 - Alyssa Randall
 - Employer: Director of Product, ALTIS LABS
 - Date: To make contact
