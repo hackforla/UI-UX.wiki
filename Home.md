@@ -25,7 +25,14 @@ Here, you can find information about our UI/UX Community of Practice!
 - Nov 27: Office Hours: Thanksgiving edition 🍂🍗🦃
 
 ### December Schedule
-Hack for LA will be taking a break for the month of December and will meet back in January! ❄️⛄
+- The UI/UX CoP will be taking a break in December ❄️⛄
+- See you in January!🎆🎉 
+
+### January Schedule
+- Jan 08 - Office Hours & Icebreaker activity 
+- Jan 15 - Career Development: Interview Prep (Technical skills based)
+- Jan 22 - TBD
+- Jan 29 - Fireside Chat: Getting real world experience for your Portfolios! 
 
 
 ## Volunteer with Us 🤝
