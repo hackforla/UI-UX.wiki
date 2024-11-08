@@ -26,7 +26,7 @@ Here, you can find information about our UI/UX Community of Practice!
 - Nov 27: Office Hours: Thanksgiving edition 🍂🍗🦃
 
 ### December 2024
-- The UI/UX CoP will be taking a break in December ❄️⛄
+- The UI/UX CoP will be taking a break in December 🍁❄️☃️ 
 - See you in January!🎆🎉 
 
 ### January 2025
