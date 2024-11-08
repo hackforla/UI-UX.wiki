@@ -69,7 +69,7 @@
 - Nov 27: Office Hours: Thanksgiving edition 🍂🍗🦃
 
 ### December Schedule
-- The UI/UX CoP will be taking a break in December ❄️⛄
+- The UI/UX CoP will be taking a break in December 🍁❄️⛄
 - See you in January!🎆🎉 
 
 
