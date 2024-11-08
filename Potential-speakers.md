@@ -6,7 +6,9 @@
 
 ***
 
-Consider speakers from different industries: healthcare, gaming, e-commerce, finance, AI, Automotive (EV), Aircraft (example: Boeing)
+- Consider speakers from different industries: healthcare, gaming, e-commerce, finance, AI, Automotive (EV), Aircraft (example: Boeing)
+- Consider speakers from career transitioners & UX alternate/adjacent careers for more options in industry roles 
+
 ***
 
 - Alyssa Randall
