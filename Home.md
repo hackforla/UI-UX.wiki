@@ -17,6 +17,7 @@ Here, you can find information about our UI/UX Community of Practice!
 ### When we meet
 - Wednesday nights 6:00pm Pacific Time
 - [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
+- [Repository of all 2025 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2025-UI%E2%80%90UX-CoP-Meetings)
 
 ### November Schedule 
 - Nov 06: All-Leads Meeting (no UI/UX CoP Meeting)
