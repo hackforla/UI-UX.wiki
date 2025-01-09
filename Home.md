@@ -20,16 +20,16 @@ Here, you can find information about our UI/UX Community of Practice!
 - [Repository of all 2025 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2025-UI%E2%80%90UX-CoP-Meetings)
 
 ### January 2025
-- Jan 08 - Office Hours & Icebreaker activity 
-- Jan 15 - Career Development: Interview Prep (Technical skills based)
-- Jan 22 - TBD
-- Jan 29 - Fireside Chat: Getting real world experience for your Portfolios! 
+- Jan 08 - Office Hours & Welcome Back 🙌  
+- Jan 15 - Office Hours
+- Jan 22 - Office Hours & post-Onboarding support
+- Jan 29 - Career Development: Interview Prep (Technical skills based)
 
 ### February 2025
-- Feb 05 - 
-- Feb 12 - 
-- Feb 19 - 
-- Feb 26 - 
+- Feb 05 - Planning Week (no UI/UX CoP Meeting) 
+- Feb 12 - Fireside Chat: Getting real world experience for your Portfolios!
+- Feb 19 - TBD
+- Feb 26 - TBD
 
 
 ## Volunteer with Us 🤝
