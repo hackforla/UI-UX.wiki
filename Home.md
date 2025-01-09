@@ -21,7 +21,7 @@ Here, you can find information about our UI/UX Community of Practice!
 
 ### January 2025
 - Jan 08 - Office Hours & Welcome Back 🙌  
-- Jan 15 - Office Hours
+- Jan 15 - Office Hours & post-Onboarding support
 - Jan 22 - Office Hours & post-Onboarding support
 - Jan 29 - Career Development: Interview Prep (Technical skills based)
 
