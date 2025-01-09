@@ -19,15 +19,17 @@ Here, you can find information about our UI/UX Community of Practice!
 - [Repository of all 2024 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2024-UI-UX-CoP-Meetings)
 - [Repository of all 2025 UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-2025-UI%E2%80%90UX-CoP-Meetings)
 
-### December 2024
-- The UI/UX CoP will be taking a break in December 🍁❄️☃️ 
-- See you in January!🎆🎉 
-
 ### January 2025
 - Jan 08 - Office Hours & Icebreaker activity 
 - Jan 15 - Career Development: Interview Prep (Technical skills based)
 - Jan 22 - TBD
 - Jan 29 - Fireside Chat: Getting real world experience for your Portfolios! 
+
+### February 2025
+- Feb 05 - 
+- Feb 12 - 
+- Feb 19 - 
+- Feb 26 - 
 
 
 ## Volunteer with Us 🤝
