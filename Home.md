@@ -27,9 +27,9 @@ Here, you can find information about our UI/UX Community of Practice!
 
 ### March 2025
 - March 05 - Planning Week (no UI/UX CoP Meeting)
-- March 12 - 
-- March 19 - 
-- March 26 - 
+- March 12 - Technical Skills Development: Interview Prep
+- March 19 - Office Hours 
+- March 26 - Best Practices - Presenting Case Studies during Job Interviews 
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
