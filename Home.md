@@ -42,7 +42,6 @@ For open roles check:
 ***
 
 
-![hfla logo](https://github.com/hackforla/UI-UX/assets/86335455/d51bd0b4-d399-48bb-a574-f01adc218e50)
 
 
 
