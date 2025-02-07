@@ -44,4 +44,3 @@
 
 ***
 
-![hfla logo](https://github.com/hackforla/UI-UX/assets/86335455/901f2cae-62f5-4df1-8ec5-f90d2f700c18)
