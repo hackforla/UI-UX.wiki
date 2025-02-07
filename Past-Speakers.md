@@ -179,7 +179,6 @@
 ***
 
 
-![hfla logo](https://github.com/hackforla/UI-UX/assets/86335455/80d15e45-37c1-407c-b406-3a76b17b7404)
 
 
 
