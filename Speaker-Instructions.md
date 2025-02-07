@@ -80,4 +80,4 @@ The recorded talks are shared in our [Wiki](https://github.com/hackforla/UI-UX/w
 
 ***
 
-![hfla logo](https://github.com/hackforla/UI-UX/assets/86335455/8ed8e346-58dc-4315-a70f-6ffdabbed313)
+
