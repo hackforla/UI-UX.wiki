@@ -12,5 +12,11 @@
 - Feb 05 - Planning Week (no UI/UX CoP Meeting) 
 - Feb 12 - Fireside Chat: Getting real world experience for your Portfolios! 📘 
 - Feb 19 - Fireside Chat: What else can you do with a UX background? Let's chat about UX adjacent careers! 🎯 
-- Feb 26 - UX games & networking! 🎲 
+- Feb 26 - Best practices of Networking!🤝  
+
+### March 2025
+- March 05 - Planning Week (no UI/UX CoP Meeting)
+- March 12 - Technical Skills Development: Interview Prep
+- March 19 - Office Hours 
+- March 26 - Best Practices - Presenting Case Studies during Job Interviews 
 
