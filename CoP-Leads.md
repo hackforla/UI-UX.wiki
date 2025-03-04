@@ -13,7 +13,7 @@ Welcome to the UI/UX CoP's Leadership team! This guide will help you get up to s
   - ### Meeting Times 
     - Wednesday, 6-7 PM PST | UI/UX CoP Meeting (except first Wednesday of the month) 
     - Wednesday, 6-7 PM PST | All-leads Meeting (on the first Wednesday of the month) 
-    - Thursday, 6:30-8:00 PM PST | UI/UX CoP Planning Meeting (first Thursday of the month) 
+    - Thursday, 7-8:30 PM PST | UI/UX CoP Planning Meeting (first Thursday of the month) 
     - Bi-monthly HfLA Onboarding, 7-8:30 PM PST | [Onboarding schedule here](https://www.meetup.com/hackforla/)
 
   - ### Who to communicate your interest to
@@ -26,19 +26,20 @@ Welcome to the UI/UX CoP's Leadership team! This guide will help you get up to s
 | Name          | Role         | Type|
 | ------------- | -------------| ------------- |
 | Bonnie Wolfe  | Agile Coach | Program Management |
-| Julia Gab  | CoP Co-lead | UX Design |
 | Aparna Gopal  | CoP Co-lead | UX Research |
 | Peter Gwon  | CoP Co-lead | UX Design |
-| Leo Peng  | CoP Co-lead | UX Design |
+
 
 ## Former Team members who have contributed to making the UI/UX CoP happen
 | Name          | Role         | Type|
 | ------------- | -------------| ------------- |
+| Julia Gab  | CoP Co-lead | UX Design |
 | Sara Brady  | CoP Co-lead | UX Research |
 | Jennifer Nguyen | CoP Co-lead | UX Design | 
 | Maria Elizabeth Rodriguez Beltran  | CoP Co-lead | UX Research |
 | Kevin Wang | CoP Co-lead  | UX Design |
 | Felicia Delgado-Swafford | CoP Co-lead  | UX Research |
+| Leo Peng  | CoP Co-lead | UX Design |
 | Shaeeka Salauddin | CoP Co-lead  | UX Design |
 | Danielle Nedivi  | CoP Co-lead  | UX Design |
 | Tan Zhou | CoP Co-lead  | UX Research |
