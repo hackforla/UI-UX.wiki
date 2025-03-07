@@ -16,13 +16,7 @@ Here, you can find information about our UI/UX Community of Practice!
 ## Upcoming Meetings 🗓
 ### When we meet
 - **Wednesday nights 6:00pm Pacific Time**
-- [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Repository-of-all-UI-UX-CoP-Meetings)
-
-### February 2025
-- Feb 05 - Planning Week (no UI/UX CoP Meeting) 
-- Feb 12 - Fireside Chat: Getting real world experience for your Portfolios! 📘 
-- Feb 19 - Fireside Chat: What else can you do with a UX background? Let's chat about UX adjacent careers! 🎯 
-- Feb 26 - Best practices of Networking!🤝  
+- [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Repository-of-all-UI-UX-CoP-Meetings) 
 
 ### March 2025
 - March 05 - Planning Week (no UI/UX CoP Meeting)
