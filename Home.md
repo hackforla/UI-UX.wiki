@@ -24,6 +24,13 @@ Here, you can find information about our UI/UX Community of Practice!
 - March 19 - Office Hours 
 - March 26 - Best Practices - Presenting Case Studies during Job Interviews 
 
+### April 2025
+- April 02 - Planning Week (no UI/UX CoP Meeting)
+- April 09 - 
+- April 16 - 
+- April 23 - 
+- April 30 - 
+
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
 
