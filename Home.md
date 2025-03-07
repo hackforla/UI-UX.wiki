@@ -14,8 +14,8 @@ Here, you can find information about our UI/UX Community of Practice!
 - [Member info - Google Drives](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Member-info)
 
 ## Upcoming Meetings 🗓
-### When we meet
-- **Wednesday nights 6:00pm Pacific Time**
+### Join Us! 👋 
+- When we meet - **Wednesday nights 6:00pm Pacific Time**
 - Where we meet - [Zoom](https://us06web.zoom.us/j/89597380276?pwd=TWFxajJmMnd1YXBBM05GSHNYdElSQT09)
 - [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Repository-of-all-UI-UX-CoP-Meetings) 
 
