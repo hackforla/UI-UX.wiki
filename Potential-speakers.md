@@ -10,6 +10,17 @@
 - Consider speakers from career transitioners & UX alternate/adjacent careers for more options in industry roles 
 
 ***
+- Andrea Knight Dolan
+- Employer: Principal Researcher at Informed Insights, Lecturer at UC Santa Cruz, Ex-Google
+- Date: To make contact
+- Topic: A Pioneer in AI-Empowered Research & Product Development, Andrea specializes in leveraging artificial intelligence to revolutionize user experience research and product strategy.
+***
+
+- Lauren Law
+- Employer: Research Operations Manager at Contentful
+- Date: To make contact
+- Topic: ReOps and experience with research management at Contentful 
+***
 
 - Elizabeth Pierotti
 - Employer: California Cradle-to-Career Data System
