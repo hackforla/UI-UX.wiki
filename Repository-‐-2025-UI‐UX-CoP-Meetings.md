@@ -20,10 +20,11 @@
 - March 19 - Office Hours 
 - March 26 - Workshop: Best Practices - Presenting Case Studies during Job Interviews 📔 
 
-### April 2025
+### April 2025 
+- UI/UX CoP on hiatus due to TDM-Calculator all-team collaboration
+- Previously planned April activities/events below - can re-purpose these items while scheduling in May 
 - April 02 - Planning Week (no UI/UX CoP Meeting)
 - April 09 - Career Development: Crafting your About Me & pitching your personality! 🤝🤺⚽🎨 
 - April 16 - Office Hours
 - April 23 - Career Development: Job Boards!📈
 - April 30 - Career Development: Developing your Leadership skills! 🗣️ 
-
