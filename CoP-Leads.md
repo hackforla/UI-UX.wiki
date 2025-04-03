@@ -11,10 +11,10 @@ Welcome to the UI/UX CoP's Leadership team! This guide will help you get up to s
     - Host weekly meetings, onboard new joiners, arrange talks, organize workshops, and guide new volunteers in their journey at Hack for LA and through their career development in UI/UX Design, Research, Writing and/or ResearchOps. More information available on the UI/UX CoP's [Wiki](https://github.com/hackforla/UI-UX/wiki) & [README](https://github.com/hackforla/UI-UX/commit/2ad4f8c44de41272b0dec9c96c673dab36077c99)
 
   - ### Meeting Times 
-    - Wednesday, 6-7 PM PST | UI/UX CoP Meeting (except first Wednesday of the month) 
-    - Wednesday, 6-7 PM PST | All-leads Meeting (on the first Wednesday of the month) 
-    - Thursday, 7-8:30 PM PST | UI/UX CoP Planning Meeting (first Thursday of the month) 
-    - Bi-monthly HfLA Onboarding, 7-8:30 PM PST | [Onboarding schedule here](https://www.meetup.com/hackforla/)
+    - Wednesday, 6-7 PM PT | UI/UX CoP Meeting (except first Wednesday of the month)
+    - Wednesday, 6-7 PM PT | All-leads Meeting (on the first Wednesday of the month) 
+    - Thursday, 7-8:30 PM PT | UI/UX CoP Planning Meeting (first Thursday of the month) 
+    - Bi-monthly HfLA Onboarding, 7-8:30 PM PT | [Onboarding schedule here](https://www.meetup.com/hackforla/)
 
   - ### Who to communicate your interest to
     - Slack channel link: [#UI/UX](https://hackforla.slack.com/archives/C017ESHSMNG)
