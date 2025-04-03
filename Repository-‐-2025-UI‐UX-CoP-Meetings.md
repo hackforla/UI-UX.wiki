@@ -22,7 +22,7 @@
 
 ### April 2025 
 - **UI/UX CoP on hiatus due to TDM-Calculator all-team collaboration**
-- **Previously planned April activities/events below - can re-purpose these items while scheduling in May **
+- **Previously planned April activities/events below - can re-purpose these items while scheduling in May**
 - April 02 - Planning Week (no UI/UX CoP Meeting)
 - April 09 - Career Development: Crafting your About Me & pitching your personality! 🤝🤺⚽🎨 
 - April 16 - Office Hours
