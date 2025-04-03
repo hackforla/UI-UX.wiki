@@ -7,3 +7,4 @@ We are in the process of moving the files from the old to new drive.  Please pul
 - [Old Google Drive](https://drive.google.com/drive/folders/1os-4KyGnL0SXIeyfoDICOEpG5CO_1MaV?usp=sharing)
   - This drive still contains files that are useful to the CoP, and we are moving them to the new drive as fast as we are able.
 - Spreadsheet to Manage the migration: [UI/UX CoP: Drive migration audit](https://docs.google.com/spreadsheets/d/17yoY_IhneDYy3HgXfhCcwgFiJFJ5WDUQnhwCd9ywlp4/edit#gid=0)
+- GitHub issue Tracking the migration: [CoP: UI/UX: Google Drive Migration](https://github.com/hackforla/UI-UX/issues/188)
