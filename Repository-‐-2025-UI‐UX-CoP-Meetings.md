@@ -22,6 +22,9 @@
 
 ### April 2025 
 - **UI/UX CoP on hiatus due to TDM-Calculator all-team collaboration**
+- UI/UX CoP on hiatus due to [TDM-Calculator](https://ladot.lacity.gov/tdmcalculator) all-team collaboration
+- [TDM-Calculator GitHub Repository](https://github.com/hackforla/tdm-calculator)
+
 - **Previously planned April activities/events below - can re-purpose these items while scheduling in May**
 - April 02 - Planning Week (no UI/UX CoP Meeting)
 - April 09 - Career Development: Crafting your About Me & pitching your personality! 🤝🤺⚽🎨 
