@@ -22,6 +22,12 @@ Here, you can find information about our UI/UX Community of Practice!
 ### April 2025
 - UI/UX CoP on hiatus due to [TDM-Calculator](https://ladot.lacity.gov/tdmcalculator) all-team collaboration
 - [TDM-Calculator GitHub Repository](https://github.com/hackforla/tdm-calculator)
+- April 02 - Planning Week (no UI/UX CoP Meeting)
+- April 09 - No UI/UX CoP Meeting  
+- April 16 - Office Hours
+- April 23 - No UI/UX CoP Meeting  
+- April 30 - Office Hours
+
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
