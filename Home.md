@@ -20,8 +20,8 @@ Here, you can find information about our UI/UX Community of Practice!
 - [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Repository-of-all-UI-UX-CoP-Meetings) 
 
 ### April 2025
-- UI/UX CoP on hiatus due to [TDM-Calculator](https://ladot.lacity.gov/tdmcalculator) all-team collaboration
-- [TDM-Calculator GitHub Repository](https://github.com/hackforla/tdm-calculator)
+- UI/UX CoP on hiatus due to [TDM-Calculator](https://github.com/hackforla/tdm-calculator) all-team collaboration
+- Only **Office Hours for post-onboarding support**
 - April 02 - Planning Week (no UI/UX CoP Meeting)
 - April 09 - No UI/UX CoP Meeting  
 - April 16 - Office Hours
