@@ -37,6 +37,6 @@
 
 ### June 2025
 - June 04 - Planning Week (no UI/UX CoP Meeting)
-- June 11 - Career Development: Job Boards!📈
+- June 11 - Career Development: Job Boards! 📈
 - June 18 - Office Hours
 - June 25 - Career Development: Developing your Leadership skills! 🗣️ 
