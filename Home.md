@@ -19,14 +19,21 @@ Here, you can find information about our UI/UX Community of Practice!
 - **Where we meet - Zoom.** Onboard to know more! [Onboarding schedule here](https://www.meetup.com/hackforla/)
 - [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Repository-of-all-UI-UX-CoP-Meetings) 
 
-### April 2025
-- UI/UX CoP on hiatus due to [TDM-Calculator](https://github.com/hackforla/tdm-calculator) all-team collaboration
-- Only **Office Hours for post-onboarding support**
-- April 02 - Planning Week (no UI/UX CoP Meeting)
-- April 09 - No UI/UX CoP Meeting  
-- April 16 - Office Hours
-- April 23 - No UI/UX CoP Meeting  
-- April 30 - Office Hours
+### May 2025
+- May 08 - Planning Week (no UI/UX CoP Meeting)
+- May 14 - Office Hours
+- May 21 - TDM - Calculator - How to craft a case study from your April all-team collab experience! PART 1
+- May 28 - TDM - Calculator - How to craft a case study from your April all-team collab experience! PART 2
+
+### June 2025
+- June 04 - Planning Week (no UI/UX CoP Meeting)
+- June 11 - Career Development: Job Boards!📈
+- June 18 - Office Hours
+- June 25 - Career Development: Developing your Leadership skills! 🗣️ 
+
+
+Career Development: Crafting your About Me & pitching your personality! 🤝🤺⚽🎨 
+
 
 
 ## Volunteer with Us 🤝
