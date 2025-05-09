@@ -29,3 +29,11 @@
 - April 16 - Office Hours
 - April 23 - Career Development: Job Boards!📈
 - April 30 - Career Development: Developing your Leadership skills! 🗣️ 
+
+- UI/UX CoP on hiatus due to [TDM-Calculator](https://github.com/hackforla/tdm-calculator) all-team collaboration
+- Only **Office Hours for post-onboarding support**
+- April 02 - Planning Week (no UI/UX CoP Meeting)
+- April 09 - No UI/UX CoP Meeting  
+- April 16 - Office Hours
+- April 23 - No UI/UX CoP Meeting  
+- April 30 - Office Hours
