@@ -31,11 +31,6 @@ Here, you can find information about our UI/UX Community of Practice!
 - June 18 - Office Hours
 - June 25 - Career Development: Developing your Leadership skills! 🗣️ 
 
-
-Career Development: Crafting your About Me & pitching your personality! 🤝🤺⚽🎨 
-
-
-
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
 
