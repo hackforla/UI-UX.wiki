@@ -522,7 +522,7 @@ NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
 
 ***
 
-<details><summary>Speaker Instructions</summary>
+<details><summary>Speaker Instructions and Resources</summary>
 <p>
 
 **Purpose of UI/UX Community of Practice Talks**
