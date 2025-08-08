@@ -45,3 +45,14 @@
 - Hack for LA taking a summer break in July! See you in August 🙌🌞🍹🏖️ 
 - Join our [Hack for LA Member Summer Potluck Picnic!](https://www.meetup.com/hackforla/events/302274209/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link)
 
+### August 2025
+- August 06 - Planning Week (no UI/UX CoP Meeting)
+- August 13 - Community Meetups
+- August 20 - Career Development: Job Boards!📝📈
+- August 27 - Community Meetups
+
+### September 2025
+- September 03 - Planning Week (no UI/UX CoP Meeting)
+- September 10 - Community Meetups
+- September 17 - Case Study Presentation/ Walkthrough
+- September 24 - Community Meetups
