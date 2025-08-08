@@ -1,0 +1,125 @@
+<details><summary>Repository of all 2025 UI/UX CoP Meetings</summary>
+
+[UI/UX CoP Meeting Agenda 2025 (Wednesday 6PM PT)](https://github.com/hackforla/UI-UX/issues/596)
+
+### January 2025
+- Jan 08 - Office Hours & Welcome Back 🙌  
+- Jan 15 - Office Hours & post-Onboarding support
+- Jan 22 - Office Hours & post-Onboarding support
+- Jan 29 - Career Development: Interview Prep (Technical skills based)
+
+### February 2025
+- Feb 05 - Planning Week (no UI/UX CoP Meeting) 
+- Feb 12 - Fireside Chat: Getting real world experience for your Portfolios! 📘 
+- Feb 19 - Fireside Chat: What else can you do with a UX background? Let's chat about UX adjacent careers! 🎯 
+- Feb 26 - Best practices of Networking!🤝  
+
+### March 2025
+- March 05 - Planning Week (no UI/UX CoP Meeting)
+- March 12 - Technical Skills Development: Interview Prep 🖥️ 
+- March 19 - Office Hours 
+- March 26 - Workshop: Best Practices - Presenting Case Studies during Job Interviews 📔 
+
+### April 2025 
+- UI/UX CoP on hiatus due to [TDM-Calculator](https://github.com/hackforla/tdm-calculator) all-team collaboration
+- Only **Office Hours for post-onboarding support**
+- April 02 - Planning Week (no UI/UX CoP Meeting)
+- April 09 - No UI/UX CoP Meeting  
+- April 16 - Office Hours
+- April 23 - No UI/UX CoP Meeting  
+- April 30 - Office Hours
+
+### May 2025
+- May 08 - Planning Week (no UI/UX CoP Meeting)
+- May 14 - Office Hours
+- May 21 - TDM - Calculator - How to craft a case study from your April all-team collab experience! PART 1
+- May 28 - TDM - Calculator - How to craft a case study from your April all-team collab experience! PART 2
+
+### June 2025
+- June 04 - Planning Week (no UI/UX CoP Meeting)
+- June 11 - No UI/UX CoP Meeting
+- June 18 - No UI/UX CoP Meeting
+- June 25 - Career Development: Job Boards!📝📈 
+
+### July 2025
+- Hack for LA taking a summer break in July! See you in August 🙌🌞🍹🏖️
+- Join our [Hack for LA Member Summer Potluck Picnic!](https://www.meetup.com/hackforla/events/302274209/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link)
+</details>
+
+
+
+<details><summary>Repository of all 2024 UI/UX CoP Meetings</summary>
+
+[UI/UX CoP Meeting Agendas 2024 (Wednesday 6PM PST)](https://github.com/hackforla/UI-UX/issues/540)
+
+### January 
+- WED, 3 - Planning week (no CoP)
+- WED, 10 - Office Hours/Welcome Meeting
+- WED, 17 - FigJam Intro Activity
+- WED, 24 - Linkedin Review
+- WED, 31 - Design Critique
+
+### February 
+* WED, 7 - Planning week (no CoP)
+* WED, 14 - Fireside chat: Let's talk about AI!
+* WED, 21 - Coffee Chat with (HfLA) Project Leads
+* WED, 28 - Skillshare Activity
+
+### March 
+- WED, 6  - Planning week (no CoP)
+- WED, 13 - Design Challenge
+- WED, 20 - Guest Speaker, Shipra Kayan - [Meetup Invite](https://www.meetup.com/hackforla/events/299702225/)
+- WED, 27 - Guest Speaker, Brian Daniels - [Meetup Invite](https://www.meetup.com/hackforla/events/299981981)
+
+### April
+- WED, 03 - Planning week (no CoP)
+- WED, 10 - Fireside Chat: "Things I wish I knew!...Share your background education and work experience"
+- WED, 17 - Workshop: UI & Typography
+- WED, 24 - Training Workshop: Github
+
+### May 
+- WED, 01 - Planning week (no CoP)
+- WED, 08 - Peer Review Night! (Portfolios, Resumes, Case Studies or any UX work)
+- WED, 15 - Workshop: Your UX Journey with us! 
+- WED, 22 - Design Challenge
+- WED, 29 - Office Hours
+
+### June
+- WED, 05 - Planning week (no CoP)
+- WED, 12 - UI Design Workshop
+- WED, 19 - Office Hours
+- WED, 26 - Brainstorm as a community! For our Youtube channel
+
+### July 
+- UI/UX CoP taking a break in July! See you in August!🙌🙌 
+
+#### August
+- 7th: All lead meeting (No UI/UX CoP Meeting)
+- 14th : Office Hours
+- 21st : Content Creation discussion
+- 28th : Portfolio & Resume Review
+
+### September
+- Sept 04 : All-Leads Meeting (No UI/UX CoP Meeting) 
+- Sept 11 : Office Hours
+- Sept 18 : Portfolio/Resume/CV Review & Best Practices
+- Sept 25 : Office Hours + Design Thinking discussion 
+
+### October Schedule 
+- Oct 02 :  All-Leads Meeting (No UI/UX CoP Meeting) 
+- Oct 09 :  Office hours 
+- Oct 16 :  Career Development: Interview Prep: Elevator Pitch (Soft skills based & best practices)  
+- Oct 23 :  Technical Skills: Getting started with GitHub! 
+- Oct 30 :  No UI/UX CoP Meeting. Happy Halloween!🪄🎃👻
+
+### November 2024 
+- Nov 06: All-Leads Meeting (no UI/UX CoP Meeting)
+- Nov 13: Career Development: Interview Prep (Technical skills based) 
+- Nov 20: End of the year Town Hall 
+- Nov 27: Office Hours: Thanksgiving edition 🍂🍗🦃
+
+### December 2024
+- The UI/UX CoP will be taking a break in December 🍁❄️☃️ 
+- See you in January!🎆🎉 
+
+</details>
