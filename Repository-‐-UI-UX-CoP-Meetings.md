@@ -1,3 +1,5 @@
+## Repository of all UI/UX CoP Meetings
+
 <details><summary>Repository of all 2025 UI/UX CoP Meetings</summary>
 
 [UI/UX CoP Meeting Agenda 2025 (Wednesday 6PM PT)](https://github.com/hackforla/UI-UX/issues/596)
@@ -46,7 +48,7 @@
 - Join our [Hack for LA Member Summer Potluck Picnic!](https://www.meetup.com/hackforla/events/302274209/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link)
 </details>
 
-
+***
 
 <details><summary>Repository of all 2024 UI/UX CoP Meetings</summary>
 
