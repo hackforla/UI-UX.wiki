@@ -20,16 +20,16 @@ Here, you can find information about our UI/UX Community of Practice!
 - [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Repository-of-all-UI-UX-CoP-Meetings) 
 
 ### August 2025
-- August 06 - 
-- August 13 - 
-- August 20 - 
-- August 27 - 
+- August 06 - Planning Week (no UI/UX CoP Meeting)
+- August 13 - Community Meetups
+- August 20 - Career Development: Job Boards!📝📈
+- August 27 - Community Meetups
 
 ### September 2025
-- September 03 - 
-- September 10 - 
-- September 17 - 
-- September 24 - 
+- September 03 - Planning Week (no UI/UX CoP Meeting)
+- September 10 - Community Meetups
+- September 17 - Case Study Presentation/ Walkthrough
+- September 24 - Community Meetups
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
