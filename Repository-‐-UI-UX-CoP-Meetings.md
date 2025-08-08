@@ -1,6 +1,8 @@
 ## Repository of all UI/UX CoP Meetings
 
-<details><summary>Repository of all 2025 UI/UX CoP Meetings</summary>
+***
+
+<details><summary>2025 UI/UX CoP Meetings</summary>
 
 [UI/UX CoP Meeting Agenda 2025 (Wednesday 6PM PT)](https://github.com/hackforla/UI-UX/issues/596)
 
@@ -50,7 +52,7 @@
 
 ***
 
-<details><summary>Repository of all 2024 UI/UX CoP Meetings</summary>
+<details><summary>2024 UI/UX CoP Meetings</summary>
 
 [UI/UX CoP Meeting Agendas 2024 (Wednesday 6PM PST)](https://github.com/hackforla/UI-UX/issues/540)
 
