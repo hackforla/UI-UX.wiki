@@ -19,9 +19,17 @@ Here, you can find information about our UI/UX Community of Practice!
 - **Where we meet - Zoom.** Onboard to know more! [Onboarding schedule here](https://www.meetup.com/hackforla/)
 - [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Repository-of-all-UI-UX-CoP-Meetings) 
 
-### July 2025
-- Hack for LA taking a summer break in July! See you in August 🙌🌞🍹🏖️ 
-- Join our [Hack for LA Member Summer Potluck Picnic!](https://www.meetup.com/hackforla/events/302274209/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link)
+### August 2025
+- August 06 - 
+- August 13 - 
+- August 20 - 
+- August 27 - 
+
+### September 2025
+- September 03 - 
+- September 10 - 
+- September 17 - 
+- September 24 - 
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
