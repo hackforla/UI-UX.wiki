@@ -56,60 +56,60 @@
 
 [UI/UX CoP Meeting Agendas 2024 (Wednesday 6PM PST)](https://github.com/hackforla/UI-UX/issues/540)
 
-### January 
+### January 2024
 - WED, 3 - Planning week (no CoP)
 - WED, 10 - Office Hours/Welcome Meeting
 - WED, 17 - FigJam Intro Activity
 - WED, 24 - Linkedin Review
 - WED, 31 - Design Critique
 
-### February 
+### February 2024
 * WED, 7 - Planning week (no CoP)
 * WED, 14 - Fireside chat: Let's talk about AI!
 * WED, 21 - Coffee Chat with (HfLA) Project Leads
 * WED, 28 - Skillshare Activity
 
-### March 
+### March 2024
 - WED, 6  - Planning week (no CoP)
 - WED, 13 - Design Challenge
 - WED, 20 - Guest Speaker, Shipra Kayan - [Meetup Invite](https://www.meetup.com/hackforla/events/299702225/)
 - WED, 27 - Guest Speaker, Brian Daniels - [Meetup Invite](https://www.meetup.com/hackforla/events/299981981)
 
-### April
+### April 2024
 - WED, 03 - Planning week (no CoP)
 - WED, 10 - Fireside Chat: "Things I wish I knew!...Share your background education and work experience"
 - WED, 17 - Workshop: UI & Typography
 - WED, 24 - Training Workshop: Github
 
-### May 
+### May 2024
 - WED, 01 - Planning week (no CoP)
 - WED, 08 - Peer Review Night! (Portfolios, Resumes, Case Studies or any UX work)
 - WED, 15 - Workshop: Your UX Journey with us! 
 - WED, 22 - Design Challenge
 - WED, 29 - Office Hours
 
-### June
+### June 2024
 - WED, 05 - Planning week (no CoP)
 - WED, 12 - UI Design Workshop
 - WED, 19 - Office Hours
 - WED, 26 - Brainstorm as a community! For our Youtube channel
 
-### July 
+### July 2024
 - UI/UX CoP taking a break in July! See you in August!🙌🙌 
 
-### August
+### August 2024
 - 7th: All lead meeting (No UI/UX CoP Meeting)
 - 14th : Office Hours
 - 21st : Content Creation discussion
 - 28th : Portfolio & Resume Review
 
-### September
+### September 2024
 - Sept 04 : All-Leads Meeting (No UI/UX CoP Meeting) 
 - Sept 11 : Office Hours
 - Sept 18 : Portfolio/Resume/CV Review & Best Practices
 - Sept 25 : Office Hours + Design Thinking discussion 
 
-### October Schedule 
+### October Schedule 2024
 - Oct 02 :  All-Leads Meeting (No UI/UX CoP Meeting) 
 - Oct 09 :  Office hours 
 - Oct 16 :  Career Development: Interview Prep: Elevator Pitch (Soft skills based & best practices)  
