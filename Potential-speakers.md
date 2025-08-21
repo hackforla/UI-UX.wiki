@@ -10,6 +10,18 @@
 - Consider speakers from career transitioners & UX alternate/adjacent careers for more options in industry roles 
 
 ***
+- Emily Wever
+- Employer: Appfire 
+- Date: To make contact
+- Topic: ReOps, Pivoting careers from banking to ReOps
+
+***
+- Amber Asaro
+- Employer: Red Hat
+- Date: To make contact
+- Topic:ReOps at scale, Protecting research quality at scale 
+
+***
 - Andrea Knight Dolan
 - Employer: Principal Researcher at Informed Insights, Lecturer at UC Santa Cruz, Ex-Google
 - Date: To make contact
