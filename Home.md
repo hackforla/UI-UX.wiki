@@ -31,6 +31,13 @@ Here, you can find information about our UI/UX Community of Practice!
 - September 17 - Case Study Presentation/ Walkthrough 👩🏻‍💻📘📝 
 - September 24 - Community Meetup 👥🤝🙌 
 
+### October 2025
+- October 01 - Planning Week (no UI/UX CoP Meeting)
+- October 08 -
+- October 15  -
+- October 22 -
+- October 29 -
+
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
 
