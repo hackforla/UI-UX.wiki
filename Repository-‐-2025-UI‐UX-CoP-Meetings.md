@@ -56,3 +56,10 @@
 - September 10 - Community Meetup 👥📍🙌 
 - September 17 - Case Study Presentation/ Walkthrough 👩🏻‍💻📘📝 
 - September 24 - Community Meetup 👥🤝🙌 
+
+### October 2025
+- October 01 - Planning Week (no UI/UX CoP Meeting)
+- October 08 - Community Meetup 👥📍🙌 
+- October 15 - ReOps Tools & Best Practices
+- October 22 - Community Meetup 👥📍🙌 
+- October 29 - Guest Speaker (TBD) 
