@@ -63,7 +63,7 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
 
 ### Advertising the Talk
 *  In most cases, we announce talks internally via our [ui-ux Slack Channel](https://hackforla.slack.com/archives/C017ESHSMNG). This means that only UI/UX CoP members would have access to the Zoom link. 
-*  Depending on your preference, we may decide to announce the talk via our [Meetup account](https://www.meetup.com/hackforla/). This would allow individuals from the general public to attend the talk. See [example Meetup announcement]().
+*  Depending on your preference, we may decide to announce the talk via our [Meetup account](https://www.meetup.com/hackforla/). This would allow individuals from the general public to attend the talk. See [example Meetup announcement](https://www.meetup.com/hackforla/events/299702225/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link&utm_version=v2).
 *  Work with the CoP Co-Leads to decide how open or closed you would like to make your talk available to others.
 
 ## Consent
