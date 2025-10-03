@@ -26,6 +26,12 @@ Here, you can find information about our UI/UX Community of Practice!
 - October 22 - Community Meetup 👥📍🙌 
 - October 29 - Guest Speaker (TBD) 
 
+### November 2025
+- November 05 - Planning Week (no UI/UX CoP Meeting)
+- November 12 - 
+- November 19 - 
+- November 26 - Thanksgiving Break! Happy Thanksgiving!🦃🍁  
+
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
 
