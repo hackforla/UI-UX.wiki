@@ -68,7 +68,7 @@
 - November 05 - Planning Week (no UI/UX CoP Meeting) 
 - November 12 - Community Meetup 👥📍🙌 
 - November 19 - Fireside Chat: ReOps Tools & Best Practices 🧰
-- November 26 - Thanksgiving Break! Happy Thanksgiving! 🦃🍁🍗🍂 
+- November 26 - Thanksgiving Break! Happy Thanksgiving! 🦃🍁🍗🍂🌽 
 
 ### December 2025
 - Winter Break! See you on the New Year!☃️❄️🎆 
