@@ -33,7 +33,7 @@ Here, you can find information about our UI/UX Community of Practice!
 - November 26 - Thanksgiving Break! Happy Thanksgiving! 🦃🍁🍗🍂🌽 
 
 ### December 2025
-- Winter Break! See you on the New Year!☃️❄️🎆 
+- Winter Break! See you in the New Year!☃️❄️🎆 
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
