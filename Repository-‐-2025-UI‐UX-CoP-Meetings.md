@@ -71,4 +71,4 @@
 - November 26 - Thanksgiving Break! Happy Thanksgiving! 🦃🍁🍗🍂🌽 
 
 ### December 2025
-- Winter Break! See you on the New Year!☃️❄️🎆 
+- Winter Break! See you in the New Year!☃️❄️🎆 
