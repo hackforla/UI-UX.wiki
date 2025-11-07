@@ -19,13 +19,6 @@ Here, you can find information about our UI/UX Community of Practice!
 - **Where we meet - Zoom.** Onboard to know more! [Onboarding schedule here](https://www.meetup.com/hackforla/)
 - [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Repository-of-all-UI-UX-CoP-Meetings) 
 
-### October 2025
-- October 01 - Planning Week (no UI/UX CoP Meeting)
-- October 08 - Community Meetup 👥📍🙌 
-- October 15 - Fireside Chat: UX Reading Resources! 📚 
-- October 22 - Community Meetup 👥📍🙌 
-- October 29 - Community Meetup 👥📍🙌 
-
 ### November 2025
 - November 05 - Planning Week (no UI/UX CoP Meeting) 
 - November 12 - Workshop: Case Study Presentation by UI/UX Community Member Jovy Flagg 🔖 
