@@ -30,9 +30,9 @@ Here, you can find information about our UI/UX Community of Practice!
 
 ### January 2026
 - January 07 - Planning Week (no UI/UX CoP Meeting)
-- January 14 - Community Meetups!
-- January 21 - Community Meetups!
-- January 28 - Guest Speaker 
+- January 14 - Community Meetup 👥📍🙌
+- January 21 - Community Meetup 👥📍🙌
+- January 28 - Guest Speaker 📢🗣️  
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
