@@ -21,7 +21,7 @@ Here, you can find information about our UI/UX Community of Practice!
 
 ### November 2025
 - November 05 - Planning Week (no UI/UX CoP Meeting) 
-- November 12 - Workshop: Case Study Presentation by UI/UX Community Member Jovy Flagg 🔖 
+- November 12 - Community Meetup 👥📍🙌
 - November 19 - Fireside Chat: ReOps Tools & Best Practices 🧰
 - November 26 - Thanksgiving Break! Happy Thanksgiving! 🦃🍁🍗🍂🌽 
 
