@@ -6,8 +6,10 @@
 
 ***
 
+- Speakers and practitioners focussing on Research Operations (ReOps), Research Management and Design Systems 
 - Consider speakers from different industries: healthcare, gaming, e-commerce, finance, AI, Automotive (EV), Aircraft (example: Boeing)
 - Consider speakers from career transitioners & UX alternate/adjacent careers for more options in industry roles 
+
 
 ***
 - Emily Wever
