@@ -7,5 +7,5 @@
 ## Our Work
 - [Finished UI/UX Guides and Templates](https://github.com/hackforla/UI-UX/wiki/UI-UX-Finished-Guides-and-Templates)
 
-### Prior Resources
+## Prior Resources
 - ~[How to Make a Guide, by In-house Speaker from HfLA's UI/UX CoP](https://drive.google.com/drive/u/1/folders/1m5ln3Uyjeh5Ide6jZpuGgtM7UrGdS547)~ - deprecated
