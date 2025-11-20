@@ -30,7 +30,7 @@ Here, you can find information about our UI/UX Community of Practice!
 
 ### January 2026
 - January 07 - Planning Week (no UI/UX CoP Meeting)
-- January 14 - Community Meetup 👥📍🙌
+- January 14 - Fireside Chat: ReOps Tools & Best Practices 🧰
 - January 21 - Community Meetup 👥📍🙌
 - January 28 - Guest Speaker 📢🗣️  
 
