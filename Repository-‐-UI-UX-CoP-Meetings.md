@@ -2,6 +2,20 @@
 
 ***
 
+<details><summary>2026 UI/UX CoP Meetings</summary>
+
+[UI/UX CoP Meeting Agenda 2026 (Wednesday 6PM PT)](https://github.com/hackforla/UI-UX/issues/646)
+
+### January 2026 
+- January 07 - Planning Week (no UI/UX CoP Meeting)
+- January 14 - Fireside Chat: ReOps Tools & Best Practices 🧰
+- January 21 - Community Meetup 👥📍🙌
+- January 28 - Guest Speaker 📢🗣️
+
+</details>
+
+***
+
 <details><summary>2025 UI/UX CoP Meetings</summary>
 
 [UI/UX CoP Meeting Agenda 2025 (Wednesday 6PM PT)](https://github.com/hackforla/UI-UX/issues/596)
