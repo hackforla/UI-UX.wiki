@@ -3,7 +3,7 @@
 
 # Guest Speakers
 
-<details><summary>## Past Guest Speakers</summary>
+<details><summary>Past Guest Speakers</summary>
 <p>
 
 ***
