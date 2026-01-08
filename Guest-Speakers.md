@@ -179,8 +179,8 @@
 </details> 
 
 ***
-
-<details><summary>In-House Speakers</summary>
+### In-House Guest Speakers (from Hack for LA - Alumni and Current)
+<details><summary>In-House Guest Speakers</summary>
 <p>
 
 **Sara Brady & Yingjie Ou**
