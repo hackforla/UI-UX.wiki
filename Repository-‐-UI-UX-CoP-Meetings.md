@@ -50,6 +50,36 @@
 - Join our [Hack for LA Member Summer Potluck Picnic!](https://www.meetup.com/hackforla/events/302274209/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link)
 </details>
 
+### August 2025
+August 06 - Planning Week (no UI/UX CoP Meeting)
+August 13 - Community Meetup 👥📍🙌
+August 20 - Career Development: Job Boards!📝📈
+August 27 - Community Meetup 👥🤝🙌
+
+### September 2025
+September 03 - Planning Week (no UI/UX CoP Meeting)
+September 10 - Community Meetup 👥📍🙌
+September 17 - Case Study Presentation/Walkthrough 👩🏻‍💻📘📝
+September 24 - Community Meetup 👥🤝🙌
+
+### October 2025
+October 01 - Planning Week (no UI/UX CoP Meeting)
+October 08 - Community Meetup 👥📍🙌
+October 15 - Fireside Chat: UX Reading Resources! 📚
+October 22 - Community Meetup 👥📍🙌
+October 29 - Community Meetup 👥📍🙌
+
+
+### November 2025
+November 05 - Planning Week (no UI/UX CoP Meeting)
+November 12 - Community Meetup 👥📍🙌
+November 19 - Fireside Chat: ReOps Tools & Best Practices 🧰
+November 26 - Thanksgiving Break! Happy Thanksgiving! 🦃🍁🍗🍂🌽
+
+### December 2025
+Winter Break! See you in the New Year!☃️❄️🎆
+
+
 ***
 
 <details><summary>2024 UI/UX CoP Meetings</summary>
