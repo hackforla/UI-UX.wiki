@@ -9,7 +9,7 @@ Here, you can find information about our UI/UX Community of Practice!
 
 ## Resources 📚
 - A repository of [RESOURCES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Resources) shared during the weekly UI/UX CoP meetings
-- A repository of all our [GUEST SPEAKERS](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Guest-Speakers)
+- A repository of all our [GUEST SPEAKERS](https://github.com/hackforla/UI-UX/wiki/Guest-Speakers)
 - UI/UX Community of Practice [BRANDING KIT & TEMPLATES](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-UI-UX-CoP-Branding-Kit-&-Templates)
 - [Google Drive Migration](https://github.com/hackforla/UI-UX/wiki/Google-Drive-Migration)
 
