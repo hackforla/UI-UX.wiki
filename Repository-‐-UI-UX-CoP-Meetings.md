@@ -48,7 +48,6 @@
 ### July 2025
 - Hack for LA taking a summer break in July! See you in August 🙌🌞🍹🏖️
 - Join our [Hack for LA Member Summer Potluck Picnic!](https://www.meetup.com/hackforla/events/302274209/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link)
-</details>
 
 ### August 2025
 - August 06 - Planning Week (no UI/UX CoP Meeting)
@@ -78,6 +77,7 @@
 ### December 2025
 - Winter Break! See you in the New Year!☃️❄️🎆
 
+</details>
 
 ***
 
