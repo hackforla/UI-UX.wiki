@@ -522,7 +522,7 @@ NN/g Page: https://www.nngroup.com/articles/author/kara-pernice/
 </details>
 
 ***
-
+### Speaker Instructions and Resources
 <details><summary>Speaker Instructions and Resources</summary>
 <p>
 
