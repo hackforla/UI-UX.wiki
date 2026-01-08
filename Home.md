@@ -17,7 +17,7 @@ Here, you can find information about our UI/UX Community of Practice!
 ### Join Us! 👋 
 - **When we meet - Wednesday nights 6:00PM Pacific Time**
 - **Where we meet - Zoom.** Onboard to know more! [Onboarding schedule here](https://www.meetup.com/hackforla/)
-- [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Home-%E2%80%90-Repository-of-all-UI-UX-CoP-Meetings) 
+- [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Repository-%E2%80%90-UI-UX-CoP-Meetings)
 
 ### January 2026
 - January 07 - Planning Week (no UI/UX CoP Meeting)
