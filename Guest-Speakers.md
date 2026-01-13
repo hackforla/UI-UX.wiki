@@ -549,10 +549,8 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
    *  A [HfLA guide](https://github.com/hackforla/guides/wiki/Guide-Resources)
 
 **Examples of Past Speaker Presentations**
-* [Past Speakers](past-speakers)
-     * [Invited Speakers](https://github.com/hackforla/UI-UX/wiki/past-speakers#invited-speakers)
-     * [Hack for LA Alumni](https://github.com/hackforla/UI-UX/wiki/past-speakers#hack-for-la-alumni)
-* [In-house Speakers [from HfLA's UI/UX CoP]](https://github.com/hackforla/UI-UX/wiki/In-house-Speakers-%5Bfrom-HfLA's-UI-UX-CoP%5D)
+* [Past Speakers]()
+* [In-house Speakers [from HfLA's UI/UX CoP]]()
 
 ***
 
