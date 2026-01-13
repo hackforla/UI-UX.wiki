@@ -70,12 +70,6 @@
 
 ***
 
-**Hack for LA Alumni**
-
-***
-
-
-
 </p>
 </details> 
 
