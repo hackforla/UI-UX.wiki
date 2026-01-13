@@ -550,7 +550,7 @@ The UI/UX Community of Practice Co-Leads welcome speakers from all levels of exp
 
 **Examples of Past Speaker Presentations**
 * [Past Guest Speakers](https://github.com/hackforla/UI-UX/wiki/Guest-Speakers#past-guest-speakers)
-* [In-House Guest Speakers (Alumni and Current)]()
+* [In-House Guest Speakers (Alumni and Current)](https://github.com/hackforla/UI-UX/wiki/Guest-Speakers#in-house-guest-speakers-alumni-and-current)
 
 ***
 
