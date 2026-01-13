@@ -6,11 +6,18 @@
 
 [UI/UX CoP Meeting Agenda 2026 (Wednesday 6PM PT)](https://github.com/hackforla/UI-UX/issues/646)
 
-### January 2026 
+### January 2026
 - January 07 - Planning Week (no UI/UX CoP Meeting)
-- January 14 - Fireside Chat: ReOps Tools & Best Practices 🧰
+- January 14 - WELCOME BACK! Community Meetup 👥📍🙌
 - January 21 - Community Meetup 👥📍🙌
-- January 28 - Guest Speaker 📢🗣️
+- January 28 - Guest Speaker: TDM Calculator Research Team 📢🗣️  
+
+### February 2026
+- February 04 - Planning Week (no UI/UX CoP Meeting)
+- February 11 - Community Meetup 👥📍🙌
+- February 18 - Fireside Chat: ReOps Tools & Best Practices 🧰 
+- February 25 - Community Meetup 👥📍🙌
+
 
 </details>
 
