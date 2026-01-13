@@ -74,6 +74,18 @@
 
 ***
 
+
+
+</p>
+</details> 
+
+***
+### In-House Guest Speakers (Alumni and Current)
+<details><summary>In-House Guest Speakers (Alumni and Current) </summary>
+<p>
+
+*** 
+
 **Ciara(Kiki) Salmon**
 - Employer: Ciara (Kiki) Salmon is a user experience researcher at a contract agency who conducts research for companies such as Google.
 - Date: 2023-04-26
@@ -81,6 +93,24 @@
 - [Recording Folder](https://drive.google.com/drive/u/1/folders/1bGkUUaataAUVO1-_DBhfux_Yf6STYXXC)
 - [Resources](https://github.com/hackforla/UI-UX/issues/428#issuecomment-1524406029)
 - [Audience Questions](https://github.com/hackforla/UI-UX/issues/428)
+
+***
+
+**Sara Brady & Yingjie Ou**
+- Project at HfLA: [Tech Work Experience TWE/Internship](https://github.com/hackforla/internship/wiki/Research) 
+- Date: 2023-03-22 **[PART 1]**
+  - Topic: Training Modules Series: ReOps - Best Practices from the TWE Project [PART 1]
+  - [Recording](https://drive.google.com/file/d/12b6a0iT01uJiKVfDN_6wPmmZZP1EWJxU/view?usp=share_link)
+  - [Resources](https://github.com/hackforla/UI-UX/issues/427)
+- Date: 2023-04-12 **[PART 2]**
+  - Topic: Training Modules Series: ReOps - Best Practices from the TWE Project [PART 2]
+  - [Recording](https://drive.google.com/file/d/1bRBPqsaOHLkAVStE-gdGbPgU80FdrguI/view?usp=share_link)
+  - [Resources](https://github.com/hackforla/UI-UX/wiki/research-ops)
+- Date: 2023-06-14 **[PART 3]**
+  - Topic: CONSENT FORM TEMPLATE - Training Modules Series: ReOps - Best Practices from the TWE Project [PART 3]
+  - [Recording](https://drive.google.com/file/d/1VUT7ORB7u9gQpOqwcRcrVwCt9fykxZSz/view?usp=share_link)
+  - [Resources](https://github.com/hackforla/UI-UX/issues/471)
+
 ***
 
 **Dr.Sandy Oh**
@@ -102,6 +132,16 @@
 
 ***
 
+
+**Briel Kobal**
+- Project at HfLA: Survey Guide, Food Oasis (long-term), TDM Calculator (short-term usability testing) 
+- Date: 2022-11-09
+- Topic: Experiences and benefits of working on a Guide
+- [Recording](https://drive.google.com/drive/u/1/folders/1m5ln3Uyjeh5Ide6jZpuGgtM7UrGdS547)
+- [Transcript](https://drive.google.com/drive/u/1/folders/1m5ln3Uyjeh5Ide6jZpuGgtM7UrGdS547)
+
+***
+
 **Maria Elizabeth Rodriguez Beltran**
 - Employer: The Philadelphia Inquirer 
 - Date: 2022-09-10
@@ -120,6 +160,16 @@
 - [Resources:Design Systems Guide (for Designers)](https://docs.google.com/document/d/1DX41IOWuSZuzk4BfHu36-JwPirdcp_mpS763745kJrc/edit?usp=sharing)
 - [Resources:breaking into UX Research "office hours", by Jennifer Spencer](https://docs.google.com/document/d/1eKARfPGoqEkoXplWZ1d2Q-lyHy-WrTueeYQIKD0DIdM/edit)
 - [Resources:Introducing design systems - THE POWER OF SCALE](https://www.designbetter.co/design-systems-handbook/introducing-design-systems)
+
+***
+
+**Jane He**
+- Employer: TDM Calculator at Hack for LA
+- Date: 2022-06-22
+- Topic: Experiences as a UX Research Lead for TDM Calculator and best practices 
+- [Recording](https://drive.google.com/file/d/1C6mIn4Mq8hcsHEZ3JaThupEnNeOm0Q4c/view?usp=sharing)
+- [Transcript](https://drive.google.com/file/d/1Ypb9Kh3pFGfMApf6JTpDjOjH4ZJGeu5S/view?usp=sharing)
+- [Chat](https://drive.google.com/file/d/1RWtB8gt8_eF9Tdl8ivtXfc2naBmknWRs/view?usp=sharing)
 
 ***
 
@@ -153,8 +203,6 @@
 - [Recording](https://drive.google.com/file/d/1uxP37rLfB5KlXKTdxkzVRSbhFj7XBQtu/view?usp=sharing)
 - [Transcript](https://drive.google.com/file/d/1g0DGcKpz2WGAbt8bHF110SYDBM34mnHk/view?usp=sharing)
 
-
-
 ***
 
 **Helen Lin**
@@ -165,8 +213,6 @@
 - [Resources](https://docs.google.com/document/d/1w8MYQMbTQAC7TJVHeB1kdBqip-W-x1YgR8Rym_J6vYc/edit?usp=sharing)
 
 ***
-
-
 **Bret Davis**
 - Project: BOP
 - Employer post HfLA: Meta
@@ -175,47 +221,7 @@
 - [Recording](https://drive.google.com/file/d/1AEp71JbjlI8521F0e0trqJP8kmfgaNvT/view?usp=sharing)
 - [Transcript](https://drive.google.com/file/d/1La8Q4giurA5s5zXL8ERIs7fqRy3bTQiW/view?usp=sharing)
 - [Resources](https://docs.google.com/presentation/d/1mOzGsjl3E5q-u-1_vtf73LwC0vkIqZCL/edit?usp=sharing&ouid=117599534282018609918&rtpof=true&sd=true)
-</p>
-</details> 
 
-***
-### In-House Guest Speakers (Alumni and Current)
-<details><summary>In-House Guest Speakers (Alumni and Current) </summary>
-<p>
-
-**Sara Brady & Yingjie Ou**
-- Project at HfLA: [Tech Work Experience TWE/Internship](https://github.com/hackforla/internship/wiki/Research) 
-- Date: 2023-03-22 **[PART 1]**
-  - Topic: Training Modules Series: ReOps - Best Practices from the TWE Project [PART 1]
-  - [Recording](https://drive.google.com/file/d/12b6a0iT01uJiKVfDN_6wPmmZZP1EWJxU/view?usp=share_link)
-  - [Resources](https://github.com/hackforla/UI-UX/issues/427)
-- Date: 2023-04-12 **[PART 2]**
-  - Topic: Training Modules Series: ReOps - Best Practices from the TWE Project [PART 2]
-  - [Recording](https://drive.google.com/file/d/1bRBPqsaOHLkAVStE-gdGbPgU80FdrguI/view?usp=share_link)
-  - [Resources](https://github.com/hackforla/UI-UX/wiki/research-ops)
-- Date: 2023-06-14 **[PART 3]**
-  - Topic: CONSENT FORM TEMPLATE - Training Modules Series: ReOps - Best Practices from the TWE Project [PART 3]
-  - [Recording](https://drive.google.com/file/d/1VUT7ORB7u9gQpOqwcRcrVwCt9fykxZSz/view?usp=share_link)
-  - [Resources](https://github.com/hackforla/UI-UX/issues/471)
-
-***
-
-**Briel Kobal**
-- Project at HfLA: Survey Guide, Food Oasis (long-term), TDM Calculator (short-term usability testing) 
-- Date: 2022-11-09
-- Topic: Experiences and benefits of working on a Guide
-- [Recording](https://drive.google.com/drive/u/1/folders/1m5ln3Uyjeh5Ide6jZpuGgtM7UrGdS547)
-- [Transcript](https://drive.google.com/drive/u/1/folders/1m5ln3Uyjeh5Ide6jZpuGgtM7UrGdS547)
-
-***
-
-**Jane He**
-- Employer: TDM Calculator at Hack for LA
-- Date: 2022-06-22
-- Topic: Experiences as a UX Research Lead for TDM Calculator and best practices 
-- [Recording](https://drive.google.com/file/d/1C6mIn4Mq8hcsHEZ3JaThupEnNeOm0Q4c/view?usp=sharing)
-- [Transcript](https://drive.google.com/file/d/1Ypb9Kh3pFGfMApf6JTpDjOjH4ZJGeu5S/view?usp=sharing)
-- [Chat](https://drive.google.com/file/d/1RWtB8gt8_eF9Tdl8ivtXfc2naBmknWRs/view?usp=sharing)
 
 </p>
 </details>
