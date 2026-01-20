@@ -225,10 +225,45 @@
 <details><summary>Potential Speakers</summary>
 <p>
 
+- Speakers and practitioners focussing on Research Operations (ReOps), Research Management and Design Systems (to align with HfLA'a long-term vision in ReOps & Design Systems)
 - Consider speakers from different industries: healthcare, gaming, e-commerce, finance, AI, Automotive (EV), Aircraft (example: Boeing)
+- Consider speakers from career transitioners & UX alternate/adjacent careers for more options in industry roles 
+
+
 ***
 
 **To be Invited Speakers**
+
+***
+- Emily Wever
+- Employer: Appfire 
+- Date: To make contact
+- Topic: ReOps, Pivoting careers from banking to ReOps
+
+***
+- Amber Asaro
+- Employer: Red Hat
+- Date: To make contact
+- Topic:ReOps at scale, Protecting research quality at scale 
+
+***
+- Andrea Knight Dolan
+- Employer: Principal Researcher at Informed Insights, Lecturer at UC Santa Cruz, Ex-Google
+- Date: To make contact
+- Topic: A Pioneer in AI-Empowered Research & Product Development, Andrea specializes in leveraging artificial intelligence to revolutionize user experience research and product strategy.
+***
+
+- Lauren Law
+- Employer: Research Operations Manager at Contentful
+- Date: To make contact
+- Topic: ReOps and experience with research management at Contentful 
+***
+
+- Elizabeth Pierotti
+- Employer: California Cradle-to-Career Data System
+- Date: To make contact
+- Topic: [Pivoting from psych (academia) to Product Manager (PhD to not UXR)](https://github.com/hackforla/UI-UX/issues/187#issuecomment-1284699560)
+
 ***
 
 **Alyssa Randall**
