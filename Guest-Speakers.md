@@ -235,6 +235,12 @@
 **To be Invited Speakers**
 
 ***
+- Lauren Rice
+- Employer: IBM, Carbon Design System (Senior Visual Design Lead) 
+- Date: To make contact
+- Topic: Design Systems Best Practices, IBM Carbon Design System process & best practices 
+
+***
 - Emily Wever
 - Employer: Appfire 
 - Date: To make contact
