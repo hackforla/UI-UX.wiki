@@ -9,6 +9,6 @@
 
 ### Guides
 - [UI/UX Guides](https://github.com/hackforla/UI-UX/wiki/UI-UX-Guides) 
-   - Tracker
+   - [Tracker](https://github.com/orgs/hackforla/projects/40/views/1?filterQuery=label%3A%22CoP%3A+Design%22%2C%22CoP%3A+UI%2FUX+Research%22)
    - Instructions 
    - Finish Guides links
