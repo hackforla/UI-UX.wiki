@@ -11,4 +11,4 @@
 - [UI/UX Guides](https://github.com/hackforla/UI-UX/wiki/UI-UX-Guides) 
    - [Tracker](https://github.com/orgs/hackforla/projects/40/views/1?filterQuery=label%3A%22CoP%3A+Design%22%2C%22CoP%3A+UI%2FUX+Research%22)
    - [Instructions](https://github.com/hackforla/guides/wiki/Guide-Resources#instructions-for-how-to-work-wit)
-   - Finish Guides links
+   - [Finished Guides](https://github.com/hackforla/UI-UX/wiki/UI-UX-Finished-Guides-and-Templates)
