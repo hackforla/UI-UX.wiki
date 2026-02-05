@@ -234,11 +234,18 @@
 
 **To be Invited Speakers**
 
+
+***
+- Brett Davis
+- Employer: Indeed (UX Director, Design Systems) 
+- Date: To make contact
+- Topic: Design Systems Best Practices, Indeed's Design System processes & best practices 
+
 ***
 - Lauren Rice
 - Employer: IBM, Carbon Design System (Senior Visual Design Lead) 
 - Date: To make contact
-- Topic: Design Systems Best Practices, IBM Carbon Design System process & best practices 
+- Topic: Design Systems Best Practices, IBM Carbon Design System's processes & best practices 
 
 ***
 - Emily Wever
