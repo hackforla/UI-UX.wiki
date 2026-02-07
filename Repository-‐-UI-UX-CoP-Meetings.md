@@ -18,6 +18,11 @@
 - February 18 - Community Meetup 👥📍🙌 
 - February 25 - Guest Speaker: TDM Calculator Research Team 📢🗣️ 
 
+### March 2026
+- March 04 - Planning Week (no UI/UX CoP Meeting)
+- March 11 - Community Meetup 👥📍🙌
+- March 18 - Community Meetup 👥📍🙌
+- March 25 - Fireside Chat: Connecting the Dots in your Career 🟢 
 
 </details>
 
