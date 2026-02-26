@@ -225,6 +225,7 @@
 <details><summary>Potential Speakers</summary>
 <p>
 
+- Speakers who are Recruiters - and can speak about UX recruiting and influx of AI while recruiting - 2026 version 
 - Speakers and practitioners focussing on Research Operations (ReOps), Research Management and Design Systems (to align with HfLA'a long-term vision in ReOps & Design Systems)
 - Consider speakers from different industries: healthcare, gaming, e-commerce, finance, AI, Automotive (EV), Aircraft (example: Boeing)
 - Consider speakers from career transitioners & UX alternate/adjacent careers for more options in industry roles 
