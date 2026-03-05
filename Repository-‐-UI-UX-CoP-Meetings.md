@@ -21,8 +21,15 @@
 ### March 2026
 - March 04 - Planning Week (no UI/UX CoP Meeting)
 - March 11 - Community Meetup 👥📍🙌
-- March 18 - Community Meetup 👥📍🙌
-- March 25 - Fireside Chat: Connecting the Dots in your Career 🟢 
+- March 18 - Fireside Chat: Connecting the Dots in your Career 🟢 
+- March 25 - Community Meetup 👥📍🙌
+
+### April 2026
+- April 01 - Planning Week (no UI/UX CoP Meeting)
+- April 08 - Community Meetup 👥📍🙌
+- April 15 - Community Meetup 👥📍🙌
+- April 22 - Community Meetup 👥📍🙌
+- April 29 - Workshop (TBD) 
 
 </details>
 
