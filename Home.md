@@ -32,7 +32,7 @@ Here, you can find information about our UI/UX Community of Practice!
 - April 08 - Community Meetup 👥📍🙌
 - April 15 - Community Meetup 👥📍🙌
 - April 22 - Community Meetup 👥📍🙌
-- April 29 - Workshop (TBD) 
+- April 29 - Workshop: Portfolio & Case Study Review - Best Practices 💻📚
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
