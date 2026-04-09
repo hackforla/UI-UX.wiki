@@ -32,7 +32,7 @@ Here, you can find information about our UI/UX Community of Practice!
 - May 06 - Planning Week (no UI/UX CoP Meeting)
 - May 13 - Community Meetup 👥📍🙌
 - May 20 - Community Meetup 👥📍🙌
-- May 27 - Fireside chat: Best Practices in Networking 🔥🗣️🤝 
+- May 27 - Fireside chat: Best Practices in Networking 🔥🎙️🤝  
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
