@@ -31,6 +31,12 @@
 - April 22 - Community Meetup 👥📍🙌
 - April 29 - Workshop: Portfolio & Case Study Review - Best Practices 💻📚 
 
+### May 2026
+- May 06 - Planning Week (no UI/UX CoP Meeting)
+- May 13 - Community Meetup 👥📍🙌
+- May 20 - Community Meetup 👥📍🙌
+- May 27 - Fireside chat: Best Practices in Networking 🔥🎙️🤝  
+
 </details>
 
 ***
