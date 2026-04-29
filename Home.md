@@ -26,7 +26,7 @@ Here, you can find information about our UI/UX Community of Practice!
 - April 08 - Community Meetup 👥📍🙌
 - April 15 - Community Meetup 👥📍🙌
 - April 22 - Community Meetup 👥📍🙌
-- April 29 - TDM-Calc Live Demo: Screen Reader Accessibility - Best Practices ✏️💻 
+- April 29 - TDM-Calc Live Demo: Screen Reader Accessibility - Best Practices 💻🔊 
 
 ### May 2026
 - May 06 - Planning Week (no UI/UX CoP Meeting)
