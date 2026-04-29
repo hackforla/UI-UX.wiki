@@ -26,13 +26,13 @@ Here, you can find information about our UI/UX Community of Practice!
 - April 08 - Community Meetup 👥📍🙌
 - April 15 - Community Meetup 👥📍🙌
 - April 22 - Community Meetup 👥📍🙌
-- April 29 - Workshop: Portfolio & Case Study Review - Best Practices 💻📚
+- April 29 - TDM-Calc Live Demo: Screen Reader Accessibility - Best Practices ✏️💻 
 
 ### May 2026
 - May 06 - Planning Week (no UI/UX CoP Meeting)
 - May 13 - Community Meetup 👥📍🙌
 - May 20 - Community Meetup 👥📍🙌
-- May 27 - Fireside chat: Best Practices in Networking 🔥🎙️🤝  
+- May 27 - Fireside chat: Best Practices in Networking 🎙️🤝  
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
