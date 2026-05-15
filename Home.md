@@ -21,18 +21,18 @@ Here, you can find information about our UI/UX Community of Practice!
 - **Where we meet - Zoom.** Onboard to know more! [Onboarding schedule here](https://www.meetup.com/hackforla/)
 - [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Repository-%E2%80%90-UI-UX-CoP-Meetings)
 
-### April 2026
-- April 01 - Planning Week (no UI/UX CoP Meeting)
-- April 08 - Community Meetup 👥📍🙌
-- April 15 - Community Meetup 👥📍🙌
-- April 22 - Community Meetup 👥📍🙌
-- April 29 - TDM-Calc Live Demo: Screen Reader Accessibility - Best Practices 💻🔊 
-
 ### May 2026
 - May 06 - Planning Week (no UI/UX CoP Meeting)
 - May 13 - Community Meetup 👥📍🙌
 - May 20 - Community Meetup 👥📍🙌
 - May 27 - Fireside chat: Best Practices in Networking 🎙️🤝  
+
+### June 2026
+- June 03 - Planning Week (no UI/UX CoP Meeting)
+- June 10 - Community Meetup 👥📍🙌
+- June 17 - Community Meetup 👥📍🙌
+- June 24 - Best Practices: Personal Branding ⚡🚀  
+
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
