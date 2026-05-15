@@ -37,6 +37,13 @@
 - May 20 - Community Meetup 👥📍🙌
 - May 27 - Fireside chat: Best Practices in Networking 🎙️🤝  
 
+### June 2026
+- June 03 - Planning Week (no UI/UX CoP Meeting)
+- June 10 - Community Meetup 👥📍🙌
+- June 17 - Community Meetup 👥📍🙌
+- June 24 - Best Practices: Personal Branding ⚡🚀  
+
+
 </details>
 
 ***
