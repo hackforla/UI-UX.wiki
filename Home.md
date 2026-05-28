@@ -25,7 +25,7 @@ Here, you can find information about our UI/UX Community of Practice!
 - May 06 - Planning Week (no UI/UX CoP Meeting)
 - May 13 - Community Meetup 👥📍🙌
 - May 20 - Community Meetup 👥📍🙌
-- May 27 - Fireside chat: Best Practices in Networking 🎙️🤝  
+- May 27 - Fireside chat: Interview Practice Tools 🎙️🤝  
 
 ### June 2026
 - June 03 - Planning Week (no UI/UX CoP Meeting)
