@@ -38,10 +38,15 @@
 - May 27 - Fireside chat: Interview Practice Tools 🎙️🤝  
 
 ### June 2026
+Theme of the Month: FREE OPEN-SOURCE TOOLS/RESOURCES
 - June 03 - Planning Week (no UI/UX CoP Meeting)
 - June 10 - Community Meetup 👥📍🙌
-- June 17 - Community Meetup 👥📍🙌
-- June 24 - Best Practices: Personal Branding ⚡🚀  
+- June 17 - Community Meetup - Design & Interview Prep Tools👥📍🙌
+- June 24 - Community Meetup - Career Planning Tools 👥📍🙌
+
+### July 2026 
+- The UI/UX Community of Practice taking a summer break! 🌻🐚
+
 
 
 </details>
