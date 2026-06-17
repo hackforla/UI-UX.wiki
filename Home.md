@@ -29,7 +29,7 @@ Theme of the Month: FREE OPEN-SOURCE TOOLS/RESOURCES
 - June 24 - Community Meetup - Career Planning Tools 👥📍🙌
 
 ### July 2026 
-- The UI/UX Community of Practice taking a summer break! 🌻🐚 
+- The UI/UX Community of Practice taking a summer break! 🌻🐚
 
 
 ## Volunteer with Us 🤝
