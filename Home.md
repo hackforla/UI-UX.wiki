@@ -21,17 +21,12 @@ Here, you can find information about our UI/UX Community of Practice!
 - **Where we meet - Zoom.** Onboard to know more! [Onboarding schedule here](https://www.meetup.com/hackforla/)
 - [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Repository-%E2%80%90-UI-UX-CoP-Meetings)
 
-### May 2026
-- May 06 - Planning Week (no UI/UX CoP Meeting)
-- May 13 - Community Meetup 👥📍🙌
-- May 20 - Community Meetup 👥📍🙌
-- May 27 - Fireside chat: Interview Practice Tools 🎙️🤝  
-
 ### June 2026
+Theme of the Month: FREE OPEN-SOURCE TOOLS/RESOURCES
 - June 03 - Planning Week (no UI/UX CoP Meeting)
 - June 10 - Community Meetup 👥📍🙌
 - June 17 - Community Meetup 👥📍🙌
-- June 24 - Best Practices: Personal Branding ⚡🚀  
+- June 24 - Community Meetup 👥📍🙌
 
 
 ## Volunteer with Us 🤝
