@@ -25,8 +25,8 @@ Here, you can find information about our UI/UX Community of Practice!
 Theme of the Month: FREE OPEN-SOURCE TOOLS/RESOURCES
 - June 03 - Planning Week (no UI/UX CoP Meeting)
 - June 10 - Community Meetup 👥📍🙌
-- June 17 - Community Meetup 👥📍🙌
-- June 24 - Community Meetup 👥📍🙌
+- June 17 - Community Meetup - Design & Interview Prep Tools👥📍🙌
+- June 24 - Community Meetup - Career Planning Tools 👥📍🙌
 
 
 ## Volunteer with Us 🤝
