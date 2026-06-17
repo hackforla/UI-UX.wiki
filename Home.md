@@ -28,6 +28,9 @@ Theme of the Month: FREE OPEN-SOURCE TOOLS/RESOURCES
 - June 17 - Community Meetup - Design & Interview Prep Tools👥📍🙌
 - June 24 - Community Meetup - Career Planning Tools 👥📍🙌
 
+### July 2026 
+- The UI/UX Community of Practice taking a summer break! 🌻🐚 
+
 
 ## Volunteer with Us 🤝
 For descriptions of available UI/UX roles, check [here](https://github.com/hackforla/UI-UX/wiki/Volunteer-with-Us).
