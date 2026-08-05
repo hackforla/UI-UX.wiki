@@ -27,13 +27,13 @@ Welcome to the UI/UX CoP's Leadership team! This guide will help you get up to s
 | ------------- | -------------| ------------- |
 | Bonnie Wolfe  | Agile Coach | Program Management |
 | Aparna Gopal  | CoP Co-lead | UX Research |
-| Peter Gwon  | CoP Co-lead | UX Design |
 
 
 
 ## Former Team members who have contributed to making the UI/UX CoP happen
 | Name          | Role         | Type|
 | ------------- | -------------| ------------- |
+| Peter Gwon  | CoP Co-lead | UX Design |
 | Julia Gab  | CoP Co-lead | UX Design |
 | Sara Brady  | CoP Co-lead | UX Research |
 | Jennifer Nguyen | CoP Co-lead | UX Design | 
