@@ -47,6 +47,19 @@ Theme of the Month: FREE OPEN-SOURCE TOOLS/RESOURCES
 ### July 2026 
 - The UI/UX Community of Practice taking a summer break! 🌻🐚
 
+### August 2026
+- August 05 - Planning Week (no UI/UX CoP Meeting)
+- August 12 - Community Meetup 👥📍🙌
+- August 19 - Community Meetup 👥📍🙌
+- August 26 - Fireside Chat: How to speak about your Open Source Work 🔥🗣️💻🌐  
+
+### September 2026 
+- September 02 - Planning Week (no UI/UX CoP Meeting)
+- September 09 - Community Meetup 👥📍🙌
+- September 16 - Community Meetup 👥📍🙌
+- September 23 - Community Meetup 👥📍🙌
+- September 30 - Fireside Chat: Best practices to optimise your LinkedIn Banner 🔥🗣️🏳️🖼️ 
+
 
 </details>
 
