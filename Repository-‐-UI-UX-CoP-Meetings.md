@@ -48,7 +48,6 @@ Theme of the Month: FREE OPEN-SOURCE TOOLS/RESOURCES
 - The UI/UX Community of Practice taking a summer break! 🌻🐚
 
 
-
 </details>
 
 ***
