@@ -60,6 +60,12 @@ Theme of the Month: FREE OPEN-SOURCE TOOLS/RESOURCES
 - September 23 - Community Meetup 👥📍🙌
 - September 30 - Fireside Chat: Best practices to optimise your LinkedIn Banner 🔥🗣️🏳️🖼️ 
 
+### October 2026 
+- October 07 - Planning Week (no UI/UX CoP Meeting)
+- October 14 - Community Meetup 👥📍🙌
+- October 21 - Community Meetup 👥📍🙌
+- October 28 - Portfolio Best Practices 🔖📚 
+
 
 </details>
 
