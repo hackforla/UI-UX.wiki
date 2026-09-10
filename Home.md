@@ -21,18 +21,18 @@ Here, you can find information about our UI/UX Community of Practice!
 - **Where we meet - Zoom.** Onboard to know more! [Onboarding schedule here](https://www.meetup.com/hackforla/)
 - [Repository of all UI/UX CoP Meetings](https://github.com/hackforla/UI-UX/wiki/Repository-%E2%80%90-UI-UX-CoP-Meetings)
 
-### August 2026
-- August 05 - Planning Week (no UI/UX CoP Meeting)
-- August 12 - Community Meetup 👥📍🙌
-- August 19 - Community Meetup 👥📍🙌
-- August 26 - Fireside Chat: How to speak about your Open Source Work 🔥🗣️💻🌐  
-
 ### September 2026 
 - September 02 - Planning Week (no UI/UX CoP Meeting)
 - September 09 - Community Meetup 👥📍🙌
 - September 16 - Community Meetup 👥📍🙌
 - September 23 - Community Meetup 👥📍🙌
 - September 30 - Fireside Chat: Best practices to optimise your LinkedIn Banner 🔥🗣️🏳️🖼️ 
+
+### October 2026 
+- October 07 - Planning Week (no UI/UX CoP Meeting)
+- October 14 - Community Meetup 👥📍🙌
+- October 21 - Community Meetup 👥📍🙌
+- October 28 - Portfolio Best Practices 🔖📚 
 
 
 ## Volunteer with Us 🤝
