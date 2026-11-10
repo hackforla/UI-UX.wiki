@@ -72,6 +72,10 @@ Theme of the Month: FREE OPEN-SOURCE TOOLS/RESOURCES
 - November 18 - Portfolio Best Practices 🔖📚 
 - November 25 - Thanksgiving Week (no UI/UX CoP Meeting) 🦃🌽🥔🍗🥧🍂  
 
+### December 2026 
+- Winter Break! Happy Holidays! ❄️🎆☃️🏔️🏂 
+
+
 
 </details>
 
